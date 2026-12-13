@@ -158,6 +158,7 @@ class App(QObject):
         self.refresh()
         QTimer.singleShot(150, self.refresh)
         self._ready = True  # à partir d'ici, les nouveautés s'annoncent par une bulle
+        self._make_tray()
         if not self.build:
             QTimer.singleShot(400, self.show_settings)
 
@@ -1066,7 +1067,44 @@ class App(QObject):
         slot = statprio.SLOT_FR.get(slots[0], slots[0])
         return advisor.Verdict(kind, f"🛡 {slot} : {name}"[:70], lines)
 
+    def _make_tray(self) -> None:
+        """Icône près de l'horloge : montre que l'overlay tourne (il est caché hors du jeu) + menu."""
+        from PySide6.QtCore import Qt
+        from PySide6.QtGui import QColor, QFont, QIcon, QPainter, QPixmap
+        from PySide6.QtWidgets import QMenu, QSystemTrayIcon
+        from .version import VERSION
+        if not QSystemTrayIcon.isSystemTrayAvailable():
+            return
+        pm = QPixmap(64, 64)
+        pm.fill(Qt.transparent)
+        p = QPainter(pm)
+        p.setRenderHint(QPainter.Antialiasing)
+        p.setBrush(QColor("#1c1a17"))
+        p.setPen(QColor("#d4a94e"))
+        p.drawEllipse(3, 3, 58, 58)
+        f = QFont("Segoe UI", 22)
+        f.setBold(True)
+        p.setFont(f)
+        p.drawText(pm.rect(), Qt.AlignCenter, "P2")
+        p.end()
+        self.tray = QSystemTrayIcon(QIcon(pm), self.qapp)
+        self.tray.setToolTip(f"PoE2 Compagnon {VERSION} — s'affiche quand PoE2 est au premier plan")
+        menu = QMenu()
+        menu.addAction("Builds et réglages…", self.show_settings)
+        menu.addSeparator()
+        menu.addAction("Quitter l'overlay", self.quit)
+        self.tray.setContextMenu(menu)
+        self.tray.activated.connect(lambda r: self.show_settings() if r == QSystemTrayIcon.Trigger else None)
+        self.tray.show()
+        if not winutil.game_in_front():
+            self.tray.showMessage("PoE2 Compagnon est lancé",
+                                  "Il apparaît quand PoE2 est au premier plan. "
+                                  "Clic sur l'icône P2 (près de l'horloge) : builds et réglages.",
+                                  QSystemTrayIcon.Information, 6000)
+
     def quit(self) -> None:
+        if getattr(self, "tray", None):
+            self.tray.hide()
         self.save()
         self.translator.save()
         self.hotkeys.unregister_all()
@@ -1279,8 +1317,16 @@ def main() -> int:
         importers.translate_build(b, Translator(USER / "translations.json"), print)
         print("Enregistré :", b.save(BUILDS))
         return 0
-    if not _single_instance():
-        return 0  # un overlay tourne déjà (démarrage Windows + Lancer.bat, par exemple)
+    if not _single_instance():  # un overlay tourne déjà (démarrage Windows + Lancer.bat, par exemple)
+        try:
+            import ctypes
+            ctypes.windll.user32.MessageBoxW(
+                None, "PoE2 Compagnon est déjà lancé.\n\nIl apparaît quand PoE2 est au premier plan.\n"
+                "Son icône « P2 » est près de l'horloge (flèche ^ si elle est cachée) : "
+                "clic pour les builds, clic droit pour quitter.", "PoE2 Compagnon", 0x40 | 0x10000)
+        except (AttributeError, OSError):
+            pass
+        return 0
     QApplication.setQuitOnLastWindowClosed(False)
     qapp = QApplication(sys.argv)
     app = App(qapp)  # noqa: F841 (garde la référence)
