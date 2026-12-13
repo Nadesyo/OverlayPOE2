@@ -1,0 +1,754 @@
+{
+ "_note": "Zones 1.0 : niveaux et boss (poe2db 1.0, recherche du 12/12/2026), conseils de trajet (Saegida MIT + recherche), traduits.",
+ "recommended_levels": {
+  "end_of_act_1": 15,
+  "end_of_act_2": 31,
+  "end_of_act_3": 45,
+  "end_of_act_4": 53,
+  "end_of_act_5": 60,
+  "end_of_act_6": 64
+ },
+ "xp_rule": "3 + niveau // 16",
+ "zones": {
+  "g1_1": {
+   "area": "The Riverbank",
+   "lvl": 1,
+   "bosses": [
+    "The Bloated Miller"
+   ],
+   "optional": false,
+   "tip_en": "Short linear tutorial zone: keep walking forward along the path. The Bloated Miller waits at the far end; kill him to reach Clearfell Encampment.",
+   "tip_fr": "Courte zone didactique linéaire : continuez à avancer le long du chemin. The Bloated Miller attend au fond ; tuez-le pour atteindre Clearfell Encampment."
+  },
+  "g5_1": {
+   "area": "Oriath Harbour",
+   "lvl": 54,
+   "bosses": [
+    "Odyg, the Watch Sergeant"
+   ],
+   "optional": false,
+   "tip_en": "Act 5 landing zone. Head inland toward the city walls, freeing the crucified Cedrus on the way; kill Odyg, then continue to The Hideaway (Act 5 town).",
+   "tip_fr": "Zone d'atterrissage de l'acte 5. Dirigez-vous vers l'intérieur des terres en direction des murs de la ville, libérant les crucifiés Cedrus en chemin ; tuez Odyg, puis continuez vers The Hideaway (ville de l'acte 5)."
+  },
+  "g5_2": {
+   "area": "Slums of Theopolis",
+   "lvl": 54,
+   "bosses": [
+    "Ursea, Matron of the Slumborn"
+   ],
+   "optional": false,
+   "tip_en": "Links The Hideaway to The Cisterns. No waypoint here, so push straight through to The Cisterns entrance.",
+   "tip_fr": "Lie The Hideaway à The Cisterns. Pas de waypoint ici, alors continuez tout droit jusqu'à l'entrée The Cisterns."
+  },
+  "g5_3_1": {
+   "area": "The Cisterns",
+   "lvl": 55,
+   "bosses": [
+    "The Vermin Lord"
+   ],
+   "optional": false,
+   "tip_en": "Underground pass from the Slums to Plaza of Patrons. Clear the Roach Nests on the Waterwheel while passing through (Restoring the Supply).",
+   "tip_fr": "Pass souterrain des bidonvilles à Plaza of Patrons. Effacez le Roach Nests sur le Waterwheel en passant (Restaurer le ravitaillement)."
+  },
+  "g5_5": {
+   "area": "Plaza of Patrons",
+   "lvl": 55,
+   "bosses": [
+    "The Profane Colossus"
+   ],
+   "optional": false,
+   "tip_en": "Hub zone: exits to Eternal Pantheon (main route) and The Grand Arena (side). Kill the statue boss; summon Cedrus here to start Dear Veronica.",
+   "tip_fr": "Zone Hub : sorties vers Eternal Pantheon (route principale) et The Grand Arena (côté). Tuez le patron de la statue ; invoquez Cedrus ici pour démarrer Cher Veronica."
+  },
+  "g5_6": {
+   "area": "The Grand Arena",
+   "lvl": 56,
+   "bosses": [
+    "Thrax, Cyclops of Trarthus"
+   ],
+   "optional": true,
+   "tip_en": "Side dead end off Plaza of Patrons (Dear Veronica). Has a waypoint; Thrax is the arena champion.",
+   "tip_fr": "Impasse latérale désactivée Plaza of Patrons (Cher Veronica). A un waypoint ; Thrax est le champion d'arène."
+  },
+  "g5_7": {
+   "area": "Eternal Pantheon",
+   "lvl": 56,
+   "bosses": [
+    "Phanos, Last Disciple of Auria"
+   ],
+   "optional": false,
+   "tip_en": "Main route between Plaza of Patrons and The Hallowed Tombs. Phanos sits behind the 'Auria's Last Disciple' marker and is reported as optional.",
+   "tip_fr": "Itinéraire principal entre Plaza of Patrons et The Hallowed Tombs. Phanos se trouve derrière le marqueur « Dernier disciple d'Auria » et est signalé comme facultatif."
+  },
+  "g5_8_1": {
+   "area": "The Hallowed Tombs",
+   "lvl": 56,
+   "bosses": [
+    "Caelus, Blighted Knight"
+   ],
+   "optional": false,
+   "tip_en": "Three exits: back to Eternal Pantheon, on to Gardens of Cecilia (main), and a side branch to Blighted Crypt.",
+   "tip_fr": "Trois sorties : retour à Eternal Pantheon, retour à Gardens of Cecilia (principal) et une branche latérale vers Blighted Crypt."
+  },
+  "g5_8_2": {
+   "area": "Blighted Crypt",
+   "lvl": 58,
+   "bosses": [
+    "Heart of the Blight"
+   ],
+   "optional": true,
+   "tip_en": "Side dead end off The Hallowed Tombs; monsters are 2 levels higher. Summon Elwynian, go to the 'Source of the Blight' marker, destroy the Heart (outputlag also reports a Blighted Revulsion to kill there).",
+   "tip_fr": "Impasse latérale The Hallowed Tombs ; les monstres sont 2 niveaux plus élevés. Invoquez Elwynian, allez au marqueur 'Source of the Blight', détruisez le cœur (le délai de sortie signale également une révulsion flétrie pour y tuer)."
+  },
+  "g5_9": {
+   "area": "Gardens of Cecilia",
+   "lvl": 57,
+   "bosses": [],
+   "optional": false,
+   "tip_en": "Pass-through from The Hallowed Tombs to Fallen Estates. No zone boss; Hedge Maze and Anatolia (rare) are side markers.",
+   "tip_fr": "Passage de The Hallowed Tombs à Fallen Estates. Pas de chef de zone ; Hedge Maze et Anatolia (rares) sont des marqueurs latéraux."
+  },
+  "g5_10": {
+   "area": "Fallen Estates",
+   "lvl": 57,
+   "bosses": [],
+   "optional": false,
+   "tip_en": "Exits to Estate of the High Templar (main) and Den of Pleasure (side). No zone boss.",
+   "tip_fr": "Sortie vers Estate of the High Templar (principal) et Den of Pleasure (côté). Pas de chef de zone."
+  },
+  "g5_4": {
+   "area": "Den of Pleasure",
+   "lvl": 59,
+   "bosses": [
+    "Armando, the Showman"
+   ],
+   "optional": true,
+   "tip_en": "Side area (Pleasure and Pain), entered from Fallen Estates or The Undercroft. Armando waits at the 'Theater of Flesh' marker.",
+   "tip_fr": "Zone latérale (Plaisir et Douleur), saisie à partir de Fallen Estates ou The Undercroft. Armando attend au marqueur « Theater of Flesh »."
+  },
+  "g5_11": {
+   "area": "Estate of the High Templar",
+   "lvl": 58,
+   "bosses": [
+    "Siro, the Tortured Beast"
+   ],
+   "optional": false,
+   "tip_en": "Find the four Busts around the manor and put them on the plinths in The Dining Hall to fight Siro; this opens the way to The Undercroft. If a Bust cannot be picked up, re-enter the zone.",
+   "tip_fr": "Trouvez les quatre Busts autour du manoir et placez-les sur les socles en The Dining Hall pour combattre Siro ; cela ouvre la voie à The Undercroft. Si un buste ne peut pas être récupéré, entrez à nouveau dans la zone."
+  },
+  "g5_12": {
+   "area": "The Undercroft",
+   "lvl": 58,
+   "bosses": [],
+   "optional": false,
+   "tip_en": "Labyrinth linking Estate of the High Templar to Cradle of the Nine (also a Den of Pleasure entrance). No boss; Rafe is in the Makeshift Prison.",
+   "tip_fr": "Labyrinthe reliant Estate of the High Templar à Cradle of the Nine (également une entrée Den of Pleasure). Pas de patron ; Rafe est dans le Makeshift Prison."
+  },
+  "g5_13": {
+   "area": "Cradle of the Nine",
+   "lvl": 59,
+   "bosses": [
+    "Paulius, Protector of the Nine"
+   ],
+   "optional": false,
+   "tip_en": "Main route from The Undercroft to The Procession Hall. The boss is at 'The Ceremony' marker.",
+   "tip_fr": "Itinéraire principal de The Undercroft à The Procession Hall. Le boss est au marqueur « The Ceremony »."
+  },
+  "g5_14": {
+   "area": "The Procession Hall",
+   "lvl": 59,
+   "bosses": [
+    "Nero, Pontifex of Utopia"
+   ],
+   "optional": false,
+   "tip_en": "Main route from Cradle of the Nine to Noble Terraces; kill Nero on the way.",
+   "tip_fr": "Itinéraire principal de Cradle of the Nine à Noble Terraces ; tuez Néron en chemin."
+  },
+  "g5_15": {
+   "area": "Noble Terraces",
+   "lvl": 60,
+   "bosses": [
+    "Magnus, Gavel of the Saviour"
+   ],
+   "optional": false,
+   "tip_en": "Kill Magnus at 'The Order's Gavel', then pull the lever for the Sea Gate; the gates open to Square of the Saviour.",
+   "tip_fr": "Tuez Magnus au « The Order's Gavel », puis tirez le levier du Sea Gate ; les portes s'ouvrent à Square of the Saviour."
+  },
+  "g5_16": {
+   "area": "Square of the Saviour",
+   "lvl": 60,
+   "bosses": [
+    "Lumerius, the Saviour"
+   ],
+   "optional": false,
+   "tip_en": "Act 5 final zone (dead end). Objective marker reads 'Lumerius, Bringer of Utopia'; two-phase fight, cap Lightning then Fire resistance.",
+   "tip_fr": "Zone finale de l'acte 5 (impasse). Le marqueur d'objectif indique « Lumerius, porteur de l'utopie » ; combat en deux phases, plafonne la résistance à la Foudre puis au Feu."
+  },
+  "g6_1": {
+   "area": "Corrupted Expanse",
+   "lvl": 61,
+   "bosses": [],
+   "optional": false,
+   "tip_en": "Act 6 hub: connects to the town All That Remains and to all four Dreams. Each Dream is a dead end that brings you back here.",
+   "tip_fr": "Hub de l'Acte 6 : se connecte à la ville All That Remains et aux quatre Rêves. Chaque Rêve est une impasse qui vous ramène ici."
+  },
+  "g6_2": {
+   "area": "Asala's Dream",
+   "lvl": 61,
+   "bosses": [
+    "Asala, the Divine Sekhema"
+   ],
+   "optional": false,
+   "tip_en": "Dead end off Corrupted Expanse (Saving the Sekhema). Kill Asala, then return to the Expanse.",
+   "tip_fr": "Impasse Corrupted Expanse (Sauvegarder la Sekhema). Tuez Asala, puis retournez dans l'étendue."
+  },
+  "g6_3": {
+   "area": "Doryani's Dream",
+   "lvl": 61,
+   "bosses": [
+    "Doryani, the Prodigium"
+   ],
+   "optional": false,
+   "tip_en": "Dead end off Corrupted Expanse (Saving the Thaumaturge). Kill Doryani, then return to the Expanse.",
+   "tip_fr": "Impasse Corrupted Expanse (Sauvegarder le Thaumaturge). Tuez Doryani, puis retournez dans l'étendue."
+  },
+  "g6_4": {
+   "area": "Tavakai's Dream",
+   "lvl": 61,
+   "bosses": [
+    "Tavakai, the Ngakuramakoi"
+   ],
+   "optional": false,
+   "tip_en": "Dead end off Corrupted Expanse (Saving the Chieftain). Kill Tavakai, then return to the Expanse.",
+   "tip_fr": "Impasse Corrupted Expanse (Sauvegarder le chef). Tuez Tavakai, puis retournez dans l'étendue."
+  },
+  "g6_5": {
+   "area": "Oriana's Dream",
+   "lvl": 63,
+   "bosses": [
+    "Oriana, the Fractured"
+   ],
+   "optional": false,
+   "tip_en": "Opens only after Asala, Doryani and Tavakai are freed. Kill Oriana at 'Church of the Fractured'; the exit leads on to Domain of the Beast.",
+   "tip_fr": "S'ouvre seulement après qu'Asala, Doryani et Tavakai soient libérés. Tuez Oriana à « Church of the Fractured » ; la sortie mène à Domain of the Beast."
+  },
+  "g6_6_1": {
+   "area": "Domain of the Beast",
+   "lvl": 64,
+   "bosses": [],
+   "optional": false,
+   "tip_en": "Pass-through from Oriana's Dream to Nexus of Nightmare. No confirmed boss; Essences are the side objective.",
+   "tip_fr": "Passage de Oriana's Dream à Nexus of Nightmare. Pas de patron confirmé ; Essences sont l’objectif secondaire."
+  },
+  "g6_6_2": {
+   "area": "Nexus of Nightmare",
+   "lvl": 64,
+   "bosses": [
+    "The Beast"
+   ],
+   "optional": false,
+   "tip_en": "Final campaign zone: The Beast (3 phases, cap all resistances). Afterwards it connects to The Ziggurat Refuge (endgame start).",
+   "tip_fr": "Zone de campagne finale : The Beast (3 phases, plafonner toutes les résistances). Ensuite, il se connecte à The Ziggurat Refuge (début de la fin de partie)."
+  },
+  "g1_4": {
+   "area": "The Grelwood",
+   "lvl": 4,
+   "bosses": [
+    "The Brambleghast"
+   ],
+   "optional": null,
+   "tip_en": "Four points in a diamond. Find Grim Tangle or Red Vale first? Grab the waypoint and come back. Red Vale exit is usually the corner with the Brambleghast",
+   "tip_fr": "Quatre points dans un diamant. Trouver Grim Tangle ou Red Vale en premier ? Prenez le waypoint et revenez. La sortie de Red Vale est généralement le coin avec le Brambleghast"
+  },
+  "g1_6": {
+   "area": "The Grim Tangle",
+   "lvl": 6,
+   "bosses": [
+    "The Rotten Druid"
+   ],
+   "optional": null,
+   "tip_en": "Roughly up/left. Some layouts are flipped: start north, go south",
+   "tip_fr": "À peu près en haut/à gauche. Certaines dispositions sont inversées : commencez au nord, allez au sud"
+  },
+  "g1_13_1": {
+   "area": "Ogham Farmlands",
+   "lvl": 12,
+   "bosses": [
+    "Scarecrow Beast"
+   ],
+   "optional": null,
+   "tip_en": "Usually down/left, exit on the wall opposite the entrance. Una's Lute is past the broken carts",
+   "tip_fr": "Généralement en bas/gauche, sortie sur le mur opposé à l'entrée. Le luth d'Una a dépassé les chariots cassés"
+  },
+  "g1_14": {
+   "area": "The Manor Ramparts",
+   "lvl": 14,
+   "bosses": [],
+   "optional": null,
+   "tip_en": "Some layouts are flipped. Usually clockwise",
+   "tip_fr": "Certaines mises en page sont inversées. Généralement dans le sens des aiguilles d'une montre"
+  },
+  "g2_10_1": {
+   "area": "Mawdun Quarry",
+   "lvl": 17,
+   "bosses": [],
+   "optional": null,
+   "tip_en": "Roughly a Z; if lost, follow a wall",
+   "tip_fr": "Environ un Z ; si vous êtes perdu, suivez un mur"
+  },
+  "g2_5_1": {
+   "area": "Mastodon Badlands",
+   "lvl": 21,
+   "bosses": [],
+   "optional": null,
+   "tip_en": "Follow the wall opposite the waypoint",
+   "tip_fr": "Suivez le mur en face du waypoint"
+  },
+  "g2_4_2": {
+   "area": "The Lost City",
+   "lvl": 22,
+   "bosses": [],
+   "optional": null,
+   "tip_en": "A diamond with bridges at the corners. The first bridge is at the left or right end of the first rectangle. Sarcophagi give level 6-7 skill gems",
+   "tip_fr": "Un losange avec des ponts aux angles. Le premier pont se trouve à l'extrémité gauche ou droite du premier rectangle. Les sarcophages donnent des gemmes de compétence de niveau 6 à 7"
+  },
+  "g2_6": {
+   "area": "Valley of the Titans",
+   "lvl": 21,
+   "bosses": [],
+   "optional": null,
+   "tip_en": "Seals are along the walls in any direction; the third can be in the middle",
+   "tip_fr": "Les joints sont placés le long des murs dans toutes les directions ; le troisième peut être au milieu"
+  },
+  "g2_8": {
+   "area": "Deshar",
+   "lvl": 28,
+   "bosses": [],
+   "optional": null,
+   "tip_en": "Find the fallen Dekhara for the Final Letter (Shambrin in town → +2 passives). Exit is at the far end of the second building block",
+   "tip_fr": "Trouvez le Dekhara déchu pour le Final Letter (Shambrin en ville → +2 passifs). La sortie se trouve à l'extrémité du deuxième bloc de construction"
+  },
+  "g2_9_1": {
+   "area": "Path of Mourning",
+   "lvl": 29,
+   "bosses": [],
+   "optional": null,
+   "tip_en": "Go to the corner opposite the entrance. Stuck? Right bridges ×3 → top-right ×3 → bottom-right ×3, repeat",
+   "tip_fr": "Allez dans le coin en face de l'entrée. Bloqué? Ponts de droite ×3 → en haut à droite ×3 → en bas à droite ×3, répéter"
+  },
+  "g3_1": {
+   "area": "Sandswept Marsh",
+   "lvl": 33,
+   "bosses": [
+    "Rootdredge"
+   ],
+   "optional": null,
+   "tip_en": "Rootdredge (level 9 skill gem) is around the middle of the swamp. The Orok campfire is north or south of the grassland exit",
+   "tip_fr": "Rootdredge (gemme de compétence de niveau 9) se trouve au milieu du marais. Le feu de camp Orok est au nord ou au sud de la sortie des prairies"
+  },
+  "g3_4": {
+   "area": "The Venom Crypts",
+   "lvl": 35,
+   "bosses": [],
+   "optional": null,
+   "tip_en": "Start at the edge: the corpse is in the middle (follow the wall opposite the entrance). If not in the middle, it is in a corner",
+   "tip_fr": "Commencez par le bord : le cadavre est au milieu (suivez le mur opposé à l'entrée). Si ce n'est pas au milieu, c'est dans un coin"
+  },
+  "g3_2_1": {
+   "area": "Infested Barrens",
+   "lvl": 35,
+   "bosses": [],
+   "optional": null,
+   "tip_en": "Everything is on the edge — follow the wall to the checkpoint and the Matlan Waterways waypoint",
+   "tip_fr": "Tout est au bord – suivez le mur jusqu'au point de contrôle et aux voies navigables de Matlan waypoint"
+  },
+  "g3_2_2": {
+   "area": "The Matlan Waterways",
+   "lvl": 39,
+   "bosses": [],
+   "optional": null,
+   "tip_en": "Fire res recommended, don't rush",
+   "tip_fr": "Feu recommandé, ne vous précipitez pas"
+  },
+  "g3_16": {
+   "area": "Aggorat",
+   "lvl": 44,
+   "bosses": [],
+   "optional": null,
+   "tip_en": "Huge altar area with praying enemies → through the arch, the Blood Sacrifice is in the back half. The Black Chambers exit is diagonal from the altar area",
+   "tip_fr": "Immense zone d'autel avec des ennemis en prière → à travers l'arche, le sacrifice sanglant se trouve dans la moitié arrière. The Black Chambers la sortie est en diagonale par rapport à la zone de l'autel"
+  },
+  "g4_2_1": {
+   "area": "Kedge Bay",
+   "lvl": 46,
+   "bosses": [],
+   "optional": null,
+   "tip_en": "Follow it to the end to reach Journey's End",
+   "tip_fr": "Suivez-le jusqu'au bout pour atteindre Journey's End"
+  },
+  "g4_5_1": {
+   "area": "Abandoned Prison",
+   "lvl": 46,
+   "bosses": [],
+   "optional": null,
+   "tip_en": "Find the Goddess of Justice, then go to Solitary Confinement",
+   "tip_fr": "Trouvez la Déesse de la Justice, puis allez à Solitary Confinement"
+  },
+  "g4_1_1": {
+   "area": "Isle of Kin",
+   "lvl": 46,
+   "bosses": [
+    "The Blind Beast"
+   ],
+   "optional": null,
+   "tip_en": "Head away from the dock; at a wall, follow it",
+   "tip_fr": "Éloignez-vous du quai ; contre un mur, suis-le"
+  },
+  "g4_4_3": {
+   "area": "Trial of the Ancestors",
+   "lvl": 51,
+   "bosses": [],
+   "optional": null,
+   "tip_en": "Take the +2 passives and go to town",
+   "tip_fr": "Prenez les passifs +2 et allez en ville"
+  },
+  "g4_11_1b": {
+   "area": "Ngakanu",
+   "lvl": 53,
+   "bosses": [],
+   "optional": null,
+   "tip_en": "Leave the main hall and follow the wall to Heart of the Tribe. Finishing the league content here gave a Greater Jeweller's Orb (Forbidden Rites)",
+   "tip_fr": "Quittez le hall principal et suivez le mur jusqu'à Heart of the Tribe. Terminer le contenu de la ligue ici a donné un orbe de bijoutier supérieur (rites interdits)."
+  },
+  "g1_2": {
+   "area": "Clearfell",
+   "tip_en": "Entering up/left with a bridge right away: Beira and the exit are on your side, Mud Burrow across. Only one bridge: everything is across it",
+   "tip_fr": "En entrant tout de suite en haut/à gauche avec un pont : Beira et la sortie sont de votre côté, Mud Burrow en face. Un seul pont : tout est traversé"
+  },
+  "g1_3": {
+   "area": "",
+   "tip_en": "Boss is straight left/right/up/down from the entrance",
+   "tip_fr": "Le patron est tout droit à gauche/droite/haut/bas depuis l'entrée"
+  },
+  "g1_5": {
+   "area": "The Red Vale",
+   "tip_en": "Usually a spiral — keep the wall off-screen and circle one way. You hear music near an obelisk; one can spawn in the middle",
+   "tip_fr": "Généralement une spirale : gardez le mur hors de l'écran et faites un cercle dans un sens. Vous entendez de la musique près d'un obélisque ; on peut apparaître au milieu"
+  },
+  "g1_7": {
+   "area": "Cemetery of the Eternals",
+   "tip_en": "Follow the walls and take both checkpoints first. Mausoleum and tomb entrances are usually on opposite sides. An edge grave can drop an iron ring",
+   "tip_fr": "Suivez les murs et prenez d’abord les deux points de contrôle. Les entrées des mausolées et des tombes se trouvent généralement sur des côtés opposés. Une tombe de bord peut laisser tomber un anneau de fer"
+  },
+  "g1_8": {
+   "area": "",
+   "tip_en": "Boss lies on the line from the exit through the middle tile. Entered from below? It may be right of centre",
+   "tip_fr": "Le boss se trouve sur la ligne allant de la sortie à la tuile du milieu. Entré par le bas ? C'est peut-être à droite du centre"
+  },
+  "g1_9": {
+   "area": "",
+   "tip_en": "Boss is usually in the north corner or the middle. Follow the path through the middle",
+   "tip_fr": "Le boss est généralement dans le coin nord ou au milieu. Suivez le chemin au milieu"
+  },
+  "g1_11": {
+   "area": "Hunting Grounds",
+   "tip_en": "Go clockwise along the edge. A big pit means the Crowbell is close. See Ogham Farmlands or Freythorn first? Take the waypoint and come back",
+   "tip_fr": "Allez dans le sens des aiguilles d’une montre le long du bord. Une grande fosse signifie que le Crowbell est proche. Voir Ogham Farmlands ou Freythorn en premier ? Prends le waypoint et reviens"
+  },
+  "g1_12": {
+   "area": "Freythorn",
+   "tip_en": "Irregular layout. Find the last ritual first and the wisps point to the remaining ones",
+   "tip_fr": "Disposition irrégulière. Trouvez d'abord le dernier rituel et les feux follets pointent vers les autres."
+  },
+  "g1_13_2": {
+   "area": "Ogham Village",
+   "tip_en": "Follow the edge north. Hit the boss before the tools? Checkpoint to the entrance and follow the wall south",
+   "tip_fr": "Suivez le bord vers le nord. Frapper le patron avant les outils ? Checkpoint jusqu'à l'entrée et suivre le mur vers le sud"
+  },
+  "g1_15": {
+   "area": "Ogham Manor",
+   "tip_en": "On each floor find the bridge near the middle first. Floor 1 usually up/right, floors 2-3 the opposite way of the previous floor",
+   "tip_fr": "À chaque étage, trouvez d’abord le pont près du milieu. Étage 1 généralement en haut/à droite, étages 2-3 dans le sens opposé à l'étage précédent"
+  },
+  "g2_1": {
+   "area": "Vastiri Outskirts",
+   "tip_en": "Boss is down/left or down/right (roughly a Z). Stand at the cliff edge to dodge Rathbreaker's spears",
+   "tip_fr": "Le boss est en bas/gauche ou en bas/droite (à peu près un Z). Tenez-vous au bord de la falaise pour esquiver les lances de Rathbreaker"
+  },
+  "g2_10_2": {
+   "area": "Mawdun Mine",
+   "tip_en": "Boss usually due north of the entrance. Fire res recommended, watch the mines",
+   "tip_fr": "Boss généralement au nord de l’entrée. Feu recommandé, surveillez les mines"
+  },
+  "g2_2": {
+   "area": "Traitor's Passage",
+   "tip_en": "Find the wall inscription: the side with the bell is Balbala, the other is the exit. Six sister statues mean you are on track",
+   "tip_fr": "Trouvez l'inscription murale : le côté avec la cloche est Balbala, l'autre est la sortie. Six statues sœurs signifient que vous êtes sur la bonne voie"
+  },
+  "g2_3": {
+   "area": "The Halani Gates",
+   "tip_en": "Go to the corner opposite the entrance. Lightning res and a Topaz charm help",
+   "tip_fr": "Allez dans le coin en face de l'entrée. La résolution de l'éclair et un charme Topaze aident"
+  },
+  "g2_4_1": {
+   "area": "Keth",
+   "tip_en": "Follow the wall clockwise. Exit before the boss? Checkpoint back and go counter-clockwise. The boss tile has a round head-shaped building",
+   "tip_fr": "Suivez le mur dans le sens des aiguilles d’une montre. Sortir avant le patron ? Revenez au point de contrôle et allez dans le sens inverse des aiguilles d’une montre. La tuile boss a un bâtiment rond en forme de tête"
+  },
+  "g2_4_3": {
+   "area": "Buried Shrines",
+   "tip_en": "Two rectangles joined by a bridge. Bridge south→north: boss up; north→south: boss left. The Elemental Offering event gives a resistance ring",
+   "tip_fr": "Deux rectangles reliés par un pont. Pont sud → nord : patron en haut ; nord → sud : patron à gauche. L'événement d'offrande élémentaire donne un anneau de résistance"
+  },
+  "abyss_intro": {
+   "area": "",
+   "tip_en": "The Well of Souls is always top-left",
+   "tip_fr": "Le Puits des âmes est toujours en haut à gauche"
+  },
+  "g2_5_2": {
+   "area": "The Bone Pits",
+   "tip_en": "The bone arch near the entrance points to the boss",
+   "tip_fr": "L'arche osseuse près de l'entrée pointe vers le boss"
+  },
+  "g2_7": {
+   "area": "The Titan Grotto",
+   "tip_en": "Head to the far side in the direction of the entrance bridge. The boss is on a long straight bridge like the entrance. Phase 1 stand at 12 o'clock, phase 2 at 3 o'clock",
+   "tip_fr": "Dirigez-vous de l’autre côté en direction du pont d’entrée. Le patron est sur un long pont droit comme l'entrée. Phase 1 stand à 12h, phase 2 à 3h"
+  },
+  "g2_9_2": {
+   "area": "The Spires of Deshar",
+   "tip_en": "Don't miss the Sisters of Garukhan (lightning res) — G-shaped tile",
+   "tip_fr": "Ne manquez pas les Sœurs de Garukhan (résolution éclair) – Tuile en forme de G"
+  },
+  "g2_12": {
+   "area": "Dreadnought",
+   "tip_en": "Enemies leap behind you and surround you — go slowly. Roughly up/left. Lightning res recommended",
+   "tip_fr": "Les ennemis bondissent derrière vous et vous entourent – ​​avancez lentement. À peu près en haut/à gauche. Résolution Lightning recommandée"
+  },
+  "g2_12_1": {
+   "area": "",
+   "tip_en": "Enemies leap behind you and surround you — go slowly. Roughly up/left",
+   "tip_fr": "Les ennemis bondissent derrière vous et vous entourent – ​​avancez lentement. À peu près en haut/à gauche"
+  },
+  "g2_12_2": {
+   "area": "",
+   "tip_en": "Enemies leap behind you and surround you — go slowly. Roughly up/left. Lightning res recommended",
+   "tip_fr": "Les ennemis bondissent derrière vous et vous entourent – ​​avancez lentement. À peu près en haut/à gauche. Résolution Lightning recommandée"
+  },
+  "g3_3": {
+   "area": "Jungle Ruins",
+   "tip_en": "Infested Barrens = wall opposite the entrance, Venom Crypts = one cell of a 3×3 grid, Silverfist = usually the top third. Follow the bottom wall first; if not found, checkpoint back and take the other wall",
+   "tip_fr": "Infested Barrens = mur opposé à l'entrée, Venom Crypts = une cellule d'une grille 3×3, Silverfist = généralement le tiers supérieur. Suivez d’abord le mur du bas ; s'il n'est pas trouvé, revenez au point de contrôle et prenez l'autre mur"
+  },
+  "g3_7": {
+   "area": "The Azak Bog",
+   "tip_en": "The boss (a big round clearing) is where the drifting embers fly — checked in play. Usually opposite the entrance, top-right",
+   "tip_fr": "Le boss (une grande clairière ronde) est l’endroit où volent les braises dérivantes – vérifiées en jeu. Généralement en face de l'entrée, en haut à droite"
+  },
+  "g3_5": {
+   "area": "Chimeral Wetlands",
+   "tip_en": "Follow the wall to the right. Jiquani's Machinarium is on the right wall, the Temple of Chaos on the top wall",
+   "tip_fr": "Suivez le mur à droite. Jiquani's Machinarium est sur le mur de droite, le Temple du Chaos sur le mur du haut"
+  },
+  "g3_6_1": {
+   "area": "Jiquani's Machinarium",
+   "tip_en": "Blackjaw is at the far left or far right. A loot-filter sound gives away the soul core early",
+   "tip_fr": "Blackjaw est à l'extrême gauche ou à l'extrême droite. Un son de filtre à butin révèle très tôt le noyau de l'âme"
+  },
+  "g3_6_2": {
+   "area": "Jiquani's Sanctum",
+   "tip_en": "Second generator core: revive at the checkpoint and walk a bit, repeat — it spawns nearby. Reach the boss via the checkpoint at the entrance",
+   "tip_fr": "Deuxième noyau de générateur : réanimez-vous au point de contrôle et marchez un peu, répétez – il apparaît à proximité. Rejoignez le patron via le checkpoint à l'entrée"
+  },
+  "g3_8": {
+   "area": "The Drowned City",
+   "tip_en": "Waypoint at the start first. Top-right to the wall → bottom-right to the wide area with a checkpoint (ambush) → bottom-right → top-right to the exit. Molten Vault: waypoint only",
+   "tip_fr": "Waypoint au début en premier. En haut à droite jusqu'au mur → en bas à droite jusqu'à la vaste zone avec un point de contrôle (embuscade) → en bas à droite → en haut à droite jusqu'à la sortie. Coffre en fusion : waypoint uniquement"
+  },
+  "g3_9": {
+   "area": "",
+   "tip_en": "Faster to do after the campaign",
+   "tip_fr": "Plus rapide à faire après la campagne"
+  },
+  "g3_11": {
+   "area": "Apex of Filth",
+   "tip_en": "Roughly top-right or top-left. Past the big arch in the middle go left → right to the end. No boss? Go right again",
+   "tip_fr": "À peu près en haut à droite ou en haut à gauche. Après la grande arche du milieu, allez à gauche → à droite jusqu'au bout. Pas de patron ? Allez encore à droite"
+  },
+  "g3_12": {
+   "area": "Temple of Kopec",
+   "tip_en": "Each floor is a triangle with the exit at a corner. Doors only show on the minimap up close. On floor 2 the boss room is across an impassable hole",
+   "tip_fr": "Chaque étage est un triangle avec la sortie dans un coin. Les portes ne s'affichent que de près sur la mini-carte. Au 2ème étage, la salle du boss se trouve en face d'un trou infranchissable."
+  },
+  "g3_14": {
+   "area": "Utzaal",
+   "tip_en": "Same layout as The Drowned City — the boss is where you got ambushed there. Follow the large tiled road",
+   "tip_fr": "Même disposition que The Drowned City — le boss est l'endroit où vous avez été pris en embuscade. Suivre la grande route carrelée"
+  },
+  "g3_17": {
+   "area": "The Black Chambers",
+   "tip_en": "Cross the first bridge left or right and keep going the same way → checkpoint at the second bridge. Follow the bridges rising from the water",
+   "tip_fr": "Traversez le premier pont à gauche ou à droite et continuez dans le même sens → checkpoint au deuxième pont. Suivez les ponts sortant de l'eau"
+  },
+  "g4_1_2": {
+   "area": "Volcanic Warrens",
+   "tip_en": "Long and winding, the boss is at the very end",
+   "tip_fr": "Long et sinueux, le patron est à la toute fin"
+  },
+  "g4_2_2": {
+   "area": "Journey's End",
+   "tip_en": "Follow the winding path to the end. Reach Omniphobia via the checkpoint at the start",
+   "tip_fr": "Suivez le chemin sinueux jusqu'au bout. Atteindre Omniphobia via le point de contrôle au départ"
+  },
+  "g4_3_1": {
+   "area": "Whakapanu Island",
+   "tip_en": "Good XP. Take the Great White One's fin (optional) straight to Ngakanu by the island boat and give it to Kaimana in the village (no monsters there; the fin takes inventory space) → choose-one permanent reward (Kaom's Lesson: 30% defences). The island quest itself gives an uncut gem",
+   "tip_fr": "Bon XP. Apportez l'aileron du Grand Blanc (facultatif) directement en Ngakanu près du bateau de l'île et donnez-le à Kaimana dans le village (pas de monstres là-bas ; l'aileron prend de l'espace dans l'inventaire) → choisissez une récompense permanente (Leçon de Kaom : 30 % de défenses). La quête de l'île elle-même donne un joyau brut"
+  },
+  "g4_3_2": {
+   "area": "Singing Caverns",
+   "tip_en": "The Beckoning Clam quest item → pearl necklace reward, worth finding",
+   "tip_fr": "Objet de quête The Beckoning Clam → récompense de collier de perles, qui vaut la peine d'être trouvée"
+  },
+  "g4_4_1": {
+   "area": "Eye of Hinekora",
+   "tip_en": "Don't forget Navali's 5% maximum mana",
+   "tip_fr": "N'oubliez pas les 5% de mana maximum de Navali"
+  },
+  "g4_4_2": {
+   "area": "Halls of the Dead",
+   "tip_en": "Take all three resistance/attribute tattoos. Almost a straight line",
+   "tip_fr": "Prenez les trois tatouages ​​​​de résistance/attribut. Presque une ligne droite"
+  },
+  "g4_5_2": {
+   "area": "Solitary Confinement",
+   "tip_en": "Follow the wall the waves crash against",
+   "tip_fr": "Suivez le mur contre lequel les vagues s'écrasent"
+  },
+  "g4_7": {
+   "area": "Shrike Island",
+   "tip_en": "Almost a straight line. If Hinekora's Eye is missing from the sea map, you skipped talking to Matiki in the Singing Caverns",
+   "tip_fr": "Presque une ligne droite. Si l'Œil d'Hinekora est absent de la carte maritime, vous n'avez pas parlé à Matiki dans le Singing Caverns"
+  },
+  "g4_8b": {
+   "area": "Arastas",
+   "tip_en": "Nothing in the plaza. Hug the top wall for the Evening Bell (3 Exalted Orbs). Follow the coastal ridge past the village to the boss",
+   "tip_fr": "Rien sur la place. Embrassez le mur supérieur pour la cloche du soir (3 orbes exaltés). Suivez la crête côtière en passant par le village jusqu'au patron"
+  },
+  "g4_10": {
+   "area": "The Excavation",
+   "tip_en": "Pick a wall and follow it all the way to the boss",
+   "tip_fr": "Choisissez un mur et suivez-le jusqu'au boss"
+  },
+  "g4_11_1a": {
+   "area": "",
+   "tip_en": "Leave the main hall and follow the wall to Heart of the Tribe. Finishing the league content here gave a Greater Jeweller's Orb (Forbidden Rites)",
+   "tip_fr": "Quittez le hall principal et suivez le mur jusqu'à Heart of the Tribe. Terminer le contenu de la ligue ici a donné un orbe de bijoutier supérieur (rites interdits)."
+  },
+  "g4_11_2": {
+   "area": "Heart of the Tribe",
+   "tip_en": "Keep going north. A checkpoint means you took the wrong fork — go back and take the other path",
+   "tip_fr": "Continuez vers le nord. Un point de contrôle signifie que vous avez pris la mauvaise bifurcation : revenez en arrière et prenez l'autre chemin"
+  },
+  "p1_1": {
+   "area": "",
+   "tip_en": "Checkpoint hidden in the darkness bottom-left. After Isolde and Heldra, Stones of Serle is bottom-right",
+   "tip_fr": "Point de contrôle caché dans l'obscurité en bas à gauche. Après Isolde et Heldra, les Pierres de Serle sont en bas à droite"
+  },
+  "p1_2": {
+   "area": "",
+   "tip_en": "Six outer runed megaliths → Siora in the middle → wait and talk to Una",
+   "tip_fr": "Six mégalithes runiques extérieurs → Siora au milieu → attendez et parlez à Una"
+  },
+  "p1_3": {
+   "area": "",
+   "tip_en": "Holten is at the far end",
+   "tip_fr": "Holten est au fond"
+  },
+  "p1_4": {
+   "area": "",
+   "tip_en": "Wolvenhold is top-right. Holten Estate is at 9 o'clock from the Wolvenhold entrance",
+   "tip_fr": "Wolvenhold est en haut à droite. Holten Estate est à 9 heures de l'entrée de Wolvenhold"
+  },
+  "p1_5": {
+   "area": "",
+   "tip_en": "Killing Oswin = quest passives +2",
+   "tip_fr": "Tuer Oswin = passifs de quête +2"
+  },
+  "p1_6": {
+   "area": "",
+   "tip_en": "Floor 1 → stairs to floor 2 → back down to floor 1; circle the building widely. Elswyth and Wulfric in the middle",
+   "tip_fr": "Étage 1 → escaliers menant à l'étage 2 → redescendre à l'étage 1 ; faites largement le tour du bâtiment. Elswyth et Wulfric au milieu"
+  },
+  "p2_town": {
+   "area": "",
+   "tip_en": "The Khari Crossing portal is at the bottom right",
+   "tip_fr": "Le portail Khari Crossing est en bas à droite"
+  },
+  "p2_1": {
+   "area": "",
+   "tip_en": "Akthi and Anundr to the right (talk to Risu in town = passives +2). Follow the right wall to Skullmaw Stairway → Molten One's Gift (5% maximum life, right-click). Pools of Khatal to the left (bottom left), the Galai Gates to the north (top left)",
+   "tip_fr": "Akthi et Anundr à droite (parler à Risu en ville = passifs +2). Suivez le mur de droite jusqu'à l'escalier Skullmaw → Molten One's Gift (5% de vie maximum, clic droit). Bassins de Khatal à gauche (en bas à gauche), les portes Galai au nord (en haut à gauche)"
+  },
+  "p2_2": {
+   "area": "",
+   "tip_en": "Head down toward 6 o'clock following the left wall to Sel Khari Sanctuary",
+   "tip_fr": "Descendez vers 6 heures en suivant le mur de gauche jusqu'au sanctuaire de Sel Khari."
+  },
+  "p2_3": {
+   "area": "",
+   "tip_en": "Elzarah is in the far diagonal corner. Two quest pedestals: place a djinn Barya found in Interlude 2 (Yoon's Barya etc.) to choose a gem, ring or amulet",
+   "tip_fr": "Elzarah est dans le coin diagonal le plus éloigné. Deux socles de quête : placez un djinn Barya trouvé dans l'Interlude 2 (Yoon's Barya etc.) pour choisir une gemme, une bague ou une amulette"
+  },
+  "p2_5": {
+   "area": "",
+   "tip_en": "Vornas is at the end of the map",
+   "tip_fr": "Vornas est au bout de la carte"
+  },
+  "p2_6": {
+   "area": "",
+   "tip_en": "Seven Pillars next to the checkpoint at the end of the right wall: pick a blessing (changeable). The sealed door beside it opens after Sel Khari Sanctuary (Elzarah): summon Zado → talk → Qimah Reservoir",
+   "tip_fr": "Sept piliers à côté du point de contrôle au bout du mur de droite : choisissez une bénédiction (modifiable). La porte scellée à côté s'ouvre après le sanctuaire de Sel Khari (Elzarah) : invoquer Zado → parler → Réservoir Qimah"
+  },
+  "p2_7": {
+   "area": "",
+   "tip_en": "Azmadi top-right → the great Barya → talk to Zado",
+   "tip_fr": "Azmadi en haut à droite → le grand Barya → parler à Zado"
+  },
+  "p3_1": {
+   "area": "",
+   "tip_en": "Kriar Village is usually at 11 o'clock, counter-clockwise",
+   "tip_fr": "Le village de Kriar est généralement à 11 heures, dans le sens inverse des aiguilles d'une montre."
+  },
+  "p3_2": {
+   "area": "",
+   "tip_en": "Go to the end and kill Lythara → +40 spirit",
+   "tip_fr": "Allez jusqu'au bout et tuez Lythara → +40 esprit"
+  },
+  "p3_3": {
+   "area": "",
+   "tip_en": "Follow the right wall to Howling Caves. Rakkar is top-left",
+   "tip_fr": "Suivez le mur de droite jusqu’aux grottes hurlantes. Rakkar est en haut à gauche"
+  },
+  "p3_4": {
+   "area": "",
+   "tip_en": "The Yeti is at the very bottom (6 o'clock) → give the Ice Fang to Hilda in town = passives +2",
+   "tip_fr": "Le Yéti est tout en bas (6h) → donner le Croc de Glace à Hilda en ville = passifs +2"
+  },
+  "p3_5": {
+   "area": "",
+   "tip_en": "Elder Madox at 11 o'clock → pick one unique item (not a permanent reward, skip it if you're in a hurry)",
+   "tip_fr": "Elder Madox à 11 heures → choisissez un objet unique (pas une récompense permanente, sautez-le si vous êtes pressé)"
+  },
+  "p3_6": {
+   "area": "",
+   "tip_en": "Stormgore at the end of the path. ⚡ His opening lightning attack hits very hard → dodge it right away and check your lightning resistance",
+   "tip_fr": "Stormgore au bout du chemin. ⚡ Son attaque éclair d'ouverture frappe très fort → esquivez-la tout de suite et vérifiez votre résistance à la foudre"
+  },
+  "p3_7": {
+   "area": "",
+   "tip_en": "The two bosses chant a ritual until you step in → fight. Done when Zolin surrenders → talk to Doryani in town (no need to come back here)",
+   "tip_fr": "Les deux boss scandent un rituel jusqu'à ce que vous interveniez → combattez. Terminé quand Zolin se rend → parlez à Doryani en ville (pas besoin de revenir ici)"
+  }
+ }
+}

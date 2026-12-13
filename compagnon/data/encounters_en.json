@@ -1,0 +1,228 @@
+{
+  "_comment": "English client: boss names per area (poe2db.tw/us Act 1-4 and Interlude pages, 2026-10-05). Fight starts when a line from one of these speakers appears; leaving the area alive counts as a kill. Markers come from real English logs (2026-10-05..11, acts 1-4 in progress). gate=false only where the boss name or a kill signal is not confirmed yet (then a town visit always advances the step). Speaker names in the log often differ from poe2db names (Rudja, Balbala, BlackJaw, Queen of Filth...) — fix them here when you see the real log.",
+  "zones": {
+    "g1_1":    {"bosses": ["The Bloated Miller"],
+                "markers": [
+                  {"speaker": "Mortimer", "text": "Assist us", "label": "", "soon": true},
+                  {"speaker": "Mortimer", "text": "Well done", "label": "", "kill": true}
+                ]},
+    "g1_2":    {"bosses": ["Beira of the Rotten Pack"],
+                "_note": "Lullaby when you get close = soon. No death line: the cold resistance reward during the fight = kill",
+                "markers": [
+                  {"speaker": "Beira of the Rotten Pack", "text": "Sleep in ice", "label": "", "soon": true}
+                ]},
+    "g1_5":    {"bosses": ["The Rust King"],
+                "markers": [
+                  {"speaker": "Ghostly Voice", "text": "Our will persists", "label": "Obelisk 2/3"},
+                  {"speaker": "Ghostly Voice", "text": "This is our land", "label": "Obelisk 3/3", "soon": true}
+                ]},
+    "g1_7":    {"bosses": ["Lachlann of Endless Lament"],
+                "markers": [
+                  {"speaker": "Lachlann the Lost", "text": "It's open", "label": "Tomb door open"},
+                  {"speaker": "Lachlann the Lost", "text": "My family", "label": "", "soon": true},
+                  {"speaker": "Lachlann of Endless Lament", "text": "Together... at last", "label": "", "kill": true}
+                ],
+                "subzones": {"g1_8": {"boss": "Draven, the Eternal Praetor", "label": "Praetor"},
+                             "g1_9": {"boss": "Asinia, the Praetor's Consort", "label": "Consort"}}},
+    "g1_11":   {"label": "The Crowbell", "book_kill": "any",
+                "_note": "The Crowbell does not speak: Delwyn starting the hunt = soon, using the Book of Specialisation it drops = kill",
+                "markers": [
+                  {"speaker": "Delwyn", "text": "Go on, then", "label": "", "soon": true}
+                ]},
+    "g1_12":   {"bosses": ["The King in the Mists"],
+                "markers": [
+                  {"speaker": "The King in the Mists", "text": "Ko leor", "label": "Ritual 1/3"},
+                  {"speaker": "The King in the Mists", "text": "Begone", "label": "Ritual 2/3"},
+                  {"speaker": "The King in the Mists", "text": "You have your audience", "label": "Ritual 3/3", "engage": true},
+                  {"speaker": "The King in the Mists", "text": "The Wildwood's power", "label": "Phase 2", "phase": true},
+                  {"speaker": "The King in the Mists", "text": "We will meet again", "label": "", "kill": true}
+                ]},
+    "g1_13_2": {"bosses": ["The Executioner"],
+                "_note": "No death line (leaving the area = kill)",
+                "markers": [
+                  {"speaker": "Leitis", "text": "", "label": "", "soon": true}
+                ]},
+    "g1_15":   {"bosses": ["Geonor, the Putrid Wolf"], "engage_after_soon": ["Count Geonor"],
+                "_note": "Count Geonor talks to the diggers before the fight: only his lines after the Countess count as the fight",
+                "markers": [
+                  {"speaker": "The Countess", "text": "", "label": "", "soon": true},
+                  {"speaker": "Count Geonor", "text": "Open the cage", "label": "Phase 1 over", "phase": true},
+                  {"speaker": "Count Geonor", "text": "After! All! I've", "label": "Phase 2 (Wolf)", "phase": true},
+                  {"speaker": "Geonor, the Putrid Wolf", "text": "", "label": "Phase 2 (Wolf)", "phase": true},
+                  {"speaker": "The Hooded One", "text": "", "label": "", "kill": true}
+                ]},
+    "g2_1":    {"bosses": ["Rathbreaker"], "gate": false},
+    "g2_10_2": {"bosses": ["Rudja, Dread Engineer"],
+                "_note": "The first line 'Sand and steel...' plays on approach, before the fight — boss-soon only",
+                "markers": [
+                  {"speaker": "Rudja, Dread Engineer", "text": "Sand and steel", "label": "", "soon": true},
+                  {"speaker": "Risu, Faridun Defector", "text": "break the lock", "label": "", "kill": true},
+                  {"speaker": "Risu, Faridun Defector", "text": "Winds praise you", "label": "Risu rescued", "kill": true}
+                ]},
+    "g2_2":    {"bosses": ["Balbala", "Balbala, the Traitor"], "_note": "1.0 Korean log speaker: '배반자 발바라' (Balbala, the Traitor)",
+                "markers": [
+                  {"speaker": "Balbala", "text": "worthy adversary", "label": "", "kill": true},
+                  {"speaker": "Balbala, the Traitor", "text": "worthy adversary", "label": "", "kill": true}
+                ]},
+    "g2_3":    {"bosses": ["Jamanra, the Risen King"],
+                "_note": "Gate 2/3: '…all three gates…' (Korean logs: this line comes ~20 s before 'show these demons no mercy' in every run; the English run had no mercy line)",
+                "markers": [
+                  {"speaker": "Sekhema Asala", "text": "two more gates", "label": "Gate 1/3"},
+                  {"speaker": "Sekhema Asala", "text": "all three gates", "label": "Gate 2/3"},
+                  {"speaker": "Sekhema Asala", "text": "final gate is broken", "label": "Gate 3/3", "soon": true},
+                  {"speaker": "Jamanra, the Risen King", "text": "but not today", "label": "", "kill": true}
+                ]},
+    "g2_5_2":  {"bosses": ["Iktab, the Deathlord", "Ekbab, Ancient Steed"], "_note": "Only the rider Iktab speaks (Korean data: 죽음군주 이크탑). No death line"},
+    "g2_4_1":  {"bosses": ["Kabala, Constrictor Queen"], "book_kill": "engaged", "_note": "No death line: using the Book of Specialisation she drops during the fight = kill"},
+    "g2_4_3":  {"bosses": ["Azarian, the Forsaken Son"],
+                "_note": "The Water Goddess also talks before the fight, so her lines are not a fight signal",
+                "markers": [
+                  {"speaker": "Azarian, the Forsaken Son", "text": "didn't... want me", "label": "", "kill": true},
+                  {"speaker": "The Water Goddess", "text": "At last... death", "label": "Goddess set alight (done)", "done": true}
+                ]},
+    "g2_7":    {"bosses": ["Zalmarath, the Colossus"], "gate": false},
+    "g2_9_2":  {"bosses": ["Jamanra, the Risen King"], "label": "Tor Gul, the Defiler"},
+    "g2_12":   {"bosses": ["Jamanra, the Abomination"],
+                "_note": "'Die... foolish Sekhema!' comes before the death line, so it is not a kill signal",
+                "markers": [
+                  {"speaker": "The Countess", "text": "You again", "label": "", "soon": true},
+                  {"speaker": "Jamanra, the Abomination", "text": "hold this oppressor at bay", "label": "Phase 1 over", "phase": true},
+                  {"speaker": "Jamanra, the Abomination", "text": "Sands, bend to my will", "label": "Phase 2", "phase": true},
+                  {"speaker": "Jamanra, the Abomination", "text": "accomplished... nothing", "label": "", "kill": true}
+                ]},
+    "g3_3":    {"label": "Mighty Silverfist", "book_kill": "any",
+                "_note": "Silverfist does not speak: using the Book of Specialisation it drops = kill (like The Crowbell)"},
+    "g3_5":    {"bosses": ["Xyclucian, the Chimera"], "gate": false},
+    "g3_6_1":  {"bosses": ["BlackJaw", "Blackjaw, the Remnant"], "_note": "Log speaker is \"BlackJaw\". No death line: the fire resistance reward during the fight = kill"},
+    "g3_6_2":  {"bosses": ["Zicoatl, Warden of the Core"], "silent": true,
+                "_note": "Zicoatl does not speak: after Alva's 'remove it from the giant construct' (soon), leaving the area = kill",
+                "markers": [
+                  {"speaker": "Alva", "text": "largest Soul Core", "label": "Soul Core found"},
+                  {"speaker": "Alva", "text": "Soul Core is charged", "label": "Generator done"},
+                  {"speaker": "Alva", "text": "remove it from the giant construct", "label": "", "soon": true}
+                ]},
+    "g3_7":    {"bosses": ["Ignagduk, the Bog Witch"]},
+    "g3_8":    {"subzones": {"g3_9": {"boss": "Mektul, the Forgemaster", "label": "Mektul (The Molten Vault)"}}},
+    "g3_11":   {"bosses": ["Queen of Filth", "The Queen of Filth"], "_note": "Log speaker has no \"The\". No death line (leaving the area = kill)"},
+    "g3_12":   {"bosses": ["Ketzuli, High Priest of the Sun"],
+                "markers": [
+                  {"speaker": "Alva", "text": "The apex - it's opening", "label": "Dais investigated"}
+                ]},
+    "g3_14":   {"bosses": ["Viper Napuatzi"],
+                "_note": "She talks with Alva before the fight (soon); the fight starts after 'every drop of Vaal blood'. No death line",
+                "markers": [
+                  {"speaker": "Viper Napuatzi", "text": "Your rampage ends here", "label": "", "soon": true},
+                  {"speaker": "Viper Napuatzi", "text": "Which one of you", "label": "", "soon": true},
+                  {"speaker": "Viper Napuatzi", "text": "Take her", "label": "", "soon": true},
+                  {"speaker": "Viper Napuatzi", "text": "Bring her to Doryani", "label": "", "soon": true}
+                ]},
+    "g3_17":   {"label": "Doryani",
+                "_note": "Doryani talks from the moment you enter, so his name is not a fight signal: the boss room line starts it. Phase 2 = 'This is not over yet' (Korean logs: 아직 끝이 아니다 in almost every run, 치명적이진 않아 only sometimes)",
+                "markers": [
+                  {"speaker": "Doryani", "text": "at the eve of the end", "label": "", "engage": true},
+                  {"speaker": "Doryani", "text": "This is not over yet", "label": "Phase 2", "phase": true},
+                  {"speaker": "Doryani", "text": "All that I sacrificed", "label": "", "kill": true}
+                ]},
+    "g4_2_2":  {"label": "Omniphobia",
+                "gate_last": true,
+                "_note": "Hartlin (first visit) → Dannig in town → come back for Omniphobia. Hartlin is only a progress marker; the kill gate is on the second visit. Omniphobia does not speak: The Raven's 'parting gift' starts the fight, leaving the area = kill",
+                "markers": [
+                  {"speaker": "Captain Hartlin", "text": "None may leave this accursed island", "label": "Captain Hartlin fight"},
+                  {"speaker": "Captain Hartlin", "text": "Do not... believe his lies", "label": "Hartlin dead → Verisium ingot → town"},
+                  {"speaker": "The Raven", "text": "parting gift", "label": "", "engage": true}
+                ]},
+    "g4_3_1":  {"label": "Great White One", "gate": false},
+    "g4_3_2":  {"bosses": ["Diamora, the Song of Death"],
+                "_note": "Her own last line does not always come (2026-10-11 run): Matiki's 'Good work' also = kill",
+                "markers": [
+                  {"speaker": "Matiki", "text": "seductive fiend", "label": "", "soon": true},
+                  {"speaker": "Matiki", "text": "Good work", "label": "", "kill": true},
+                  {"speaker": "Diamora, the Song of Death", "text": "We could have been", "label": "", "kill": true}
+                ]},
+    "g4_5_2":  {"bosses": ["The Prisoner"],
+                "markers": [
+                  {"speaker": "The Hooded One", "text": "we must find the others", "label": "", "kill": true}
+                ]},
+    "g4_1_2":  {"bosses": ["Krutog, Lord of Kin"],
+                "markers": [
+                  {"speaker": "The Hooded One", "text": "Look for the last piece", "label": "", "kill": true}
+                ]},
+    "g4_7":    {"label": "Scourge of the Skies", "_note": "The boss does not speak: the Hooded One's line after the kill",
+                "markers": [
+                  {"speaker": "The Hooded One", "text": "This is the final piece", "label": "", "kill": true}
+                ]},
+    "g4_4_1":  {"task_label": "Trial",
+                "_note": "All three trial lines confirmed in the log (2026-10-11): '… smiles upon your strength / bravery / fluidity'",
+                "markers": [
+                  {"speaker": "Kaom", "text": "smiles upon", "label": "", "task": "Kaom"},
+                  {"speaker": "Maata", "text": "smiles upon", "label": "", "task": "Maata"},
+                  {"speaker": "Rakiata", "text": "smiles upon", "label": "", "task": "Rakiata"}
+                ]},
+    "g4_4_2":  {"bosses": ["Yama The White"],
+                "_note": "Hinekora says two lines per trial (start, end) in a fixed order: the end lines mark trial 1/3~3/3. Yama's 'You are not worthy!' is a mid-fight line, the kill is 'You are worthy.'",
+                "markers": [
+                  {"speaker": "Hinekora", "text": "The cycle of life continues", "label": "Trial 1/3"},
+                  {"speaker": "Hinekora", "text": "The sea holds many secrets", "label": "Trial 2/3"},
+                  {"speaker": "Hinekora", "text": "warrior emerges from the caldera", "label": "Trial 3/3"},
+                  {"speaker": "Navali", "text": "one final challenge", "label": "", "soon": true},
+                  {"speaker": "Yama The White", "text": "You are worthy", "label": "", "kill": true}
+                ]},
+    "g4_8b":   {"label": "Torvian, Hand of the Saviour",
+                "_note": "Torvian does not speak: Vel Anxa's shout starts the fight, leaving the area = kill. The Lorandis / Benedictus event lines before it are not the fight",
+                "markers": [
+                  {"speaker": "Vel Anxa, of the Order", "text": "Torvian! Crush the intruder", "label": "", "engage": true}
+                ]},
+    "g4_10":   {"bosses": ["Benedictus, First Herald of Utopia"],
+                "_note": "Tavakai / Makoru lines after the kill are not a fight (the Tavakai fight is g4_11_2)",
+                "markers": [
+                  {"speaker": "The Countess", "text": "deal with them", "label": "", "soon": true},
+                  {"speaker": "Benedictus, First Herald of Utopia", "text": "For the Saviour", "label": "", "kill": true}
+                ]},
+    "g4_11_2": {"bosses": ["Tavakai", "Tavakai, the Chieftain"],
+                "_note": "Log speaker is just \"Tavakai\"",
+                "markers": [
+                  {"speaker": "Tavakai", "text": "Aid me Ancestors", "label": "Phase 2", "phase": true},
+                  {"speaker": "Tukohama", "text": "is not the Way", "label": "Phase 3", "phase": true},
+                  {"speaker": "Tavakai", "text": "what have I done", "label": "", "kill": true}
+                ]},
+    "p1_1":    {"bosses": ["Heldra of the Black Pyre", "Isolde of the White Shroud"], "_note": "Names confirmed in the log. No death line: leaving the area = kill"},
+    "p1_2":    {"bosses": ["Siora, Blade of the Mists"],
+                "_note": "No phase 2: the Korean '변하는 건 없다' line came 6-8 s before death in some runs only (not in the English run)",
+                "markers": [
+                  {"speaker": "Siora, Blade of the Mists", "text": "The Mists remain", "label": "", "kill": true}
+                ]},
+    "p1_5":    {"bosses": ["Oswin, The Dread Warden", "Oswin, the Dread Warden"], "book_kill": "engaged",
+                "_note": "Log speaker has a capital \"The\". His last line varies (Korean logs: two kinds); using the Jailer's Ledger in the fight also = kill",
+                "markers": [
+                  {"speaker": "Oswin, The Dread Warden", "text": "flay you slow", "label": "", "kill": true}
+                ]},
+    "p1_6":    {"bosses": ["Thane Wulfric", "Lady Elswyth"], "_note": "Names confirmed in the log. No death line: leaving the area = kill. The Korean phase-2 line (Wulfric transforms) appeared in only 1 of the Korean runs and not in the English run"},
+    "p2_1":    {"bosses": ["Akthi, the Final Sting", "Anundr, the Sandworm"], "gate": false},
+    "p2_3":    {"bosses": ["Elzarah, the Cobra Lord"],
+                "_note": "'The Serpent Clan rises once more!' is her first line; the death line is 'shall rise again'",
+                "markers": [
+                  {"speaker": "Elzarah, the Cobra Lord", "text": "shall rise again", "label": "", "kill": true}
+                ]},
+    "p2_5":    {"bosses": ["Vornas, the Fell Flame"], "gate": false},
+    "p2_7":    {"bosses": ["Azmadi, the Faridun Prince"],
+                "_note": "His last line varies per run (Korean logs had two others): 'My empire... unborn...' seen 2026-10-11",
+                "markers": [
+                  {"speaker": "Azmadi, the Faridun Prince", "text": "My empire... unborn", "label": "", "kill": true}
+                ]},
+    "p3_2":    {"bosses": ["Lythara, The Wayward Spear", "Lythara, the Wayward Spear"],
+                "_note": "Log speaker has a capital \"The\". Last line 'Argh... was I...?' then the spirit reward (also = kill)",
+                "markers": [
+                  {"speaker": "Lythara, The Wayward Spear", "text": "Argh... was I", "label": "", "kill": true}
+                ]},
+    "p3_3":    {"bosses": ["Rakkar, the Frozen Talon"], "gate": false},
+    "p3_4":    {"bosses": ["The Abominable Yeti"], "gate": false},
+    "p3_6":    {"bosses": ["Stormgore", "Stormgore, the Guardian"], "_note": "Log speaker is just \"Stormgore\" (same as the Korean log). No death line: leaving the area = kill"},
+    "p3_7":    {"bosses": ["Zelina, Blood Priestess", "Zolin, Blood Priest"], "gate": false,
+                "_note": "Ritual chants in Vaal (<i>{...}) come long before the arena: shown as a marker, not the one-line panel. Speaker names confirmed in the English log (2026-10-11). Kill line from an older log: 'Enough, we submit!' (speaker names still to check in an English log)",
+                "markers": [
+                  {"speaker": "Zelina, Blood Priestess", "text": "<i>{", "label": "Ritual chant — boss ahead"},
+                  {"speaker": "Zolin, Blood Priest", "text": "<i>{", "label": "Ritual chant — boss ahead"},
+                  {"speaker": "Zolin, Blood Priest", "text": "we submit", "label": "", "kill": true}
+                ]}
+  }
+}

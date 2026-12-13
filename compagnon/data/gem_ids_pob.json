@@ -1,0 +1,5796 @@
+{
+ "_comment": "Path of Building(PoE2) Data/Gems.lua 에서 생성 — tools/update_gem_ids.py",
+ "ids": {
+  "SkillGemAlchemistsBoon": {
+   "name": "Alchemist's Boon",
+   "spirit": true
+  },
+  "SkillGemAncestralCry": {
+   "name": "Ancestral Cry",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "projectile",
+    "fire"
+   ],
+   "weapon": "Any Melee Martial Weapon or Unarmed"
+  },
+  "SkillGemAncestralWarriorTotem": {
+   "name": "Ancestral Warrior Totem",
+   "spirit": false,
+   "tags": [
+    "totem",
+    "attack",
+    "melee"
+   ],
+   "weapon": "One Hand Mace, Two Hand Mace"
+  },
+  "SkillGemAncientGifts": {
+   "name": "Wildwood's Gifts",
+   "spirit": true
+  },
+  "SkillGemAnimusExchange": {
+   "name": "Animus Exchange",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemAnimusSplinters": {
+   "name": "Animus Splinters",
+   "spirit": false
+  },
+  "SkillGemArc": {
+   "name": "Arc",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "lightning"
+   ]
+  },
+  "SkillGemArchmage": {
+   "name": "Archmage",
+   "spirit": true,
+   "tags": [
+    "lightning"
+   ]
+  },
+  "SkillGemArchonOfChayula": {
+   "name": "Archon of Chayula",
+   "spirit": true,
+   "tags": [
+    "attack",
+    "physical",
+    "chaos"
+   ],
+   "weapon": "Any Martial Weapon"
+  },
+  "SkillGemArcticArmour": {
+   "name": "Arctic Armour",
+   "spirit": true,
+   "tags": [
+    "spell",
+    "cold"
+   ]
+  },
+  "SkillGemArmourBreaker": {
+   "name": "Armour Breaker",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical"
+   ],
+   "weapon": "One Hand Mace, Two Hand Mace"
+  },
+  "SkillGemArmourPiercingRounds": {
+   "name": "Armour Piercing Rounds",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "physical"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemArtilleryBallista": {
+   "name": "Siege Ballista",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "totem",
+    "projectile",
+    "fire"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemAscendancyAlignFate": {
+   "name": "Align Fate",
+   "spirit": true
+  },
+  "SkillGemAscendancyAncestralSpirits": {
+   "name": "Ancestral Spirits",
+   "spirit": false,
+   "tags": [
+    "minion"
+   ]
+  },
+  "SkillGemAscendancyApocalypse": {
+   "name": "Apocalypse",
+   "spirit": true,
+   "tags": [
+    "spell",
+    "lightning",
+    "cold",
+    "fire"
+   ]
+  },
+  "SkillGemAscendancyBleedingConcoction": {
+   "name": "Bleeding Concoction",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "physical"
+   ],
+   "weapon": "Unarmed"
+  },
+  "SkillGemAscendancyBloodBoil": {
+   "name": "Blood Boil",
+   "spirit": true,
+   "tags": [
+    "physical"
+   ]
+  },
+  "SkillGemAscendancyCorpseBeetles": {
+   "name": "Kelari's Malediction",
+   "spirit": false,
+   "tags": [
+    "minion"
+   ]
+  },
+  "SkillGemAscendancyDemonForm": {
+   "name": "Demon Form",
+   "spirit": false
+  },
+  "SkillGemAscendancyElementalExpression": {
+   "name": "Elemental Expression",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "lightning",
+    "cold",
+    "fire"
+   ]
+  },
+  "SkillGemAscendancyElementalStorm": {
+   "name": "Elemental Storm",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning",
+    "cold",
+    "fire"
+   ]
+  },
+  "SkillGemAscendancyEncasedInJade": {
+   "name": "Encase in Jade",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "physical"
+   ]
+  },
+  "SkillGemAscendancyExplosiveConcoction": {
+   "name": "Explosive Concoction",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "fire"
+   ],
+   "weapon": "Unarmed"
+  },
+  "SkillGemAscendancyFireSpellOnHit": {
+   "name": "Fire Spell on Hit",
+   "spirit": true,
+   "tags": [
+    "fire"
+   ]
+  },
+  "SkillGemAscendancyFulminatingConcoction": {
+   "name": "Fulminating Concoction",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "lightning"
+   ],
+   "weapon": "Unarmed"
+  },
+  "SkillGemAscendancyHollowFocus": {
+   "name": "Hollow Focus",
+   "spirit": false,
+   "tags": [
+    "attack"
+   ],
+   "weapon": "Any Melee Martial Weapon"
+  },
+  "SkillGemAscendancyHollowForm": {
+   "name": "Hollow Form",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Any Melee Martial Weapon"
+  },
+  "SkillGemAscendancyHollowResonance": {
+   "name": "Hollow Resonance",
+   "spirit": false,
+   "tags": [
+    "attack"
+   ],
+   "weapon": "Any non-Talisman Melee Martial Weapon"
+  },
+  "SkillGemAscendancyInevitableAgony": {
+   "name": "Inevitable Agony",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemAscendancyInfuseWeapon": {
+   "name": "Elemental Surge",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "lightning",
+    "cold",
+    "fire"
+   ]
+  },
+  "SkillGemAscendancyIntoTheBreach": {
+   "name": "Into the Breach",
+   "spirit": true
+  },
+  "SkillGemAscendancyLifeRemnants": {
+   "name": "Life Remnants",
+   "spirit": true
+  },
+  "SkillGemAscendancyManifestWeapon": {
+   "name": "Manifest Weapon",
+   "spirit": false,
+   "tags": [
+    "minion"
+   ],
+   "weapon": "Any Melee Martial Weapon"
+  },
+  "SkillGemAscendancyMeditate": {
+   "name": "Meditate",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemAscendancyMirageDeadeye": {
+   "name": "Mirage Deadeye",
+   "spirit": true,
+   "weapon": "Spear, Bow, Crossbow"
+  },
+  "SkillGemAscendancyMomentOfVulnerability": {
+   "name": "Moment of Vulnerability",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemAscendancyPoisonousConcoction": {
+   "name": "Acidic Concoction",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "physical"
+   ],
+   "weapon": "Unarmed"
+  },
+  "SkillGemAscendancyRitualSacrifice": {
+   "name": "Ritual Sacrifice",
+   "spirit": true
+  },
+  "SkillGemAscendancyShatteringConcoction": {
+   "name": "Shattering Concoction",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "cold"
+   ],
+   "weapon": "Unarmed"
+  },
+  "SkillGemAscendancySorceryWard": {
+   "name": "Sorcery Ward",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning",
+    "cold",
+    "fire"
+   ]
+  },
+  "SkillGemAscendancySummonFireDjinn": {
+   "name": "Ruzhan, the Blazing Sword",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "fire"
+   ]
+  },
+  "SkillGemAscendancySummonInfernalHound": {
+   "name": "Summon Infernal Hound",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "fire"
+   ]
+  },
+  "SkillGemAscendancySummonSandDjinn": {
+   "name": "Kelari, the Tainted Sands",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "physical"
+   ]
+  },
+  "SkillGemAscendancySummonWaterDjinn": {
+   "name": "Navira, the Last Mirage",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "cold"
+   ]
+  },
+  "SkillGemAscendancySupportingFire": {
+   "name": "Supporting Fire",
+   "spirit": false,
+   "tags": [
+    "minion"
+   ]
+  },
+  "SkillGemAscendancyTemperWeapon": {
+   "name": "Temper Weapon",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "fire"
+   ],
+   "weapon": "Any non-Talisman Melee Martial Weapon"
+  },
+  "SkillGemAscendancyTemporalRift": {
+   "name": "Temporal Rift",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemAscendancyTimeFreeze": {
+   "name": "Time Freeze",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemAscendancyTimeSnap": {
+   "name": "Time Snap",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemAscendancyUnboundAvatar": {
+   "name": "Unbound Avatar",
+   "spirit": true,
+   "tags": [
+    "lightning",
+    "cold",
+    "fire"
+   ]
+  },
+  "SkillGemAscendancyVirtuousBarrier": {
+   "name": "Virtuous Barrier",
+   "spirit": true
+  },
+  "SkillGemAscendancyVividStampede": {
+   "name": "Vivid Stampede",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "lightning"
+   ],
+   "weapon": "Any Martial Weapon, Unarmed"
+  },
+  "SkillGemAscendancyVoidIllusion": {
+   "name": "Void Illusion",
+   "spirit": false,
+   "tags": [
+    "attack"
+   ],
+   "weapon": "Any Martial Weapon, Unarmed"
+  },
+  "SkillGemAscendanyMetaDeadeyeMarks": {
+   "name": "Called Shots",
+   "spirit": true
+  },
+  "SkillGemAttrition": {
+   "name": "Attrition",
+   "spirit": true
+  },
+  "SkillGemAzmerianSwarm": {
+   "name": "Azmerian Swarms",
+   "spirit": true,
+   "tags": [
+    "minion",
+    "physical",
+    "lightning",
+    "cold",
+    "fire"
+   ]
+  },
+  "SkillGemAzmerianWolf": {
+   "name": "Azmerian Wolf",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "physical"
+   ]
+  },
+  "SkillGemBallLightning": {
+   "name": "Ball Lightning",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "lightning"
+   ]
+  },
+  "SkillGemBarkskin": {
+   "name": "Barkskin",
+   "spirit": true
+  },
+  "SkillGemBarrage": {
+   "name": "Barrage",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ],
+   "weapon": "Spear, Bow"
+  },
+  "SkillGemBarrierInvocation": {
+   "name": "Barrier Invocation",
+   "spirit": true
+  },
+  "SkillGemBearFuryOfTheMountain": {
+   "name": "Fury of the Mountain",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Talisman"
+  },
+  "SkillGemBearMaul": {
+   "name": "Maul",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Talisman"
+  },
+  "SkillGemBearRampage": {
+   "name": "Rampage",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Talisman"
+  },
+  "SkillGemBerserk": {
+   "name": "Berserk",
+   "spirit": true
+  },
+  "SkillGemBitterDead": {
+   "name": "Bitter Dead",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "cold"
+   ]
+  },
+  "SkillGemBlackPowderBlitz": {
+   "name": "Black Powder Blitz",
+   "spirit": true,
+   "tags": [
+    "physical",
+    "fire"
+   ]
+  },
+  "SkillGemBlasphemy": {
+   "name": "Blasphemy",
+   "spirit": true
+  },
+  "SkillGemBlink": {
+   "name": "Blink",
+   "spirit": true,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemBloodHunt": {
+   "name": "Blood Hunt",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemBloodhoundsMark": {
+   "name": "Bloodhound's Mark",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "physical"
+   ]
+  },
+  "SkillGemBoneBlast": {
+   "name": "Bone Blast",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "physical"
+   ]
+  },
+  "SkillGemBoneCage": {
+   "name": "Bone Cage",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "physical"
+   ]
+  },
+  "SkillGemBoneOffering": {
+   "name": "Bone Offering",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "physical"
+   ]
+  },
+  "SkillGemBoneshatter": {
+   "name": "Boneshatter",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "One Hand Mace, Two Hand Mace"
+  },
+  "SkillGemBonestorm": {
+   "name": "Bonestorm",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "physical"
+   ]
+  },
+  "SkillGemBriarpatch": {
+   "name": "Briarpatch",
+   "spirit": true,
+   "tags": [
+    "spell",
+    "physical"
+   ]
+  },
+  "SkillGemCastCurseOnBlock": {
+   "name": "Curse on Block",
+   "spirit": true
+  },
+  "SkillGemCastOnBlock": {
+   "name": "Cast on Block",
+   "spirit": true
+  },
+  "SkillGemCastOnCharmUse": {
+   "name": "Cast on Charm Use",
+   "spirit": true
+  },
+  "SkillGemCastOnCritical": {
+   "name": "Cast on Critical",
+   "spirit": true
+  },
+  "SkillGemCastOnDodge": {
+   "name": "Cast on Dodge",
+   "spirit": true
+  },
+  "SkillGemCastOnElementalAilment": {
+   "name": "Cast on Elemental Ailment",
+   "spirit": true,
+   "tags": [
+    "lightning",
+    "cold",
+    "fire"
+   ]
+  },
+  "SkillGemCastOnMeleeKill": {
+   "name": "Cast on Melee Kill",
+   "spirit": true
+  },
+  "SkillGemCastOnMeleeStun": {
+   "name": "Cast on Melee Stun",
+   "spirit": true
+  },
+  "SkillGemCastOnMinionDeath": {
+   "name": "Cast on Minion Death",
+   "spirit": true,
+   "tags": [
+    "minion"
+   ]
+  },
+  "SkillGemChaosbolt": {
+   "name": "Chaos Bolt",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "chaos"
+   ]
+  },
+  "SkillGemChaoticInfusion": {
+   "name": "Chaotic Surge",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "chaos"
+   ]
+  },
+  "SkillGemChargeInfusion": {
+   "name": "Charge Regulation",
+   "spirit": true
+  },
+  "SkillGemChargedStaff": {
+   "name": "Charged Staff",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "attack",
+    "lightning"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemClusterGrenade": {
+   "name": "Cluster Grenade",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "fire"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemCoilingBolts": {
+   "name": "Coiling Bolts",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "chaos"
+   ]
+  },
+  "SkillGemColdSnap": {
+   "name": "Snap",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning",
+    "cold",
+    "fire"
+   ]
+  },
+  "SkillGemCombatFrenzy": {
+   "name": "Combat Frenzy",
+   "spirit": true
+  },
+  "SkillGemComet": {
+   "name": "Comet",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "cold"
+   ]
+  },
+  "SkillGemConductiveRunes": {
+   "name": "Conductive Runes",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "lightning"
+   ]
+  },
+  "SkillGemContagion": {
+   "name": "Contagion",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "chaos"
+   ]
+  },
+  "SkillGemConvalescence": {
+   "name": "Convalescence",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemCorpseCloud": {
+   "name": "Decompose",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "fire",
+    "chaos"
+   ]
+  },
+  "SkillGemCorpsewadeCorpseCloud": {
+   "name": "Decompose",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "fire",
+    "chaos"
+   ]
+  },
+  "SkillGemCracklingPalm": {
+   "name": "Crackling Palm",
+   "spirit": true,
+   "tags": [
+    "attack",
+    "lightning"
+   ],
+   "weapon": "Unarmed"
+  },
+  "SkillGemCrossbowRequiem": {
+   "name": "Requiem",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "cold"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemCrushingFear": {
+   "name": "Crushing Fear",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical",
+    "chaos"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemCullTheWeak": {
+   "name": "Cull The Weak",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemDarkEffigy": {
+   "name": "Dark Effigy",
+   "spirit": false,
+   "tags": [
+    "totem",
+    "spell",
+    "projectile",
+    "chaos"
+   ]
+  },
+  "SkillGemDefianceBanner": {
+   "name": "Defiance Banner",
+   "spirit": false
+  },
+  "SkillGemDespair": {
+   "name": "Despair",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "chaos"
+   ]
+  },
+  "SkillGemDetonateDead": {
+   "name": "Detonate Dead",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "physical",
+    "fire"
+   ]
+  },
+  "SkillGemDetonateLiving": {
+   "name": "Detonate Living",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "physical"
+   ]
+  },
+  "SkillGemDetonateMinion": {
+   "name": "Detonate Minion",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "fire"
+   ]
+  },
+  "SkillGemDetonatingArrow": {
+   "name": "Detonating Arrow",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "fire"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemDiscipline": {
+   "name": "Discipline",
+   "spirit": true
+  },
+  "SkillGemDisengage": {
+   "name": "Disengage",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemDreadBanner": {
+   "name": "Dread Banner",
+   "spirit": false
+  },
+  "SkillGemEarthquake": {
+   "name": "Earthquake",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "One Hand Mace, Two Hand Mace"
+  },
+  "SkillGemEarthshatter": {
+   "name": "Earthshatter",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "One Hand Mace, Two Hand Mace"
+  },
+  "SkillGemElectrocutingArrow": {
+   "name": "Electrocuting Arrow",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "lightning"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemElementalConflux": {
+   "name": "Elemental Conflux",
+   "spirit": true,
+   "tags": [
+    "lightning",
+    "cold",
+    "fire"
+   ]
+  },
+  "SkillGemElementalInvocation": {
+   "name": "Elemental Invocation",
+   "spirit": true,
+   "tags": [
+    "lightning",
+    "cold",
+    "fire"
+   ]
+  },
+  "SkillGemElementalSundering": {
+   "name": "Elemental Sundering",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "lightning",
+    "cold",
+    "fire"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemElementalWeakness": {
+   "name": "Elemental Weakness",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning",
+    "cold",
+    "fire"
+   ]
+  },
+  "SkillGemEmberFusillade": {
+   "name": "Ember Fusillade",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "fire"
+   ]
+  },
+  "SkillGemEmergencyReload": {
+   "name": "Emergency Reload",
+   "spirit": true,
+   "weapon": "Crossbow"
+  },
+  "SkillGemEnervatingNova": {
+   "name": "Enervating Nova",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning"
+   ]
+  },
+  "SkillGemEnfeeble": {
+   "name": "Enfeeble",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemEntangle": {
+   "name": "Entangle",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "physical"
+   ]
+  },
+  "SkillGemEscapeShot": {
+   "name": "Escape Shot",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "cold"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemEssenceDrain": {
+   "name": "Essence Drain",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "chaos"
+   ]
+  },
+  "SkillGemEternalMarch": {
+   "name": "Eternal March",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "minion"
+   ]
+  },
+  "SkillGemEternalRage": {
+   "name": "Eternal Rage",
+   "spirit": true
+  },
+  "SkillGemExplodingPoisonToad": {
+   "name": "Bursting Fen Toad",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "physical",
+    "chaos"
+   ]
+  },
+  "SkillGemExplosiveGrenade": {
+   "name": "Explosive Grenade",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "fire"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemExplosiveShot": {
+   "name": "Explosive Shot",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "fire"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemExplosiveSpear": {
+   "name": "Explosive Spear",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "fire"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemExplosiveTransmutation": {
+   "name": "Explosive Transmutation",
+   "spirit": true,
+   "tags": [
+    "spell",
+    "physical",
+    "lightning",
+    "cold",
+    "fire",
+    "chaos"
+   ]
+  },
+  "SkillGemExsanguinate": {
+   "name": "Exsanguinate",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "physical"
+   ]
+  },
+  "SkillGemEyeOfWinter": {
+   "name": "Eye of Winter",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "cold"
+   ]
+  },
+  "SkillGemFallingThunder": {
+   "name": "Falling Thunder",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "projectile",
+    "lightning"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemFangsOfFrost": {
+   "name": "Fangs of Frost",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "cold"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemFeastOfFlesh": {
+   "name": "Feast of Flesh",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemFeralInvocation": {
+   "name": "Feral Invocation",
+   "spirit": true,
+   "weapon": "Talisman"
+  },
+  "SkillGemFerociousRoar": {
+   "name": "Ferocious Roar",
+   "spirit": false,
+   "weapon": "Talisman"
+  },
+  "SkillGemFireball": {
+   "name": "Fireball",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "fire"
+   ]
+  },
+  "SkillGemFirebolt": {
+   "name": "Firebolt",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "fire"
+   ]
+  },
+  "SkillGemFirestorm": {
+   "name": "Firestorm",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "fire"
+   ]
+  },
+  "SkillGemFlameWall": {
+   "name": "Flame Wall",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "fire"
+   ]
+  },
+  "SkillGemFlameblast": {
+   "name": "Flameblast",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "fire"
+   ]
+  },
+  "SkillGemFlashGrenade": {
+   "name": "Flash Grenade",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemFlickerStrike": {
+   "name": "Flicker Strike",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemForgeHammer": {
+   "name": "Forge Hammer",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "fire"
+   ],
+   "weapon": "One Hand Mace, Two Hand Mace"
+  },
+  "SkillGemFortifyingCry": {
+   "name": "Fortifying Cry",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical"
+   ],
+   "weapon": "Armoured Shield"
+  },
+  "SkillGemFragmentationRounds": {
+   "name": "Fragmentation Rounds",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemFragmentsOfThePast": {
+   "name": "Fragments Of The Past",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "cold"
+   ],
+   "weapon": "Any Martial Weapon, Unarmed"
+  },
+  "SkillGemFreezingMark": {
+   "name": "Freezing Mark",
+   "spirit": false,
+   "tags": [
+    "cold"
+   ]
+  },
+  "SkillGemFreezingSalvo": {
+   "name": "Freezing Salvo",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "cold"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemFreezingShards": {
+   "name": "Freezing Shards",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "cold"
+   ]
+  },
+  "SkillGemFrostBomb": {
+   "name": "Frost Bomb",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "cold"
+   ]
+  },
+  "SkillGemFrostDarts": {
+   "name": "Frost Darts",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "cold"
+   ]
+  },
+  "SkillGemFrostWall": {
+   "name": "Frost Wall",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "cold"
+   ]
+  },
+  "SkillGemFrostbolt": {
+   "name": "Frostbolt",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "cold"
+   ]
+  },
+  "SkillGemFrostflameNova": {
+   "name": "Frostflame Nova",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "cold",
+    "fire"
+   ]
+  },
+  "SkillGemFrozenLocus": {
+   "name": "Frozen Locus",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "cold"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemFulmination": {
+   "name": "Fulmination",
+   "spirit": true,
+   "tags": [
+    "lightning"
+   ]
+  },
+  "SkillGemFuriousSlam": {
+   "name": "Furious Slam",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Talisman"
+  },
+  "SkillGemFuturePast": {
+   "name": "Future-Past",
+   "spirit": true
+  },
+  "SkillGemGalvanicField": {
+   "name": "Galvanic Field",
+   "spirit": true,
+   "tags": [
+    "spell",
+    "lightning"
+   ]
+  },
+  "SkillGemGalvanicShards": {
+   "name": "Galvanic Shards",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "lightning"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemGasArrow": {
+   "name": "Gas Arrow",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "fire",
+    "chaos"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemGasGrenade": {
+   "name": "Gas Grenade",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "fire",
+    "chaos"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemGatheringStorm": {
+   "name": "Gathering Storm",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "lightning"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemGelidPalm": {
+   "name": "Gelid Palm",
+   "spirit": true,
+   "tags": [
+    "attack",
+    "cold"
+   ],
+   "weapon": "Unarmed"
+  },
+  "SkillGemGeminiSurge": {
+   "name": "Gemini Surge",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "cold",
+    "fire"
+   ]
+  },
+  "SkillGemGhostDance": {
+   "name": "Ghost Dance",
+   "spirit": true
+  },
+  "SkillGemGlacialBolt": {
+   "name": "Glacial Bolt",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "cold"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemGlacialCascade": {
+   "name": "Glacial Cascade",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "cold"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemGlacialClash": {
+   "name": "Soaring Midnight",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "projectile",
+    "physical",
+    "cold"
+   ],
+   "weapon": "Any Shield"
+  },
+  "SkillGemGlacialLance": {
+   "name": "Glacial Lance",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "cold"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemGrimFeast": {
+   "name": "Grim Feast",
+   "spirit": true,
+   "tags": [
+    "spell",
+    "minion"
+   ]
+  },
+  "SkillGemGrimPillars": {
+   "name": "Grim Pillars",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "cold"
+   ]
+  },
+  "SkillGemHailstormRounds": {
+   "name": "Hailstorm Rounds",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "cold"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemHammerOfTheGods": {
+   "name": "Hammer of the Gods",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "One Hand Mace, Two Hand Mace"
+  },
+  "SkillGemHandOfChayula": {
+   "name": "Hand of Chayula",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "chaos"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemHarbingerOfMadness": {
+   "name": "Harbinger of Madness",
+   "spirit": true,
+   "tags": [
+    "physical"
+   ]
+  },
+  "SkillGemHeartOfIce": {
+   "name": "Heart of Ice",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "cold"
+   ]
+  },
+  "SkillGemHeraldOfAsh": {
+   "name": "Herald of Ash",
+   "spirit": true,
+   "tags": [
+    "fire"
+   ],
+   "weapon": "Any Martial Weapon"
+  },
+  "SkillGemHeraldOfBlood": {
+   "name": "Herald of Blood",
+   "spirit": true,
+   "tags": [
+    "attack",
+    "physical"
+   ],
+   "weapon": "Any Martial Weapon"
+  },
+  "SkillGemHeraldOfIce": {
+   "name": "Herald of Ice",
+   "spirit": true,
+   "tags": [
+    "attack",
+    "cold"
+   ],
+   "weapon": "Any Martial Weapon"
+  },
+  "SkillGemHeraldOfPlague": {
+   "name": "Herald of Plague",
+   "spirit": true,
+   "tags": [
+    "chaos"
+   ],
+   "weapon": "Any Martial Weapon"
+  },
+  "SkillGemHeraldOfThunder": {
+   "name": "Herald of Thunder",
+   "spirit": true,
+   "tags": [
+    "attack",
+    "lightning"
+   ],
+   "weapon": "Any Martial Weapon"
+  },
+  "SkillGemHexblast": {
+   "name": "Hexblast",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "chaos"
+   ]
+  },
+  "SkillGemHighVelocityRounds": {
+   "name": "High Velocity Rounds",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "physical"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemHisFoulEmergence": {
+   "name": "His Foul Emergence",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "physical",
+    "chaos"
+   ]
+  },
+  "SkillGemHisWinnowingFlame": {
+   "name": "His Winnowing Flame",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "fire"
+   ]
+  },
+  "SkillGemHollowShell": {
+   "name": "Hollow Shell",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemHyenaCackle": {
+   "name": "Cackling Companions",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "physical"
+   ]
+  },
+  "SkillGemIceFragments": {
+   "name": "Ice Fragments",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "cold"
+   ]
+  },
+  "SkillGemIceNova": {
+   "name": "Ice Nova",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "cold"
+   ]
+  },
+  "SkillGemIceShards": {
+   "name": "Ice Shards",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "cold"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemIceShot": {
+   "name": "Ice Shot",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "cold"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemIceStrike": {
+   "name": "Ice Strike",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "cold"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemIceTippedArrows": {
+   "name": "Ice-Tipped Arrows",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "attack",
+    "projectile",
+    "cold"
+   ],
+   "weapon": "Spear, Bow"
+  },
+  "SkillGemIcestorm": {
+   "name": "Icestorm",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "cold"
+   ]
+  },
+  "SkillGemImpurity": {
+   "name": "Impurity",
+   "spirit": true,
+   "tags": [
+    "chaos"
+   ]
+  },
+  "SkillGemIncendiaryShot": {
+   "name": "Incendiary Shot",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "fire"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemIncinerate": {
+   "name": "Incinerate",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "fire"
+   ]
+  },
+  "SkillGemInfernalCry": {
+   "name": "Infernal Cry",
+   "spirit": false,
+   "tags": [
+    "fire"
+   ]
+  },
+  "SkillGemIronWard": {
+   "name": "Iron Ward",
+   "spirit": true,
+   "tags": [
+    "physical"
+   ]
+  },
+  "SkillGemKillingPalm": {
+   "name": "Killing Palm",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemLeapSlam": {
+   "name": "Leap Slam",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "One Hand Mace, Two Hand Mace"
+  },
+  "SkillGemLeylines": {
+   "name": "Leylines",
+   "spirit": true
+  },
+  "SkillGemLightningArrow": {
+   "name": "Lightning Arrow",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "lightning"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemLightningBolt": {
+   "name": "Lightning Bolt",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning"
+   ]
+  },
+  "SkillGemLightningConduit": {
+   "name": "Lightning Conduit",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning"
+   ]
+  },
+  "SkillGemLightningRod": {
+   "name": "Lightning Rod",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "lightning"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemLightningSpear": {
+   "name": "Lightning Spear",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "lightning"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemLightningSpellOnHit": {
+   "name": "Thundergod's Wrath",
+   "spirit": true,
+   "tags": [
+    "lightning"
+   ]
+  },
+  "SkillGemLightningWarp": {
+   "name": "Lightning Warp",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning"
+   ]
+  },
+  "SkillGemLingeringIllusion": {
+   "name": "Lingering Illusion",
+   "spirit": true
+  },
+  "SkillGemLivingBombPlayer": {
+   "name": "Living Bomb",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "fire"
+   ]
+  },
+  "SkillGemLunarAssault": {
+   "name": "Lunar Assault",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "cold"
+   ],
+   "weapon": "Talisman"
+  },
+  "SkillGemMagmaBarrier": {
+   "name": "Magma Barrier",
+   "spirit": true,
+   "tags": [
+    "attack",
+    "melee",
+    "fire"
+   ],
+   "weapon": "Any Shield"
+  },
+  "SkillGemMagneticSalvo": {
+   "name": "Magnetic Salvo",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "lightning"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemMalice": {
+   "name": "Malice",
+   "spirit": true
+  },
+  "SkillGemManaDrain": {
+   "name": "Mana Drain",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemManaRemnants": {
+   "name": "Mana Remnants",
+   "spirit": true
+  },
+  "SkillGemManaTempest": {
+   "name": "Mana Tempest",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning"
+   ]
+  },
+  "SkillGemMantraOfDestruction": {
+   "name": "Mantra of Destruction",
+   "spirit": true,
+   "tags": [
+    "chaos"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemMidnightStar": {
+   "name": "Midnight Zenith",
+   "spirit": true,
+   "tags": [
+    "cold"
+   ]
+  },
+  "SkillGemMirageArcher": {
+   "name": "Mirage Archer",
+   "spirit": true,
+   "weapon": "Spear, Bow, Crossbow"
+  },
+  "SkillGemMirrorOfRefraction": {
+   "name": "Mirror of Refraction",
+   "spirit": true
+  },
+  "SkillGemMistRaven": {
+   "name": "Mist Raven",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "physical",
+    "chaos"
+   ]
+  },
+  "SkillGemMoltenBlast": {
+   "name": "Molten Blast",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "fire"
+   ],
+   "weapon": "One Hand Mace, Two Hand Mace"
+  },
+  "SkillGemMoltenCrash": {
+   "name": "Molten Crash",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Talisman"
+  },
+  "SkillGemMoltenShower": {
+   "name": "Molten Shower",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "fire"
+   ]
+  },
+  "SkillGemMortarCannon": {
+   "name": "Mortar Cannon",
+   "spirit": false,
+   "tags": [
+    "totem"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemOilBarrage": {
+   "name": "Oil Barrage",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile"
+   ],
+   "weapon": "Talisman"
+  },
+  "SkillGemOilGrenade": {
+   "name": "Oil Grenade",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "fire"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemOrbOfStorms": {
+   "name": "Orb of Storms",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning"
+   ]
+  },
+  "SkillGemOverwhelmingPresence": {
+   "name": "Overwhelming Presence",
+   "spirit": true
+  },
+  "SkillGemPainOffering": {
+   "name": "Pain Offering",
+   "spirit": false,
+   "tags": [
+    "minion"
+   ]
+  },
+  "SkillGemParry": {
+   "name": "Parry",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical"
+   ]
+  },
+  "SkillGemPerfectStrike": {
+   "name": "Perfect Strike",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "fire"
+   ],
+   "weapon": "One Hand Mace, Two Hand Mace"
+  },
+  "SkillGemPermafrostBolts": {
+   "name": "Permafrost Bolts",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "cold"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemPhantasmalArrow": {
+   "name": "Phantasmal Arrow",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "fire"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemPinnacleOfPower": {
+   "name": "Pinnacle of Power",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning",
+    "cold",
+    "fire"
+   ]
+  },
+  "SkillGemPlagueBearer": {
+   "name": "Plague Bearer",
+   "spirit": true,
+   "tags": [
+    "physical",
+    "chaos"
+   ]
+  },
+  "SkillGemPlasmaBlast": {
+   "name": "Plasma Blast",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "lightning"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemPlayerDefault1HMace": {
+   "name": "Mace Strike",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "One Hand Mace"
+  },
+  "SkillGemPlayerDefault2HMace": {
+   "name": "Mace Strike",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Two Hand Mace"
+  },
+  "SkillGemPlayerDefaultBow": {
+   "name": "Bow Shot",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemPlayerDefaultCrossbow": {
+   "name": "Crossbow Shot",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemPlayerDefaultGrenadeLauncher": {
+   "name": "Grenade",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "physical"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemPlayerDefaultMaceMace": {
+   "name": "Mace Strike",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "One Hand Mace, Two Hand Mace"
+  },
+  "SkillGemPlayerDefaultQuarterstaff": {
+   "name": "Quarterstaff Strike",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemPlayerDefaultSpear": {
+   "name": "Spear Stab",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemPlayerDefaultSpearOffHand": {
+   "name": "Spear Stab",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemPlayerDefaultSpearThrow": {
+   "name": "Spear Throw",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemPoisonBurstArrow": {
+   "name": "Poisonburst Arrow",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "chaos"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemPowerSiphon": {
+   "name": "Power Siphon",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "physical"
+   ]
+  },
+  "SkillGemPoweredByVerisium": {
+   "name": "Powered by Verisium",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemPrimalBounty": {
+   "name": "Primal Bounty",
+   "spirit": true
+  },
+  "SkillGemPrimalStrikes": {
+   "name": "Primal Strikes",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "lightning"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemProfaneRitual": {
+   "name": "Profane Ritual",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "chaos"
+   ]
+  },
+  "SkillGemPurityOfFire": {
+   "name": "Purity of Fire",
+   "spirit": true,
+   "tags": [
+    "fire"
+   ]
+  },
+  "SkillGemPurityOfIce": {
+   "name": "Purity of Ice",
+   "spirit": true,
+   "tags": [
+    "cold"
+   ]
+  },
+  "SkillGemPurityOfLightning": {
+   "name": "Purity of Lightning",
+   "spirit": true,
+   "tags": [
+    "lightning"
+   ]
+  },
+  "SkillGemRagingSpirits": {
+   "name": "Raging Spirits",
+   "spirit": true,
+   "tags": [
+    "minion",
+    "fire"
+   ]
+  },
+  "SkillGemRainOfArrows": {
+   "name": "Rain of Arrows",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemRainOfBlades": {
+   "name": "Rain of Blades",
+   "spirit": false,
+   "tags": [
+    "attack"
+   ],
+   "weapon": "Any Martial Weapon"
+  },
+  "SkillGemRaiseZombie": {
+   "name": "Raise Zombie",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "physical"
+   ]
+  },
+  "SkillGemRake": {
+   "name": "Rake",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemRapidAssault": {
+   "name": "Rapid Assault",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemRapidShot": {
+   "name": "Rapid Shot",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "fire"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemRavenousSwarm": {
+   "name": "Ravenous Swarm",
+   "spirit": true,
+   "tags": [
+    "minion",
+    "physical",
+    "chaos"
+   ]
+  },
+  "SkillGemReap": {
+   "name": "Reap",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "physical"
+   ]
+  },
+  "SkillGemReapersInvocation": {
+   "name": "Reaper's Invocation",
+   "spirit": true
+  },
+  "SkillGemRefutation": {
+   "name": "Refutation",
+   "spirit": true,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemRemnantsOfKalguur": {
+   "name": "Remnants of Kalguur",
+   "spirit": true
+  },
+  "SkillGemRend": {
+   "name": "Rend",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Talisman"
+  },
+  "SkillGemRepulsion": {
+   "name": "Repulsion",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "attack",
+    "physical"
+   ]
+  },
+  "SkillGemResonatingShield": {
+   "name": "Resonating Shield",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical"
+   ],
+   "weapon": "Armoured Shield"
+  },
+  "SkillGemRhoaMount": {
+   "name": "Rhoa Mount",
+   "spirit": false,
+   "tags": [
+    "minion"
+   ]
+  },
+  "SkillGemRighteousDescent": {
+   "name": "Righteous Descent",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical",
+    "lightning"
+   ]
+  },
+  "SkillGemRipwireBallista": {
+   "name": "Artillery Ballista",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "totem",
+    "projectile"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemRollingMagma": {
+   "name": "Rolling Magma",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "fire"
+   ],
+   "weapon": "Talisman"
+  },
+  "SkillGemRollingSlam": {
+   "name": "Rolling Slam",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "One Hand Mace, Two Hand Mace"
+  },
+  "SkillGemRunicReprieve": {
+   "name": "Runic Reprieve",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemRunicTempering": {
+   "name": "Runic Tempering",
+   "spirit": false
+  },
+  "SkillGemSacrifice": {
+   "name": "Sacrifice",
+   "spirit": true,
+   "tags": [
+    "minion"
+   ]
+  },
+  "SkillGemSanguineRevelry": {
+   "name": "Sanguine Revelry",
+   "spirit": true
+  },
+  "SkillGemSavageFury": {
+   "name": "Savage Fury",
+   "spirit": true
+  },
+  "SkillGemScatteringCalamity": {
+   "name": "His Scattering Calamity",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "lightning"
+   ]
+  },
+  "SkillGemScavengedPlating": {
+   "name": "Scavenged Plating",
+   "spirit": true,
+   "tags": [
+    "physical"
+   ]
+  },
+  "SkillGemSeismicCry": {
+   "name": "Seismic Cry",
+   "spirit": false,
+   "tags": [
+    "physical"
+   ]
+  },
+  "SkillGemShardScavenger": {
+   "name": "Shard Scavenger",
+   "spirit": true,
+   "tags": [
+    "physical",
+    "lightning",
+    "cold",
+    "fire"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemShatteringPalm": {
+   "name": "Shattering Palm",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "cold"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemShatteringSpite": {
+   "name": "Shattering Spite",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "physical",
+    "lightning",
+    "fire"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemShieldBlock": {
+   "name": "Raise Shield",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical"
+   ],
+   "weapon": "Armoured Shield"
+  },
+  "SkillGemShieldCharge": {
+   "name": "Shield Charge",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical"
+   ],
+   "weapon": "Armoured Shield"
+  },
+  "SkillGemShieldWall": {
+   "name": "Shield Wall",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical"
+   ],
+   "weapon": "Armoured Shield"
+  },
+  "SkillGemShockburstRounds": {
+   "name": "Shockburst Rounds",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "lightning"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemShockchainArrow": {
+   "name": "Shockchain Arrow",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "lightning"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemShockwaveTotem": {
+   "name": "Shockwave Totem",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "totem",
+    "melee"
+   ],
+   "weapon": "Any Martial Weapon"
+  },
+  "SkillGemSiegeCascade": {
+   "name": "Siege Cascade",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemSigilOfLife": {
+   "name": "Rite of Restoration",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemSigilOfPower": {
+   "name": "Sigil of Power",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemSiphonElements": {
+   "name": "Siphon Elements",
+   "spirit": true,
+   "tags": [
+    "lightning",
+    "cold",
+    "fire"
+   ]
+  },
+  "SkillGemSiphoningStrike": {
+   "name": "Siphoning Strike",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "lightning"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemSkeletalArsonist": {
+   "name": "Skeletal Arsonist",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "fire"
+   ]
+  },
+  "SkillGemSkeletalBrute": {
+   "name": "Skeletal Brute",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "physical"
+   ]
+  },
+  "SkillGemSkeletalCleric": {
+   "name": "Skeletal Cleric",
+   "spirit": false,
+   "tags": [
+    "minion"
+   ]
+  },
+  "SkillGemSkeletalFrostMage": {
+   "name": "Skeletal Frost Mage",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "cold"
+   ]
+  },
+  "SkillGemSkeletalReaver": {
+   "name": "Skeletal Reaver",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "physical"
+   ]
+  },
+  "SkillGemSkeletalSniper": {
+   "name": "Skeletal Sniper",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "physical",
+    "fire",
+    "chaos"
+   ]
+  },
+  "SkillGemSkeletalStormMage": {
+   "name": "Skeletal Storm Mage",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "lightning"
+   ]
+  },
+  "SkillGemSkeletalWarrior": {
+   "name": "Skeletal Sniper",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "physical",
+    "fire",
+    "chaos"
+   ]
+  },
+  "SkillGemSkeletalWarriorWeaponSkill": {
+   "name": "Skeletal Warrior",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "physical"
+   ]
+  },
+  "SkillGemSkyfall": {
+   "name": "Skyfall",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "minion",
+    "physical",
+    "cold"
+   ]
+  },
+  "SkillGemSmashToSmithereens": {
+   "name": "Smash to Smithereens",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "fire"
+   ],
+   "weapon": "Any Martial Weapon, Unarmed"
+  },
+  "SkillGemSnipe": {
+   "name": "Snipe",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "cold"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemSnipersMark": {
+   "name": "Sniper's Mark",
+   "spirit": false
+  },
+  "SkillGemSolarOrb": {
+   "name": "Solar Orb",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "fire"
+   ]
+  },
+  "SkillGemSoulOffering": {
+   "name": "Soul Offering",
+   "spirit": false,
+   "tags": [
+    "minion"
+   ]
+  },
+  "SkillGemSoulrend": {
+   "name": "Soulrend",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "chaos"
+   ]
+  },
+  "SkillGemSpark": {
+   "name": "Spark",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "lightning"
+   ]
+  },
+  "SkillGemSpearOfSolaris": {
+   "name": "Spear of Solaris",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "fire"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemSpearfield": {
+   "name": "Spearfield",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemSpellTotem": {
+   "name": "Spell Totem",
+   "spirit": false,
+   "tags": [
+    "totem",
+    "spell"
+   ]
+  },
+  "SkillGemSpellslinger": {
+   "name": "Spellslinger",
+   "spirit": true
+  },
+  "SkillGemSpiralVolley": {
+   "name": "Spiral Volley",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemSpiralingConspiracy": {
+   "name": "Spiraling Conspiracy",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "physical",
+    "chaos"
+   ]
+  },
+  "SkillGemSpiritVessel": {
+   "name": "Spirit Vessel",
+   "spirit": false,
+   "tags": [
+    "minion"
+   ]
+  },
+  "SkillGemStaffConsecrate": {
+   "name": "Consecrate",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemStaffUnleash": {
+   "name": "Unleash",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemStaggeringPalm": {
+   "name": "Staggering Palm",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "projectile",
+    "physical"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemStampede": {
+   "name": "Stampede",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "One Hand Mace, Two Hand Mace"
+  },
+  "SkillGemStarbornOnslaught": {
+   "name": "Starborn Onslaught",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical",
+    "cold"
+   ],
+   "weapon": "Two Hand Mace"
+  },
+  "SkillGemStormLance": {
+   "name": "Storm Lance",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "lightning"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemStormWave": {
+   "name": "Storm Wave",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "lightning"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemStormblastBolts": {
+   "name": "Stormblast Bolts",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "lightning"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemStormcallerArrow": {
+   "name": "Stormcaller Arrow",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "lightning"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemSummonBeast": {
+   "name": "Companion: {0}",
+   "spirit": false,
+   "tags": [
+    "minion"
+   ]
+  },
+  "SkillGemSummonSpectre": {
+   "name": "Spectre: {0}",
+   "spirit": false,
+   "tags": [
+    "minion"
+   ]
+  },
+  "SkillGemSunder": {
+   "name": "Sunder",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "One Hand Mace, Two Hand Mace"
+  },
+  "SkillGemSuperchargedSlam": {
+   "name": "Supercharged Slam",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Two Hand Mace"
+  },
+  "SkillGemTameBeast": {
+   "name": "Tame Beast",
+   "spirit": false,
+   "tags": [
+    "minion"
+   ]
+  },
+  "SkillGemTempestBell": {
+   "name": "Tempest Bell",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemTempestFlurry": {
+   "name": "Tempest Flurry",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "lightning"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemTemporalChains": {
+   "name": "Temporal Chains",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemTheStarsAnswer": {
+   "name": "The Stars Answer",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "physical",
+    "cold"
+   ]
+  },
+  "SkillGemThrashingVines": {
+   "name": "Thrashing Vines",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "physical"
+   ]
+  },
+  "SkillGemThunderousLeap": {
+   "name": "Thunderous Leap",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "lightning"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemThunderstorm": {
+   "name": "Thunderstorm",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning"
+   ]
+  },
+  "SkillGemTimeOfNeed": {
+   "name": "Time of Need",
+   "spirit": true
+  },
+  "SkillGemTornado": {
+   "name": "Tornado",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "physical"
+   ]
+  },
+  "SkillGemTornadoShot": {
+   "name": "Tornado Shot",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "physical"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemToxicDomain": {
+   "name": "Toxic Domain",
+   "spirit": true,
+   "tags": [
+    "attack",
+    "physical",
+    "chaos"
+   ],
+   "weapon": "Spear, Bow, Crossbow"
+  },
+  "SkillGemToxicGrowth": {
+   "name": "Toxic Growth",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "chaos"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemTrailOfCaltrops": {
+   "name": "Trail of Caltrops",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "physical"
+   ]
+  },
+  "SkillGemTriggeredAbyssalApparition": {
+   "name": "Abyssal Apparition",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemTrinity": {
+   "name": "Trinity",
+   "spirit": true,
+   "tags": [
+    "lightning",
+    "cold",
+    "fire"
+   ]
+  },
+  "SkillGemTriskelionCascade": {
+   "name": "Triskelion Cascade",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SkillGemTwister": {
+   "name": "Twister",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemUnearth": {
+   "name": "Unearth",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "minion",
+    "physical"
+   ]
+  },
+  "SkillGemUniqueAtziriHerald": {
+   "name": "Herald of the Royal Queen",
+   "spirit": true,
+   "tags": [
+    "attack",
+    "physical"
+   ]
+  },
+  "SkillGemUniqueBreachLightningBolt": {
+   "name": "Lightning Bolt",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning"
+   ]
+  },
+  "SkillGemUniqueDuskVigilTriggeredBlazingCluster": {
+   "name": "Ember Fusillade",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "fire"
+   ]
+  },
+  "SkillGemUniqueEarthboundTriggeredSpark": {
+   "name": "Spark",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "lightning",
+    "cold"
+   ]
+  },
+  "SkillGemValakosCharge": {
+   "name": "Valako's Charge",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning"
+   ]
+  },
+  "SkillGemVaultingImpact": {
+   "name": "Vaulting Impact",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemVerisiumManifestation": {
+   "name": "Verisium Manifestations",
+   "spirit": true,
+   "tags": [
+    "minion"
+   ]
+  },
+  "SkillGemVileDisruption": {
+   "name": "His Vile Intrusion",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "physical"
+   ]
+  },
+  "SkillGemVineArrow": {
+   "name": "Vine Arrow",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "chaos"
+   ],
+   "weapon": "Bow"
+  },
+  "SkillGemVolatileDead": {
+   "name": "Volatile Dead",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "fire"
+   ]
+  },
+  "SkillGemVolcanicFissure": {
+   "name": "Volcanic Fissure",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "fire"
+   ],
+   "weapon": "One Hand Mace, Two Hand Mace"
+  },
+  "SkillGemVolcano": {
+   "name": "Volcano",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "fire"
+   ]
+  },
+  "SkillGemVoltaicBarrier": {
+   "name": "Voltaic Barrier",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "lightning"
+   ],
+   "weapon": "Any non-Talisman Martial Weapon"
+  },
+  "SkillGemVoltaicGrenade": {
+   "name": "Voltaic Grenade",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile",
+    "lightning"
+   ],
+   "weapon": "Crossbow"
+  },
+  "SkillGemVoltaicMark": {
+   "name": "Voltaic Mark",
+   "spirit": false,
+   "tags": [
+    "lightning"
+   ]
+  },
+  "SkillGemVulnerability": {
+   "name": "Vulnerability",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "physical"
+   ]
+  },
+  "SkillGemWalkingCalamity": {
+   "name": "Walking Calamity",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "fire"
+   ],
+   "weapon": "Talisman"
+  },
+  "SkillGemWarBanner": {
+   "name": "War Banner",
+   "spirit": false
+  },
+  "SkillGemWardboundMinions": {
+   "name": "Wardbound Minions",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "minion"
+   ]
+  },
+  "SkillGemWaveOfFrost": {
+   "name": "Wave of Frost",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "cold"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemWhirlingAssault": {
+   "name": "Whirling Assault",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemWhirlingSlash": {
+   "name": "Whirling Slash",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemWhirlwindLance": {
+   "name": "Whirlwind Lance",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemWildProtector": {
+   "name": "Wild Protector",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "physical"
+   ]
+  },
+  "SkillGemWindBlast": {
+   "name": "Wind Blast",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Quarterstaff"
+  },
+  "SkillGemWindDancer": {
+   "name": "Wind Dancer",
+   "spirit": true,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Any Martial Weapon"
+  },
+  "SkillGemWindSerpentsFury": {
+   "name": "Wind Serpent's Fury",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Spear"
+  },
+  "SkillGemWingBlast": {
+   "name": "Wing Blast",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Talisman"
+  },
+  "SkillGemWither": {
+   "name": "Wither",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "chaos"
+   ]
+  },
+  "SkillGemWitheringPresence": {
+   "name": "Withering Presence",
+   "spirit": true,
+   "tags": [
+    "chaos"
+   ]
+  },
+  "SkillGemWolfArcticHowl": {
+   "name": "Arctic Howl",
+   "spirit": false,
+   "tags": [
+    "cold"
+   ],
+   "weapon": "Talisman"
+  },
+  "SkillGemWolfCrossSlash": {
+   "name": "Cross Slash",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Talisman"
+  },
+  "SkillGemWolfLunarBlessing": {
+   "name": "Lunar Blessing",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "cold"
+   ],
+   "weapon": "Talisman"
+  },
+  "SkillGemWolfPack": {
+   "name": "Wolf Pack",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "physical"
+   ]
+  },
+  "SkillGemWolfPounce": {
+   "name": "Pounce",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "minion",
+    "melee"
+   ],
+   "weapon": "Talisman"
+  },
+  "SkillGemWolfShred": {
+   "name": "Shred",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "projectile",
+    "cold"
+   ],
+   "weapon": "Talisman"
+  },
+  "SkillGemWyvernDevour": {
+   "name": "Devour",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ],
+   "weapon": "Talisman"
+  },
+  "SkillGemWyvernFlameBreath": {
+   "name": "Flame Breath",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "fire"
+   ],
+   "weapon": "Talisman"
+  },
+  "SupportGemAbidingHex": {
+   "name": "Abiding Hex",
+   "spirit": false
+  },
+  "SupportGemAblation": {
+   "name": "Sacrificial Offering",
+   "spirit": false
+  },
+  "SupportGemAcceleration": {
+   "name": "Projectile Acceleration I",
+   "spirit": false
+  },
+  "SupportGemAccelerationThree": {
+   "name": "Projectile Acceleration III",
+   "spirit": false
+  },
+  "SupportGemAccelerationTwo": {
+   "name": "Projectile Acceleration II",
+   "spirit": false
+  },
+  "SupportGemAcrimony": {
+   "name": "Acrimony",
+   "spirit": false
+  },
+  "SupportGemAdhere": {
+   "name": "Adhesive Grenades I",
+   "spirit": false
+  },
+  "SupportGemAdhereTwo": {
+   "name": "Adhesive Grenades II",
+   "spirit": false
+  },
+  "SupportGemAdmixture": {
+   "name": "Admixture",
+   "spirit": false
+  },
+  "SupportGemAdvancingStorm": {
+   "name": "Advancing Storm",
+   "spirit": false
+  },
+  "SupportGemAftershock": {
+   "name": "Aftershock I",
+   "spirit": false
+  },
+  "SupportGemAftershockTwo": {
+   "name": "Aftershock II",
+   "spirit": false
+  },
+  "SupportGemAhnsCitadel": {
+   "name": "Ahn's Citadel",
+   "spirit": false
+  },
+  "SupportGemAilithLineage": {
+   "name": "Ailith's Chimes",
+   "spirit": false
+  },
+  "SupportGemAlignment": {
+   "name": "Alignment I",
+   "spirit": false
+  },
+  "SupportGemAlignmentThree": {
+   "name": "Alignment III",
+   "spirit": false
+  },
+  "SupportGemAlignmentTwo": {
+   "name": "Alignment II",
+   "spirit": false
+  },
+  "SupportGemAmanamusTithe": {
+   "name": "Amanamu's Tithe",
+   "spirit": false
+  },
+  "SupportGemAmbrosia": {
+   "name": "Ambrosia",
+   "spirit": false
+  },
+  "SupportGemAmbrosiaTwo": {
+   "name": "Ambrosia II",
+   "spirit": false
+  },
+  "SupportGemAmbush": {
+   "name": "Ambush",
+   "spirit": false
+  },
+  "SupportGemAmmoConservation": {
+   "name": "Ammo Conservation I",
+   "spirit": false
+  },
+  "SupportGemAmmoConservationFour": {
+   "name": "Arjun's Medal",
+   "spirit": false
+  },
+  "SupportGemAmmoConservationThree": {
+   "name": "Ammo Conservation III",
+   "spirit": false
+  },
+  "SupportGemAmmoConservationTwo": {
+   "name": "Ammo Conservation II",
+   "spirit": false
+  },
+  "SupportGemAncestralAid": {
+   "name": "Ancestral Aid",
+   "spirit": false
+  },
+  "SupportGemAncestralCall": {
+   "name": "Ancestral Call I",
+   "spirit": false
+  },
+  "SupportGemAncestralCallTwo": {
+   "name": "Ancestral Call II",
+   "spirit": false
+  },
+  "SupportGemAncestralUrgency": {
+   "name": "Urgent Totems I",
+   "spirit": false
+  },
+  "SupportGemAncestralUrgencyThree": {
+   "name": "Urgent Totems III",
+   "spirit": false
+  },
+  "SupportGemAncestralUrgencyTwo": {
+   "name": "Urgent Totems II",
+   "spirit": false
+  },
+  "SupportGemArakaalisLust": {
+   "name": "Arakaali's Lust",
+   "spirit": false
+  },
+  "SupportGemArbitersIgnition": {
+   "name": "Arbiter's Ignition",
+   "spirit": false
+  },
+  "SupportGemArbitersReach": {
+   "name": "Arbiter's Reach",
+   "spirit": false
+  },
+  "SupportGemArcaneSurge": {
+   "name": "Arcane Surge",
+   "spirit": false
+  },
+  "SupportGemArcaneTempo": {
+   "name": "Rapid Casting I",
+   "spirit": false
+  },
+  "SupportGemArcaneTempoThree": {
+   "name": "Rapid Casting III",
+   "spirit": false
+  },
+  "SupportGemArcaneTempoTwo": {
+   "name": "Rapid Casting II",
+   "spirit": false
+  },
+  "SupportGemArmourExplosion": {
+   "name": "Armour Explosion",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "fire"
+   ]
+  },
+  "SupportGemArmsLength": {
+   "name": "Arms Length",
+   "spirit": false
+  },
+  "SupportGemAstralProjection": {
+   "name": "Astral Projection",
+   "spirit": false
+  },
+  "SupportGemAtaluiBloodletting": {
+   "name": "Atalui's Bloodletting",
+   "spirit": false
+  },
+  "SupportGemAtzirisAllure": {
+   "name": "Atziri's Allure",
+   "spirit": false
+  },
+  "SupportGemAtzirisCommunion": {
+   "name": "Atziri's Communion",
+   "spirit": false
+  },
+  "SupportGemAtzirisImpatience": {
+   "name": "Atziri's Impatience",
+   "spirit": false
+  },
+  "SupportGemAutoReload": {
+   "name": "Auto Reload",
+   "spirit": false
+  },
+  "SupportGemBarbs": {
+   "name": "Barbs I",
+   "spirit": false
+  },
+  "SupportGemBarbsThree": {
+   "name": "Barbs III",
+   "spirit": false
+  },
+  "SupportGemBarbsTwo": {
+   "name": "Barbs II",
+   "spirit": false
+  },
+  "SupportGemBattershout": {
+   "name": "Battershout",
+   "spirit": false,
+   "tags": [
+    "physical"
+   ]
+  },
+  "SupportGemBehead": {
+   "name": "Behead I",
+   "spirit": false
+  },
+  "SupportGemBeheadTwo": {
+   "name": "Behead II",
+   "spirit": false
+  },
+  "SupportGemBhatairsVengeance": {
+   "name": "Bhatair's Vengeance",
+   "spirit": false
+  },
+  "SupportGemBidding": {
+   "name": "Bidding I",
+   "spirit": false
+  },
+  "SupportGemBiddingThree": {
+   "name": "Bidding III",
+   "spirit": false
+  },
+  "SupportGemBiddingTwo": {
+   "name": "Bidding II",
+   "spirit": false
+  },
+  "SupportGemBitingFrost": {
+   "name": "Biting Frost I",
+   "spirit": false
+  },
+  "SupportGemBitingFrostTwo": {
+   "name": "Biting Frost II",
+   "spirit": false
+  },
+  "SupportGemBlazingCritical": {
+   "name": "Blazing Critical",
+   "spirit": false
+  },
+  "SupportGemBlind": {
+   "name": "Blind I",
+   "spirit": false
+  },
+  "SupportGemBlindTwo": {
+   "name": "Blind II",
+   "spirit": false
+  },
+  "SupportGemBlindside": {
+   "name": "Blindside",
+   "spirit": false
+  },
+  "SupportGemBloodlust": {
+   "name": "Bloodlust",
+   "spirit": false
+  },
+  "SupportGemBludgeon": {
+   "name": "Knockback",
+   "spirit": false
+  },
+  "SupportGemBoneShrapnel": {
+   "name": "Bone Shrapnel",
+   "spirit": false,
+   "tags": [
+    "physical"
+   ]
+  },
+  "SupportGemBounty": {
+   "name": "Bounty I",
+   "spirit": false
+  },
+  "SupportGemBountyTwo": {
+   "name": "Bounty II",
+   "spirit": false
+  },
+  "SupportGemBrambleslam": {
+   "name": "Brambleslam",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical"
+   ]
+  },
+  "SupportGemBranchingFissures": {
+   "name": "Branching Fissures I",
+   "spirit": false
+  },
+  "SupportGemBranchingFissuresTwo": {
+   "name": "Branching Fissures II",
+   "spirit": false
+  },
+  "SupportGemBreachlordsAmalgam": {
+   "name": "Breachlord's Amalgam",
+   "spirit": false
+  },
+  "SupportGemBreachlordsRift": {
+   "name": "Breachlord's Rift",
+   "spirit": false
+  },
+  "SupportGemBrink": {
+   "name": "Brink I",
+   "spirit": false
+  },
+  "SupportGemBrinkTwo": {
+   "name": "Brink II",
+   "spirit": false
+  },
+  "SupportGemBrittleArmour": {
+   "name": "Brittle Armour",
+   "spirit": false
+  },
+  "SupportGemBrutality": {
+   "name": "Brutality I",
+   "spirit": false
+  },
+  "SupportGemBrutalityThree": {
+   "name": "Brutality III",
+   "spirit": false
+  },
+  "SupportGemBrutalityTwo": {
+   "name": "Brutality II",
+   "spirit": false
+  },
+  "SupportGemBrutusBrain": {
+   "name": "Brutus' Brain",
+   "spirit": false
+  },
+  "SupportGemBullseye": {
+   "name": "Heightened Accuracy I",
+   "spirit": false
+  },
+  "SupportGemBullseyeTwo": {
+   "name": "Heightened Accuracy II",
+   "spirit": false
+  },
+  "SupportGemBurgeon": {
+   "name": "Burgeon I",
+   "spirit": false
+  },
+  "SupportGemBurgeonTwo": {
+   "name": "Burgeon II",
+   "spirit": false
+  },
+  "SupportGemBurningInscription": {
+   "name": "Burning Inscription",
+   "spirit": false,
+   "tags": [
+    "fire"
+   ]
+  },
+  "SupportGemBurstingPlague": {
+   "name": "Bursting Plague",
+   "spirit": false,
+   "tags": [
+    "physical",
+    "chaos"
+   ]
+  },
+  "SupportGemCadence": {
+   "name": "Cadence",
+   "spirit": false
+  },
+  "SupportGemCaltrops": {
+   "name": "Caltrops",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile"
+   ]
+  },
+  "SupportGemCannibalism": {
+   "name": "Cannibalism I",
+   "spirit": false
+  },
+  "SupportGemCannibalismTwo": {
+   "name": "Cannibalism II",
+   "spirit": false
+  },
+  "SupportGemCapacitor": {
+   "name": "Energy Capacitor",
+   "spirit": false
+  },
+  "SupportGemCatalysingElements": {
+   "name": "Catalysing Elements",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning",
+    "cold",
+    "fire"
+   ]
+  },
+  "SupportGemCatharsis": {
+   "name": "Catharsis",
+   "spirit": false
+  },
+  "SupportGemCathasBrilliance": {
+   "name": "Catha's Brilliance",
+   "spirit": false
+  },
+  "SupportGemChain": {
+   "name": "Chain I",
+   "spirit": false
+  },
+  "SupportGemChainThree": {
+   "name": "Chain III",
+   "spirit": false
+  },
+  "SupportGemChainTwo": {
+   "name": "Chain II",
+   "spirit": false
+  },
+  "SupportGemChaosInfusion": {
+   "name": "Chaos Attunement",
+   "spirit": false
+  },
+  "SupportGemChaosMastery": {
+   "name": "Chaos Mastery",
+   "spirit": false
+  },
+  "SupportGemChaoticFreeze": {
+   "name": "Chaotic Freeze",
+   "spirit": false
+  },
+  "SupportGemChargedMark": {
+   "name": "Charged Mark",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SupportGemChargedShots": {
+   "name": "Charged Shots I",
+   "spirit": false
+  },
+  "SupportGemChargedShotsTwo": {
+   "name": "Charged Shots II",
+   "spirit": false
+  },
+  "SupportGemCharmBounty": {
+   "name": "Charm Bounty",
+   "spirit": false
+  },
+  "SupportGemClarity": {
+   "name": "Clarity I",
+   "spirit": false
+  },
+  "SupportGemClarityTwo": {
+   "name": "Clarity II",
+   "spirit": false
+  },
+  "SupportGemClash": {
+   "name": "Clash",
+   "spirit": false
+  },
+  "SupportGemCloseCombat": {
+   "name": "Close Combat I",
+   "spirit": false
+  },
+  "SupportGemCloseCombatTwo": {
+   "name": "Close Combat II",
+   "spirit": false
+  },
+  "SupportGemColdExposure": {
+   "name": "Cold Exposure",
+   "spirit": false
+  },
+  "SupportGemColdInfusion": {
+   "name": "Cold Attunement",
+   "spirit": false
+  },
+  "SupportGemColdMastery": {
+   "name": "Cold Mastery",
+   "spirit": false
+  },
+  "SupportGemColdPenetration": {
+   "name": "Cold Penetration",
+   "spirit": false
+  },
+  "SupportGemCombatReload": {
+   "name": "Ratha's Assault",
+   "spirit": false
+  },
+  "SupportGemComboFinisher": {
+   "name": "Combo Finisher I",
+   "spirit": false
+  },
+  "SupportGemComboFinisherTwo": {
+   "name": "Combo Finisher II",
+   "spirit": false
+  },
+  "SupportGemCommandment": {
+   "name": "Commandment",
+   "spirit": false
+  },
+  "SupportGemCommiserate": {
+   "name": "Commiserate",
+   "spirit": false
+  },
+  "SupportGemComorbidity": {
+   "name": "Escalating Poison",
+   "spirit": false
+  },
+  "SupportGemConcentratedEffect": {
+   "name": "Concentrated Area",
+   "spirit": false
+  },
+  "SupportGemConcoct": {
+   "name": "Concoct I",
+   "spirit": false
+  },
+  "SupportGemConcoctTwo": {
+   "name": "Concoct II",
+   "spirit": false
+  },
+  "SupportGemConcussiveRunes": {
+   "name": "Concussive Runes",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee"
+   ]
+  },
+  "SupportGemConcussiveSpells": {
+   "name": "Concussive Spells",
+   "spirit": false
+  },
+  "SupportGemConduction": {
+   "name": "Shock",
+   "spirit": false
+  },
+  "SupportGemConsideredCasting": {
+   "name": "Considered Casting",
+   "spirit": false
+  },
+  "SupportGemControlledDestruction": {
+   "name": "Controlled Destruction",
+   "spirit": false
+  },
+  "SupportGemControlledHazard": {
+   "name": "Controlled Hazard",
+   "spirit": false
+  },
+  "SupportGemCoolHeaded": {
+   "name": "Cool Headed",
+   "spirit": false
+  },
+  "SupportGemCorpseConservation": {
+   "name": "Corpse Conservation",
+   "spirit": false
+  },
+  "SupportGemCorrosion": {
+   "name": "Corrosion",
+   "spirit": false
+  },
+  "SupportGemCorruptingCry": {
+   "name": "Corrupting Cry I",
+   "spirit": false,
+   "tags": [
+    "physical"
+   ]
+  },
+  "SupportGemCorruptingCryThree": {
+   "name": "Paquate's Pact",
+   "spirit": false,
+   "tags": [
+    "physical"
+   ]
+  },
+  "SupportGemCorruptingCryTwo": {
+   "name": "Corrupting Cry II",
+   "spirit": false,
+   "tags": [
+    "physical"
+   ]
+  },
+  "SupportGemCoursingCurrent": {
+   "name": "Shock Conduction",
+   "spirit": false
+  },
+  "SupportGemCoursingCurrentTwo": {
+   "name": "Shock Conduction II",
+   "spirit": false
+  },
+  "SupportGemCracklingBarrier": {
+   "name": "Crackling Barrier",
+   "spirit": false
+  },
+  "SupportGemCrater": {
+   "name": "Crater",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "fire"
+   ]
+  },
+  "SupportGemCrazedMinions": {
+   "name": "Crazed Minions",
+   "spirit": false
+  },
+  "SupportGemCreepingChill": {
+   "name": "Creeping Chill",
+   "spirit": false,
+   "tags": [
+    "cold"
+   ]
+  },
+  "SupportGemCrescendo": {
+   "name": "Crescendo I",
+   "spirit": false
+  },
+  "SupportGemCrescendoThree": {
+   "name": "Crescendo III",
+   "spirit": false
+  },
+  "SupportGemCrescendoTwo": {
+   "name": "Crescendo II",
+   "spirit": false
+  },
+  "SupportGemCrystallineShards": {
+   "name": "Crystalline Shards",
+   "spirit": false
+  },
+  "SupportGemCullingStrike": {
+   "name": "Culling Strike I",
+   "spirit": false
+  },
+  "SupportGemCullingStrikeTwo": {
+   "name": "Culling Strike II",
+   "spirit": false
+  },
+  "SupportGemCulmination": {
+   "name": "Culmination I",
+   "spirit": false
+  },
+  "SupportGemCulminationTwo": {
+   "name": "Culmination II",
+   "spirit": false
+  },
+  "SupportGemCursedGround": {
+   "name": "Cursed Ground",
+   "spirit": false
+  },
+  "SupportGemDanseMacabre": {
+   "name": "Danse Macabre",
+   "spirit": false
+  },
+  "SupportGemDaressosPassion": {
+   "name": "Daresso's Passion",
+   "spirit": false
+  },
+  "SupportGemDauntless": {
+   "name": "Dauntless",
+   "spirit": false
+  },
+  "SupportGemDeadlyCurrent": {
+   "name": "Coursing Current",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "projectile",
+    "lightning"
+   ]
+  },
+  "SupportGemDeadlyHeralds": {
+   "name": "Deadly Herald",
+   "spirit": false
+  },
+  "SupportGemDeadlyPoison": {
+   "name": "Deadly Poison I",
+   "spirit": false
+  },
+  "SupportGemDeadlyPoisonTwo": {
+   "name": "Deadly Poison II",
+   "spirit": false
+  },
+  "SupportGemDeadlyResolve": {
+   "name": "Deadly Resolve",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "physical"
+   ]
+  },
+  "SupportGemDeathmarch": {
+   "name": "Deathmarch",
+   "spirit": false
+  },
+  "SupportGemDecayingHex": {
+   "name": "Decaying Hex",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "chaos"
+   ]
+  },
+  "SupportGemDeceleration": {
+   "name": "Projectile Deceleration I",
+   "spirit": false
+  },
+  "SupportGemDecelerationTwo": {
+   "name": "Projectile Deceleration II",
+   "spirit": false
+  },
+  "SupportGemDeepCuts": {
+   "name": "Deep Cuts I",
+   "spirit": false
+  },
+  "SupportGemDeepCutsTwo": {
+   "name": "Deep Cuts II",
+   "spirit": false
+  },
+  "SupportGemDeepFreeze": {
+   "name": "Deep Freeze",
+   "spirit": false
+  },
+  "SupportGemDefy": {
+   "name": "Defy I",
+   "spirit": false
+  },
+  "SupportGemDefyTwo": {
+   "name": "Defy II",
+   "spirit": false
+  },
+  "SupportGemDelayedGratification": {
+   "name": "Delayed Gratification",
+   "spirit": false
+  },
+  "SupportGemDelayedReaction": {
+   "name": "Delayed Reaction",
+   "spirit": false
+  },
+  "SupportGemDeliberation": {
+   "name": "Deliberation",
+   "spirit": false
+  },
+  "SupportGemDemolisher": {
+   "name": "Armour Demolisher I",
+   "spirit": false
+  },
+  "SupportGemDemolisherTwo": {
+   "name": "Armour Demolisher II",
+   "spirit": false
+  },
+  "SupportGemDerange": {
+   "name": "Derange",
+   "spirit": false
+  },
+  "SupportGemDespoiler": {
+   "name": "Lasting Ground",
+   "spirit": false
+  },
+  "SupportGemDiallasDesire": {
+   "name": "Dialla's Desire",
+   "spirit": false
+  },
+  "SupportGemDireStrike": {
+   "name": "Direstrike I",
+   "spirit": false
+  },
+  "SupportGemDireStrikeTwo": {
+   "name": "Direstrike II",
+   "spirit": false
+  },
+  "SupportGemDiscombobulate": {
+   "name": "Daze",
+   "spirit": false
+  },
+  "SupportGemDissipate": {
+   "name": "Harmonic Remnants I",
+   "spirit": false
+  },
+  "SupportGemDissipateTwo": {
+   "name": "Harmonic Remnants II",
+   "spirit": false
+  },
+  "SupportGemDoedresUndoing": {
+   "name": "Doedre's Undoing",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "chaos"
+   ]
+  },
+  "SupportGemDomain": {
+   "name": "Persistent Ground I",
+   "spirit": false
+  },
+  "SupportGemDomainThree": {
+   "name": "Persistent Ground III",
+   "spirit": false
+  },
+  "SupportGemDomainTwo": {
+   "name": "Persistent Ground II",
+   "spirit": false
+  },
+  "SupportGemDoubleBarrel": {
+   "name": "Double Barrel I",
+   "spirit": false
+  },
+  "SupportGemDoubleBarrelThree": {
+   "name": "Double Barrel III",
+   "spirit": false
+  },
+  "SupportGemDoubleBarrelTwo": {
+   "name": "Double Barrel II",
+   "spirit": false
+  },
+  "SupportGemDrainAilments": {
+   "name": "Drain Ailments",
+   "spirit": false
+  },
+  "SupportGemDurability": {
+   "name": "Durability",
+   "spirit": false
+  },
+  "SupportGemEchoingCry": {
+   "name": "Echoing Cry",
+   "spirit": false
+  },
+  "SupportGemEinharsBeastrite": {
+   "name": "Einhar's Beastrite",
+   "spirit": false
+  },
+  "SupportGemElectrocute": {
+   "name": "Electrocute",
+   "spirit": false
+  },
+  "SupportGemElementalArmy": {
+   "name": "Elemental Army",
+   "spirit": false
+  },
+  "SupportGemElementalDischarge": {
+   "name": "Elemental Discharge",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning",
+    "cold",
+    "fire"
+   ]
+  },
+  "SupportGemElementalFocus": {
+   "name": "Elemental Focus",
+   "spirit": false
+  },
+  "SupportGemEmbitter": {
+   "name": "Embitter",
+   "spirit": false
+  },
+  "SupportGemEmpoweredSparks": {
+   "name": "Empowered Sparks I",
+   "spirit": false,
+   "tags": [
+    "projectile",
+    "lightning"
+   ]
+  },
+  "SupportGemEmpoweredSparksTwo": {
+   "name": "Empowered Sparks II",
+   "spirit": false,
+   "tags": [
+    "projectile",
+    "lightning"
+   ]
+  },
+  "SupportGemEncumbrance": {
+   "name": "Slow Potency",
+   "spirit": false
+  },
+  "SupportGemEnduringImpact": {
+   "name": "Enduring Impact I",
+   "spirit": false
+  },
+  "SupportGemEnduringImpactTwo": {
+   "name": "Enduring Impact II",
+   "spirit": false
+  },
+  "SupportGemEnergyRetention": {
+   "name": "Energy Retention",
+   "spirit": false
+  },
+  "SupportGemEnormity": {
+   "name": "Hulking Minions",
+   "spirit": false
+  },
+  "SupportGemEnragedWarcry": {
+   "name": "Enraged Warcry I",
+   "spirit": false
+  },
+  "SupportGemEnragedWarcryTwo": {
+   "name": "Enraged Warcry II",
+   "spirit": false
+  },
+  "SupportGemEnvenom": {
+   "name": "Poison I",
+   "spirit": false
+  },
+  "SupportGemEnvenomThree": {
+   "name": "Poison III",
+   "spirit": false
+  },
+  "SupportGemEnvenomTwo": {
+   "name": "Poison II",
+   "spirit": false
+  },
+  "SupportGemEonyrsThunder": {
+   "name": "Eonyr's Thunder",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning"
+   ]
+  },
+  "SupportGemEshsProwess": {
+   "name": "Esh's Prowess",
+   "spirit": false
+  },
+  "SupportGemEshsRadiance": {
+   "name": "Esh's Radiance",
+   "spirit": false
+  },
+  "SupportGemEssenceHarvest": {
+   "name": "Essence Harvest",
+   "spirit": false
+  },
+  "SupportGemEternalFlame": {
+   "name": "Eternal Flame I",
+   "spirit": false
+  },
+  "SupportGemEternalFlameThree": {
+   "name": "Eternal Flame III",
+   "spirit": false
+  },
+  "SupportGemEternalFlameTwo": {
+   "name": "Eternal Flame II",
+   "spirit": false
+  },
+  "SupportGemEternalMark": {
+   "name": "Eternal Mark",
+   "spirit": false
+  },
+  "SupportGemExcise": {
+   "name": "Excise",
+   "spirit": false
+  },
+  "SupportGemExecrate": {
+   "name": "Execrate",
+   "spirit": false
+  },
+  "SupportGemExecute": {
+   "name": "Execute I",
+   "spirit": false
+  },
+  "SupportGemExecuteThree": {
+   "name": "Execute III",
+   "spirit": false
+  },
+  "SupportGemExecuteTwo": {
+   "name": "Execute II",
+   "spirit": false
+  },
+  "SupportGemExpand": {
+   "name": "Expand",
+   "spirit": false
+  },
+  "SupportGemExpanse": {
+   "name": "Expanse",
+   "spirit": false
+  },
+  "SupportGemExpedite": {
+   "name": "Short Fuse I",
+   "spirit": false
+  },
+  "SupportGemExpediteTwo": {
+   "name": "Short Fuse II",
+   "spirit": false
+  },
+  "SupportGemExploitWeakness": {
+   "name": "Exploit Weakness",
+   "spirit": false
+  },
+  "SupportGemExplosiveGrowth": {
+   "name": "Accelerated Growth",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SupportGemExplosiveGrowthTwo": {
+   "name": "Accelerated Growth II",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SupportGemExposingCry": {
+   "name": "Exposing Cry",
+   "spirit": false
+  },
+  "SupportGemExtraction": {
+   "name": "Extraction",
+   "spirit": false
+  },
+  "SupportGemFanTheFlames": {
+   "name": "Fan The Flames",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "fire"
+   ]
+  },
+  "SupportGemFanTheFlamesTwo": {
+   "name": "Fan The Flames II",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "fire"
+   ]
+  },
+  "SupportGemFastForward": {
+   "name": "Compressed Duration I",
+   "spirit": false
+  },
+  "SupportGemFastForwardTwo": {
+   "name": "Compressed Duration II",
+   "spirit": false
+  },
+  "SupportGemFeedingFrenzy": {
+   "name": "Feeding Frenzy I",
+   "spirit": false
+  },
+  "SupportGemFeedingFrenzyTwo": {
+   "name": "Feeding Frenzy II",
+   "spirit": false
+  },
+  "SupportGemFerocity": {
+   "name": "Ferocity",
+   "spirit": false
+  },
+  "SupportGemFieryDeath": {
+   "name": "Fiery Death",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "fire"
+   ]
+  },
+  "SupportGemFigurehead": {
+   "name": "Selfless Remnants",
+   "spirit": false
+  },
+  "SupportGemFireExposure": {
+   "name": "Fire Exposure",
+   "spirit": false
+  },
+  "SupportGemFireInfusion": {
+   "name": "Fire Attunement",
+   "spirit": false
+  },
+  "SupportGemFireMastery": {
+   "name": "Fire Mastery",
+   "spirit": false
+  },
+  "SupportGemFirePenetration": {
+   "name": "Fire Penetration I",
+   "spirit": false
+  },
+  "SupportGemFirePenetrationTwo": {
+   "name": "Fire Penetration II",
+   "spirit": false
+  },
+  "SupportGemFistOfKalguur": {
+   "name": "Fist Of Kalguur",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical"
+   ]
+  },
+  "SupportGemFistOfWar": {
+   "name": "Fist of War I",
+   "spirit": false
+  },
+  "SupportGemFistOfWarThree": {
+   "name": "Fist of War III",
+   "spirit": false
+  },
+  "SupportGemFistOfWarTwo": {
+   "name": "Fist of War II",
+   "spirit": false
+  },
+  "SupportGemFlamePillar": {
+   "name": "Flame Pillar",
+   "spirit": false,
+   "tags": [
+    "fire"
+   ]
+  },
+  "SupportGemFlamepierce": {
+   "name": "Flamepierce",
+   "spirit": false
+  },
+  "SupportGemFluke": {
+   "name": "Fluke",
+   "spirit": false
+  },
+  "SupportGemFlukeTwo": {
+   "name": "Ixchel's Torment",
+   "spirit": false
+  },
+  "SupportGemFocusedCurse": {
+   "name": "Focused Curse",
+   "spirit": false
+  },
+  "SupportGemFontofBlood": {
+   "name": "Font of Blood",
+   "spirit": false
+  },
+  "SupportGemFontofMana": {
+   "name": "Font of Mana",
+   "spirit": false
+  },
+  "SupportGemFork": {
+   "name": "Fork",
+   "spirit": false
+  },
+  "SupportGemFortress": {
+   "name": "Fortress I",
+   "spirit": false
+  },
+  "SupportGemFortressTwo": {
+   "name": "Fortress II",
+   "spirit": false
+  },
+  "SupportGemFreezefork": {
+   "name": "Freezefork",
+   "spirit": false
+  },
+  "SupportGemFreshClip": {
+   "name": "Fresh Clip I",
+   "spirit": false
+  },
+  "SupportGemFreshClipTwo": {
+   "name": "Fresh Clip II",
+   "spirit": false
+  },
+  "SupportGemFrostNexus": {
+   "name": "Frost Nexus",
+   "spirit": false
+  },
+  "SupportGemFrostfire": {
+   "name": "Frostfire",
+   "spirit": false
+  },
+  "SupportGemFrozenSpite": {
+   "name": "Frozen Spite",
+   "spirit": false,
+   "tags": [
+    "projectile",
+    "cold"
+   ]
+  },
+  "SupportGemGambleshot": {
+   "name": "Gambleshot",
+   "spirit": false
+  },
+  "SupportGemGarukhansResolve": {
+   "name": "Garukhan's Resolve",
+   "spirit": false
+  },
+  "SupportGemGlaciation": {
+   "name": "Freeze",
+   "spirit": false
+  },
+  "SupportGemGlacier": {
+   "name": "Glacier",
+   "spirit": false
+  },
+  "SupportGemGorge": {
+   "name": "Gorge",
+   "spirit": false
+  },
+  "SupportGemGreatwood": {
+   "name": "Cirel's Cultivation",
+   "spirit": false
+  },
+  "SupportGemGrudge": {
+   "name": "Relentless Rage",
+   "spirit": false
+  },
+  "SupportGemGuatelitzi": {
+   "name": "Guatelitzi's Ablation",
+   "spirit": false
+  },
+  "SupportGemHaemocrystals": {
+   "name": "Haemocrystals",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "physical"
+   ]
+  },
+  "SupportGemHardyTotems": {
+   "name": "Hardy Totems I",
+   "spirit": false
+  },
+  "SupportGemHardyTotemsThree": {
+   "name": "Tawhoa's Tending",
+   "spirit": false,
+   "tags": [
+    "totem",
+    "physical"
+   ]
+  },
+  "SupportGemHardyTotemsTwo": {
+   "name": "Hardy Totems II",
+   "spirit": false
+  },
+  "SupportGemHayoxisFulmination": {
+   "name": "Hayoxi's Fulmination",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "physical",
+    "lightning",
+    "cold",
+    "fire",
+    "chaos"
+   ]
+  },
+  "SupportGemHealingRunes": {
+   "name": "Healing Runes",
+   "spirit": false
+  },
+  "SupportGemHeavySwing": {
+   "name": "Heavy Swing",
+   "spirit": false
+  },
+  "SupportGemHeft": {
+   "name": "Heft",
+   "spirit": false
+  },
+  "SupportGemHeightenedCurse": {
+   "name": "Heightened Curse",
+   "spirit": false
+  },
+  "SupportGemHelbrymsHide": {
+   "name": "Helbrym's Hide",
+   "spirit": false
+  },
+  "SupportGemHerDeclaration": {
+   "name": "Her Declaration",
+   "spirit": false
+  },
+  "SupportGemHerbalism": {
+   "name": "Herbalism I",
+   "spirit": false
+  },
+  "SupportGemHerbalismTwo": {
+   "name": "Herbalism II",
+   "spirit": false
+  },
+  "SupportGemHexBloom": {
+   "name": "Hex Bloom",
+   "spirit": false
+  },
+  "SupportGemHitAndRun": {
+   "name": "Hit and Run",
+   "spirit": false
+  },
+  "SupportGemHolyDescent": {
+   "name": "Holy Descent",
+   "spirit": false
+  },
+  "SupportGemHourglass": {
+   "name": "Hourglass",
+   "spirit": false
+  },
+  "SupportGemIceBite": {
+   "name": "Ice Bite I",
+   "spirit": false
+  },
+  "SupportGemIceBiteTwo": {
+   "name": "Ice Bite II",
+   "spirit": false
+  },
+  "SupportGemIcicle": {
+   "name": "Icicle",
+   "spirit": false
+  },
+  "SupportGemIgnition": {
+   "name": "Ignite I",
+   "spirit": false
+  },
+  "SupportGemIgnitionThree": {
+   "name": "Ignite III",
+   "spirit": false
+  },
+  "SupportGemIgnitionTwo": {
+   "name": "Ignite II",
+   "spirit": false
+  },
+  "SupportGemImmolate": {
+   "name": "Immolate",
+   "spirit": false
+  },
+  "SupportGemImpactShockwave": {
+   "name": "Impact Shockwave",
+   "spirit": false
+  },
+  "SupportGemImpale": {
+   "name": "Impale",
+   "spirit": false
+  },
+  "SupportGemImpendingDoom": {
+   "name": "Impending Doom",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "chaos"
+   ]
+  },
+  "SupportGemImpetus": {
+   "name": "Boundless Energy I",
+   "spirit": false
+  },
+  "SupportGemImpetusTwo": {
+   "name": "Boundless Energy II",
+   "spirit": false
+  },
+  "SupportGemIncision": {
+   "name": "Incision",
+   "spirit": false
+  },
+  "SupportGemInevitableCritical": {
+   "name": "Inexorable Critical I",
+   "spirit": false
+  },
+  "SupportGemInevitableCriticalTwo": {
+   "name": "Inexorable Critical II",
+   "spirit": false
+  },
+  "SupportGemInfernalLegion": {
+   "name": "Infernal Legion I",
+   "spirit": false
+  },
+  "SupportGemInfernalLegionThree": {
+   "name": "Infernal Legion III",
+   "spirit": false
+  },
+  "SupportGemInfernalLegionTwo": {
+   "name": "Infernal Legion II",
+   "spirit": false
+  },
+  "SupportGemIngenuity": {
+   "name": "Cooldown Recovery I",
+   "spirit": false
+  },
+  "SupportGemIngenuityTwo": {
+   "name": "Cooldown Recovery II",
+   "spirit": false
+  },
+  "SupportGemInhibitor": {
+   "name": "Inhibitor",
+   "spirit": false
+  },
+  "SupportGemInnervate": {
+   "name": "Innervate",
+   "spirit": false
+  },
+  "SupportGemInspiration": {
+   "name": "Efficiency I",
+   "spirit": false
+  },
+  "SupportGemInspirationTwo": {
+   "name": "Efficiency II",
+   "spirit": false
+  },
+  "SupportGemIntenseAgony": {
+   "name": "Intense Agony",
+   "spirit": false
+  },
+  "SupportGemInterlude": {
+   "name": "Remnant Potency I",
+   "spirit": false
+  },
+  "SupportGemInterludeThree": {
+   "name": "Remnant Potency III",
+   "spirit": false
+  },
+  "SupportGemInterludeTwo": {
+   "name": "Remnant Potency II",
+   "spirit": false
+  },
+  "SupportGemIronwood": {
+   "name": "Reinforced Totems I",
+   "spirit": false
+  },
+  "SupportGemIronwoodTwo": {
+   "name": "Reinforced Totems II",
+   "spirit": false
+  },
+  "SupportGemJaggedGround": {
+   "name": "Jagged Ground I",
+   "spirit": false
+  },
+  "SupportGemJaggedGroundTwo": {
+   "name": "Jagged Ground II",
+   "spirit": false
+  },
+  "SupportGemKalisasCrescendo": {
+   "name": "Kalisa's Crescendo",
+   "spirit": false
+  },
+  "SupportGemKaomsMadness": {
+   "name": "Kaom's Madness",
+   "spirit": false
+  },
+  "SupportGemKhatalsRejuvenation": {
+   "name": "Khatal's Rejuvenation",
+   "spirit": false
+  },
+  "SupportGemKulemaksDominion": {
+   "name": "Kulemak's Dominion",
+   "spirit": false
+  },
+  "SupportGemKurgalsLeash": {
+   "name": "Kurgal's Leash",
+   "spirit": false
+  },
+  "SupportGemLacerate": {
+   "name": "Bleed I",
+   "spirit": false
+  },
+  "SupportGemLacerateFour": {
+   "name": "Bleed IV",
+   "spirit": false
+  },
+  "SupportGemLacerateThree": {
+   "name": "Bleed III",
+   "spirit": false
+  },
+  "SupportGemLacerateTwo": {
+   "name": "Bleed II",
+   "spirit": false
+  },
+  "SupportGemLastGasp": {
+   "name": "Last Gasp",
+   "spirit": false
+  },
+  "SupportGemLastingShock": {
+   "name": "Lasting Shock",
+   "spirit": false
+  },
+  "SupportGemLifeBounty": {
+   "name": "Life Bounty",
+   "spirit": false
+  },
+  "SupportGemLifeDrain": {
+   "name": "Life Drain",
+   "spirit": false
+  },
+  "SupportGemLifeThief": {
+   "name": "Life Leech I",
+   "spirit": false
+  },
+  "SupportGemLifeThiefThree": {
+   "name": "Life Leech III",
+   "spirit": false
+  },
+  "SupportGemLifeThiefTwo": {
+   "name": "Life Leech II",
+   "spirit": false
+  },
+  "SupportGemLifetap": {
+   "name": "Lifetap",
+   "spirit": false
+  },
+  "SupportGemLightningExposure": {
+   "name": "Lightning Exposure",
+   "spirit": false
+  },
+  "SupportGemLightningInfusion": {
+   "name": "Lightning Attunement",
+   "spirit": false
+  },
+  "SupportGemLightningMastery": {
+   "name": "Lightning Mastery",
+   "spirit": false
+  },
+  "SupportGemLightningPenetration": {
+   "name": "Lightning Penetration",
+   "spirit": false
+  },
+  "SupportGemLivingLightning": {
+   "name": "Living Lightning",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "lightning"
+   ]
+  },
+  "SupportGemLivingLightningTwo": {
+   "name": "Living Lightning II",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "lightning"
+   ]
+  },
+  "SupportGemLockdown": {
+   "name": "Lockdown",
+   "spirit": false
+  },
+  "SupportGemLongFuse": {
+   "name": "Long Fuse I",
+   "spirit": false
+  },
+  "SupportGemLongFuseTwo": {
+   "name": "Long Fuse II",
+   "spirit": false
+  },
+  "SupportGemLongshot": {
+   "name": "Longshot I",
+   "spirit": false
+  },
+  "SupportGemLongshotTwo": {
+   "name": "Longshot II",
+   "spirit": false
+  },
+  "SupportGemLoyalty": {
+   "name": "Loyalty",
+   "spirit": false
+  },
+  "SupportGemMagnetism": {
+   "name": "Magnetic Remnants",
+   "spirit": false
+  },
+  "SupportGemMagnifiedEffect": {
+   "name": "Magnified Area I",
+   "spirit": false
+  },
+  "SupportGemMagnifiedEffectTwo": {
+   "name": "Magnified Area II",
+   "spirit": false
+  },
+  "SupportGemMaim": {
+   "name": "Maim",
+   "spirit": false
+  },
+  "SupportGemMalady": {
+   "name": "Malady",
+   "spirit": false
+  },
+  "SupportGemManaBounty": {
+   "name": "Mana Bounty",
+   "spirit": false
+  },
+  "SupportGemManaFlare": {
+   "name": "Mana Flare",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "fire"
+   ]
+  },
+  "SupportGemMarkOfSiphoning": {
+   "name": "Mark of Siphoning",
+   "spirit": false
+  },
+  "SupportGemMarkOfSiphoningTwo": {
+   "name": "Mark of Siphoning II",
+   "spirit": false
+  },
+  "SupportGemMartialTempo": {
+   "name": "Rapid Attacks I",
+   "spirit": false
+  },
+  "SupportGemMartialTempoThree": {
+   "name": "Rapid Attacks III",
+   "spirit": false
+  },
+  "SupportGemMartialTempoTwo": {
+   "name": "Rapid Attacks II",
+   "spirit": false
+  },
+  "SupportGemMeatShield": {
+   "name": "Meat Shield I",
+   "spirit": false
+  },
+  "SupportGemMeatShieldTwo": {
+   "name": "Meat Shield II",
+   "spirit": false
+  },
+  "SupportGemMedvedsFelling": {
+   "name": "Medved's Felling",
+   "spirit": false
+  },
+  "SupportGemMinionInstability": {
+   "name": "Minion Instability",
+   "spirit": false
+  },
+  "SupportGemMinionMastery": {
+   "name": "Minion Mastery",
+   "spirit": false
+  },
+  "SupportGemMinionMeleeSplash": {
+   "name": "Minion Splash I",
+   "spirit": false
+  },
+  "SupportGemMinionMeleeSplashTwo": {
+   "name": "Minion Splash II",
+   "spirit": false
+  },
+  "SupportGemMinionPact": {
+   "name": "Minion Pact I",
+   "spirit": false
+  },
+  "SupportGemMinionPactTwo": {
+   "name": "Minion Pact II",
+   "spirit": false
+  },
+  "SupportGemMobility": {
+   "name": "Mobility",
+   "spirit": false
+  },
+  "SupportGemMomentum": {
+   "name": "Momentum",
+   "spirit": false
+  },
+  "SupportGemMorganasTempest": {
+   "name": "Morgana's Tempest",
+   "spirit": false
+  },
+  "SupportGemMorrigansInsight": {
+   "name": "Morrigan's Insight",
+   "spirit": false,
+   "tags": [
+    "cold"
+   ]
+  },
+  "SupportGemMurderousIntent": {
+   "name": "Murderous Intent",
+   "spirit": false
+  },
+  "SupportGemMuster": {
+   "name": "Muster",
+   "spirit": false
+  },
+  "SupportGemMysticism": {
+   "name": "Mysticism I",
+   "spirit": false
+  },
+  "SupportGemMysticismTwo": {
+   "name": "Mysticism II",
+   "spirit": false
+  },
+  "SupportGemNeuralOverload": {
+   "name": "Neural Overload",
+   "spirit": false
+  },
+  "SupportGemNimbleReload": {
+   "name": "Nimble Reload",
+   "spirit": false
+  },
+  "SupportGemNovaProjectiles": {
+   "name": "Nova Projectiles I",
+   "spirit": false
+  },
+  "SupportGemNovaProjectilesTwo": {
+   "name": "Nova Projectiles II",
+   "spirit": false
+  },
+  "SupportGemOisinsOath": {
+   "name": "Oisin's Oath",
+   "spirit": false
+  },
+  "SupportGemOlrothsHubris": {
+   "name": "Olroth's Hubris",
+   "spirit": false
+  },
+  "SupportGemOpeningMove": {
+   "name": "Opening Move",
+   "spirit": false
+  },
+  "SupportGemOverabundance": {
+   "name": "Overabundance I",
+   "spirit": false
+  },
+  "SupportGemOverabundanceTwo": {
+   "name": "Overabundance II",
+   "spirit": false
+  },
+  "SupportGemOvercharge": {
+   "name": "Overcharge",
+   "spirit": false
+  },
+  "SupportGemOverextend": {
+   "name": "Overextend",
+   "spirit": false
+  },
+  "SupportGemOverpower": {
+   "name": "Stun I",
+   "spirit": false
+  },
+  "SupportGemOverpowerThree": {
+   "name": "Stun III",
+   "spirit": false
+  },
+  "SupportGemOverpowerTwo": {
+   "name": "Stun II",
+   "spirit": false
+  },
+  "SupportGemPayload": {
+   "name": "Payload",
+   "spirit": false
+  },
+  "SupportGemPerfectedEndurance": {
+   "name": "Perfected Endurance",
+   "spirit": false
+  },
+  "SupportGemPerfection": {
+   "name": "Perfection",
+   "spirit": false
+  },
+  "SupportGemPerpetualCharge": {
+   "name": "Perpetual Charge",
+   "spirit": false
+  },
+  "SupportGemPersistence": {
+   "name": "Prolonged Duration I",
+   "spirit": false
+  },
+  "SupportGemPersistenceTwo": {
+   "name": "Prolonged Duration II",
+   "spirit": false
+  },
+  "SupportGemPhysicalMastery": {
+   "name": "Physical Mastery",
+   "spirit": false
+  },
+  "SupportGemPierce": {
+   "name": "Pierce I",
+   "spirit": false
+  },
+  "SupportGemPierceThree": {
+   "name": "Pierce III",
+   "spirit": false
+  },
+  "SupportGemPierceTwo": {
+   "name": "Pierce II",
+   "spirit": false
+  },
+  "SupportGemPietysMercy": {
+   "name": "Dominus' Grasp",
+   "spirit": false
+  },
+  "SupportGemPin": {
+   "name": "Pin I",
+   "spirit": false
+  },
+  "SupportGemPinThree": {
+   "name": "Pin III",
+   "spirit": false
+  },
+  "SupportGemPinTwo": {
+   "name": "Pin II",
+   "spirit": false
+  },
+  "SupportGemPinpointCritical": {
+   "name": "Pinpoint Critical",
+   "spirit": false
+  },
+  "SupportGemPoisonSpores": {
+   "name": "Poison Spores",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "physical",
+    "chaos"
+   ]
+  },
+  "SupportGemPracticalMagic": {
+   "name": "Practical Magic I",
+   "spirit": false
+  },
+  "SupportGemPracticalMagicTwo": {
+   "name": "Practical Magic II",
+   "spirit": false
+  },
+  "SupportGemPracticedCombo": {
+   "name": "Practiced Combo",
+   "spirit": false
+  },
+  "SupportGemPrecision": {
+   "name": "Precision I",
+   "spirit": false
+  },
+  "SupportGemPrecisionTwo": {
+   "name": "Precision II",
+   "spirit": false
+  },
+  "SupportGemPrimalArmament": {
+   "name": "Elemental Armament I",
+   "spirit": false
+  },
+  "SupportGemPrimalArmamentThree": {
+   "name": "Elemental Armament III",
+   "spirit": false
+  },
+  "SupportGemPrimalArmamentTwo": {
+   "name": "Elemental Armament II",
+   "spirit": false
+  },
+  "SupportGemProfanity": {
+   "name": "Profanity I",
+   "spirit": false
+  },
+  "SupportGemProfanityTwo": {
+   "name": "Profanity II",
+   "spirit": false
+  },
+  "SupportGemProfusion": {
+   "name": "Charge Profusion I",
+   "spirit": false
+  },
+  "SupportGemProfusionTwo": {
+   "name": "Charge Profusion II",
+   "spirit": false
+  },
+  "SupportGemPrototypeSeventeen": {
+   "name": "Prototype Seventeen",
+   "spirit": false
+  },
+  "SupportGemPunchThrough": {
+   "name": "Punch Through",
+   "spirit": false
+  },
+  "SupportGemPursuit": {
+   "name": "Pursuit I",
+   "spirit": false
+  },
+  "SupportGemPursuitThree": {
+   "name": "Pursuit III",
+   "spirit": false
+  },
+  "SupportGemPursuitTwo": {
+   "name": "Pursuit II",
+   "spirit": false
+  },
+  "SupportGemQuillBurst": {
+   "name": "Quill Burst",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "physical"
+   ]
+  },
+  "SupportGemRage": {
+   "name": "Rage I",
+   "spirit": false
+  },
+  "SupportGemRageThree": {
+   "name": "Rage III",
+   "spirit": false
+  },
+  "SupportGemRageTwo": {
+   "name": "Rage II",
+   "spirit": false
+  },
+  "SupportGemRageforged": {
+   "name": "Rageforged I",
+   "spirit": false
+  },
+  "SupportGemRageforgedTwo": {
+   "name": "Rageforged II",
+   "spirit": false
+  },
+  "SupportGemRagingCry": {
+   "name": "Raging Cry",
+   "spirit": false
+  },
+  "SupportGemRakiatasFlow": {
+   "name": "Rakiata's Flow",
+   "spirit": false
+  },
+  "SupportGemReach": {
+   "name": "Overreach",
+   "spirit": false
+  },
+  "SupportGemRearm": {
+   "name": "Rearm I",
+   "spirit": false
+  },
+  "SupportGemRearmTwo": {
+   "name": "Rearm II",
+   "spirit": false
+  },
+  "SupportGemRefraction": {
+   "name": "Refraction I",
+   "spirit": false
+  },
+  "SupportGemRefractionThree": {
+   "name": "Refraction III",
+   "spirit": false
+  },
+  "SupportGemRefractionTwo": {
+   "name": "Refraction II",
+   "spirit": false
+  },
+  "SupportGemRendingApex": {
+   "name": "Rending Apex",
+   "spirit": false
+  },
+  "SupportGemRetaliate": {
+   "name": "Retaliate I",
+   "spirit": false
+  },
+  "SupportGemRetaliateTwo": {
+   "name": "Retaliate II",
+   "spirit": false
+  },
+  "SupportGemRetort": {
+   "name": "Frenzied Riposte",
+   "spirit": false
+  },
+  "SupportGemRetreat": {
+   "name": "Retreat I",
+   "spirit": false
+  },
+  "SupportGemRetreatThree": {
+   "name": "Retreat III",
+   "spirit": false
+  },
+  "SupportGemRetreatTwo": {
+   "name": "Retreat II",
+   "spirit": false
+  },
+  "SupportGemReverberate": {
+   "name": "Reverberate",
+   "spirit": false
+  },
+  "SupportGemRicochet": {
+   "name": "Ricochet I",
+   "spirit": false
+  },
+  "SupportGemRicochetTwo": {
+   "name": "Ricochet II",
+   "spirit": false
+  },
+  "SupportGemRigwaldsFerocity": {
+   "name": "Rigwald's Ferocity",
+   "spirit": false
+  },
+  "SupportGemRip": {
+   "name": "Rip",
+   "spirit": false
+  },
+  "SupportGemRisingTempest": {
+   "name": "Rising Tempest",
+   "spirit": false
+  },
+  "SupportGemRitualisticCurse": {
+   "name": "Ritualistic Curse",
+   "spirit": false
+  },
+  "SupportGemRomirasRequital": {
+   "name": "Romira's Requital",
+   "spirit": false
+  },
+  "SupportGemRuneforgedBlades": {
+   "name": "Runeforged Blades",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "projectile"
+   ]
+  },
+  "SupportGemRunicExtraction": {
+   "name": "Runic Extraction",
+   "spirit": false
+  },
+  "SupportGemRunicInfusion": {
+   "name": "Runic Infusion",
+   "spirit": false
+  },
+  "SupportGemRupture": {
+   "name": "Rupture",
+   "spirit": false
+  },
+  "SupportGemRustedSpikes": {
+   "name": "Rusted Spikes",
+   "spirit": false
+  },
+  "SupportGemRuthless": {
+   "name": "Ruthless",
+   "spirit": false
+  },
+  "SupportGemSacrificialLamb": {
+   "name": "Sacrificial Lamb I",
+   "spirit": false
+  },
+  "SupportGemSacrificialLambTwo": {
+   "name": "Sacrificial Lamb II",
+   "spirit": false
+  },
+  "SupportGemSalvo": {
+   "name": "Salvo",
+   "spirit": false
+  },
+  "SupportGemScattershot": {
+   "name": "Multishot I",
+   "spirit": false
+  },
+  "SupportGemScattershotTwo": {
+   "name": "Multishot II",
+   "spirit": false
+  },
+  "SupportGemScouringFlame": {
+   "name": "Scouring Flame",
+   "spirit": false
+  },
+  "SupportGemSearingFlame": {
+   "name": "Searing Flame I",
+   "spirit": false
+  },
+  "SupportGemSearingFlameTwo": {
+   "name": "Searing Flame II",
+   "spirit": false
+  },
+  "SupportGemSecondWind": {
+   "name": "Second Wind I",
+   "spirit": false
+  },
+  "SupportGemSecondWindThree": {
+   "name": "Second Wind III",
+   "spirit": false
+  },
+  "SupportGemSecondWindTwo": {
+   "name": "Second Wind II",
+   "spirit": false
+  },
+  "SupportGemSeraphsHeart": {
+   "name": "Seraph's Heart",
+   "spirit": false
+  },
+  "SupportGemShockSiphon": {
+   "name": "Shock Siphon",
+   "spirit": false
+  },
+  "SupportGemShockingLeap": {
+   "name": "Shocking Leap",
+   "spirit": false
+  },
+  "SupportGemShockingRift": {
+   "name": "Electromagnetism",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning"
+   ]
+  },
+  "SupportGemSingleOut": {
+   "name": "Mark for Death",
+   "spirit": false
+  },
+  "SupportGemSingleOutTwo": {
+   "name": "Mark for Death II",
+   "spirit": false
+  },
+  "SupportGemSkitteringStone": {
+   "name": "Skittering Stone I",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "physical"
+   ]
+  },
+  "SupportGemSkitteringStoneTwo": {
+   "name": "Skittering Stone II",
+   "spirit": false,
+   "tags": [
+    "minion",
+    "physical"
+   ]
+  },
+  "SupportGemSlamAftershocks": {
+   "name": "Tectonic Slams",
+   "spirit": false
+  },
+  "SupportGemSoulDrain": {
+   "name": "Soul Drain",
+   "spirit": false
+  },
+  "SupportGemSoulThief": {
+   "name": "Mana Leech",
+   "spirit": false
+  },
+  "SupportGemSpar": {
+   "name": "Spar",
+   "spirit": false
+  },
+  "SupportGemSpectralVolley": {
+   "name": "Spectral Volley",
+   "spirit": false
+  },
+  "SupportGemSpellCascade": {
+   "name": "Spell Cascade",
+   "spirit": false
+  },
+  "SupportGemSpellEcho": {
+   "name": "Spell Echo",
+   "spirit": false
+  },
+  "SupportGemSplinter": {
+   "name": "Armour Break I",
+   "spirit": false
+  },
+  "SupportGemSplinterThree": {
+   "name": "Armour Break III",
+   "spirit": false
+  },
+  "SupportGemSplinterTwo": {
+   "name": "Armour Break II",
+   "spirit": false
+  },
+  "SupportGemSplinteringTotem": {
+   "name": "Splinter Totem I",
+   "spirit": false
+  },
+  "SupportGemSplinteringTotemTwo": {
+   "name": "Splinter Totem II",
+   "spirit": false
+  },
+  "SupportGemStaticShocks": {
+   "name": "Static Shocks",
+   "spirit": false,
+   "tags": [
+    "spell",
+    "lightning"
+   ]
+  },
+  "SupportGemSteadfast": {
+   "name": "Steadfast I",
+   "spirit": false
+  },
+  "SupportGemSteadfastTwo": {
+   "name": "Steadfast II",
+   "spirit": false
+  },
+  "SupportGemStoicism": {
+   "name": "Stoicism I",
+   "spirit": false
+  },
+  "SupportGemStoicismTwo": {
+   "name": "Stoicism II",
+   "spirit": false
+  },
+  "SupportGemStompingGround": {
+   "name": "Stomping Ground",
+   "spirit": false,
+   "tags": [
+    "attack"
+   ]
+  },
+  "SupportGemStormchain": {
+   "name": "Stormchain",
+   "spirit": false
+  },
+  "SupportGemStormfire": {
+   "name": "Stormfire",
+   "spirit": false
+  },
+  "SupportGemStreamlinedRounds": {
+   "name": "Streamlined Rounds",
+   "spirit": false
+  },
+  "SupportGemStripAway": {
+   "name": "Potent Exposure",
+   "spirit": false
+  },
+  "SupportGemStrongHearted": {
+   "name": "Strong Hearted",
+   "spirit": false
+  },
+  "SupportGemStyrnsFerocity": {
+   "name": "Styrn's Ferocity",
+   "spirit": false
+  },
+  "SupportGemStyrnsMountain": {
+   "name": "Styrn's Mountain",
+   "spirit": false
+  },
+  "SupportGemSuffuse": {
+   "name": "Encroaching Ground",
+   "spirit": false
+  },
+  "SupportGemSupercritical": {
+   "name": "Supercritical",
+   "spirit": false
+  },
+  "SupportGemSwiftAffliction": {
+   "name": "Swift Affliction I",
+   "spirit": false
+  },
+  "SupportGemSwiftAfflictionThree": {
+   "name": "Swift Affliction III",
+   "spirit": false
+  },
+  "SupportGemSwiftAfflictionTwo": {
+   "name": "Swift Affliction II",
+   "spirit": false
+  },
+  "SupportGemSyzygy": {
+   "name": "Syzygy",
+   "spirit": false
+  },
+  "SupportGemTacatisIre": {
+   "name": "Tacati's Ire",
+   "spirit": false
+  },
+  "SupportGemTangmazusThurible": {
+   "name": "Tangmazu's Thurible",
+   "spirit": false
+  },
+  "SupportGemTasaliosRhythm": {
+   "name": "Tasalio's Rhythm",
+   "spirit": false
+  },
+  "SupportGemTear": {
+   "name": "Tear",
+   "spirit": false
+  },
+  "SupportGemTecrodsRevenge": {
+   "name": "Tecrod's Revenge",
+   "spirit": false
+  },
+  "SupportGemThornskin": {
+   "name": "Thornskin I",
+   "spirit": false
+  },
+  "SupportGemThornskinTwo": {
+   "name": "Thornskin II",
+   "spirit": false
+  },
+  "SupportGemThrillOfTheKill": {
+   "name": "Thrill of the Kill",
+   "spirit": false
+  },
+  "SupportGemThrillOfTheKillTwo": {
+   "name": "Thrill of the Kill II",
+   "spirit": false
+  },
+  "SupportGemTireless": {
+   "name": "Tireless",
+   "spirit": false
+  },
+  "SupportGemTrickstersShard": {
+   "name": "Trickster's Shard",
+   "spirit": false,
+   "tags": [
+    "spell"
+   ]
+  },
+  "SupportGemTulsAvalanche": {
+   "name": "Tul's Avalanche",
+   "spirit": false
+  },
+  "SupportGemTulsStillness": {
+   "name": "Tul's Stillness",
+   "spirit": false
+  },
+  "SupportGemTwofold": {
+   "name": "Heightened Charges",
+   "spirit": false
+  },
+  "SupportGemUhtredsAugury": {
+   "name": "Uhtred's Augury",
+   "spirit": false
+  },
+  "SupportGemUhtredsConstellation": {
+   "name": "Uhtred's Constellation",
+   "spirit": false
+  },
+  "SupportGemUhtredsExodus": {
+   "name": "Uhtred's Exodus",
+   "spirit": false
+  },
+  "SupportGemUhtredsOmen": {
+   "name": "Uhtred's Omen",
+   "spirit": false
+  },
+  "SupportGemUhtredsRite": {
+   "name": "Uhtred's Rite",
+   "spirit": false
+  },
+  "SupportGemUndermine": {
+   "name": "Undermine",
+   "spirit": false
+  },
+  "SupportGemUnerringPower": {
+   "name": "Unerring Power",
+   "spirit": false
+  },
+  "SupportGemUnleash": {
+   "name": "Unleash",
+   "spirit": false
+  },
+  "SupportGemUntouchable": {
+   "name": "Untouchable",
+   "spirit": false
+  },
+  "SupportGemUpheaval": {
+   "name": "Upheaval I",
+   "spirit": false
+  },
+  "SupportGemUpheavalTwo": {
+   "name": "Upheaval II",
+   "spirit": false
+  },
+  "SupportGemUpwelling": {
+   "name": "Upwelling I",
+   "spirit": false
+  },
+  "SupportGemUpwellingTwo": {
+   "name": "Upwelling II",
+   "spirit": false
+  },
+  "SupportGemUruksSmelting": {
+   "name": "Uruk's Smelting",
+   "spirit": false
+  },
+  "SupportGemUulNetolsEmbrace": {
+   "name": "Uul-Netol's Embrace",
+   "spirit": false
+  },
+  "SupportGemVanguard": {
+   "name": "Vanguard I",
+   "spirit": false
+  },
+  "SupportGemVanguardTwo": {
+   "name": "Vanguard II",
+   "spirit": false
+  },
+  "SupportGemVarashtasBlessing": {
+   "name": "Varashta's Blessing",
+   "spirit": false
+  },
+  "SupportGemVerglas": {
+   "name": "Verglas",
+   "spirit": false
+  },
+  "SupportGemVilentasPropulsion": {
+   "name": "Vilenta's Propulsion",
+   "spirit": false
+  },
+  "SupportGemVitality": {
+   "name": "Vitality I",
+   "spirit": false
+  },
+  "SupportGemVitalityTwo": {
+   "name": "Vitality II",
+   "spirit": false
+  },
+  "SupportGemVolatility": {
+   "name": "Volatility",
+   "spirit": false
+  },
+  "SupportGemVolcanicEruption": {
+   "name": "Volcanic Eruption",
+   "spirit": false,
+   "tags": [
+    "attack",
+    "melee",
+    "projectile",
+    "fire"
+   ]
+  },
+  "SupportGemVolt": {
+   "name": "Volt",
+   "spirit": false
+  },
+  "SupportGemVoranasSiege": {
+   "name": "Vorana's Siege",
+   "spirit": false
+  },
+  "SupportGemVruunsAftermath": {
+   "name": "Vruun's Aftermath",
+   "spirit": false
+  },
+  "SupportGemVruunsInevitability": {
+   "name": "Vruun's Inevitability",
+   "spirit": false
+  },
+  "SupportGemWarmBlooded": {
+   "name": "Warm Blooded",
+   "spirit": false
+  },
+  "SupportGemWildfire": {
+   "name": "Wildfire",
+   "spirit": false
+  },
+  "SupportGemWildshards": {
+   "name": "Wildshards I",
+   "spirit": false
+  },
+  "SupportGemWildshardsThree": {
+   "name": "Sione's Temper",
+   "spirit": false
+  },
+  "SupportGemWildshardsTwo": {
+   "name": "Wildshards II",
+   "spirit": false
+  },
+  "SupportGemWindWave": {
+   "name": "Wind Wave",
+   "spirit": false
+  },
+  "SupportGemWindowOfOpportunity": {
+   "name": "Window of Opportunity I",
+   "spirit": false
+  },
+  "SupportGemWindowOfOpportunityTwo": {
+   "name": "Window of Opportunity II",
+   "spirit": false
+  },
+  "SupportGemWitheringTouch": {
+   "name": "Withering Touch",
+   "spirit": false
+  },
+  "SupportGemXibaquasRending": {
+   "name": "Xibaqua's Rending",
+   "spirit": false,
+   "tags": [
+    "fire"
+   ]
+  },
+  "SupportGemXophsPyre": {
+   "name": "Xoph's Pyre",
+   "spirit": false
+  },
+  "SupportGemZarokhsRefrain": {
+   "name": "Zarokh's Refrain",
+   "spirit": false
+  },
+  "SupportGemZarokhsRevolt": {
+   "name": "Zarokh's Revolt",
+   "spirit": false
+  },
+  "SupportGemZenith": {
+   "name": "Zenith I",
+   "spirit": false
+  },
+  "SupportGemZenithTwo": {
+   "name": "Zenith II",
+   "spirit": false
+  },
+  "SupportGemZerphisLegacy": {
+   "name": "Zerphi's Infamy",
+   "spirit": false
+  },
+  "SupportOlrothsConviction": {
+   "name": "Olroth's Conviction",
+   "spirit": false
+  }
+ }
+}

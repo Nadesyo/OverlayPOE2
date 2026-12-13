@@ -1,0 +1,155 @@
+# poe2-saegida default guide, English (route focused)
+# Format: id,area_name,quest — compatible with the act_guide CSV of Reim's PoE Act Guide
+# id = area code from the log (Generating level .. area "G1_2"), lower case
+# Wrap a word in 「 」 to highlight it
+id,area_name,quest
+g1_1,The Riverbank,Kill 「The Bloated Miller」 → Clearfell Encampment
+g1_town,Clearfell Encampment,Talk to Renly → Clearfell
+g1_2,Clearfell,Kill 「Beira of the Rotten Pack」 (cold res) → The Grelwood
+g1_4,The Grelwood,Take the waypoint → find The Red Vale
+g1_5,The Red Vale,3 obelisks → kill 「The Rust King」 → town
+g1_town,Clearfell Encampment,Collect the reward → The Grelwood
+g1_4,The Grelwood,Unseal the great tree → town
+g1_town,Clearfell Encampment,Talk to Una → The Grim Tangle
+g1_6,The Grim Tangle,Find Cemetery of the Eternals
+g1_7,Cemetery of the Eternals,Kill the Consort and the Praetor → kill 「Lachlann」 → Hunting Grounds
+g1_11,Hunting Grounds,Kill 「The Crowbell」 → Freythorn
+g1_12,Freythorn,3 rituals → kill 「The King in the Mists」 (spirit) → town
+g1_town,Clearfell Encampment,Talk → Ogham Farmlands
+g1_13_1,Ogham Farmlands,Find Una's Lute → Ogham Village
+g1_13_2,Ogham Village,Kill 「The Executioner」 → town
+g1_town,Clearfell Encampment,Rewards from Una and Renly → The Manor Ramparts
+g1_14,The Manor Ramparts,Go to Ogham Manor
+g1_15,Ogham Manor,1st floor: use 「Psalm of Madness」 to wake 「Candlemass」 → kill (sometimes past a long bridge) → 3rd floor: kill 「Count Geonor」 → town
+g1_town,Clearfell Encampment,Talk to the Hooded One → Act 2
+g2_1,Vastiri Outskirts,Kill 「Rathbreaker」 → caravan
+g2_town,The Ardura Caravan,Talk → desert map: Mawdun Quarry
+g2_10_1,Mawdun Quarry,Enter Mawdun Mine
+g2_10_2,Mawdun Mine,Kill 「Rudja」 → town
+g2_town,The Ardura Caravan,Talk → Traitor's Passage
+g2_2,Traitor's Passage,Kill 「Balbala」 → The Halani Gates
+g2_3,The Halani Gates,Kill 「Jamanra」 → town
+g2_town,The Ardura Caravan,Talk → Mastodon Badlands
+g2_5_1,Mastodon Badlands,Find The Bone Pits
+g2_5_2,The Bone Pits,Kill 「Ekbab」 → town
+g2_town,The Ardura Caravan,Talk → Keth
+g2_4_1,Keth,Kill 「Kabala」 → The Lost City
+g2_4_2,The Lost City,Enter Buried Shrines
+g2_4_3,Buried Shrines,Kill 「Azarian」 → Essence of Water → town
+g2_town,The Ardura Caravan,Talk → Valley of the Titans
+g2_6,Valley of the Titans,Find the 「Medallion」 and choose its reward (charm, pick one) → The Titan Grotto
+g2_7,The Titan Grotto,Kill 「Zalmarath」 → town
+g2_town,The Ardura Caravan,Caravan map: sandstorm barrier → blow the horn → Deshar
+g2_8,Deshar,Find the fallen Dekhara for the 「Final Letter」 → Path of Mourning
+g2_9_1,Path of Mourning,Enter The Spires of Deshar
+g2_9_2,The Spires of Deshar,Kill 「Tor Gul」 → town
+g2_town,The Ardura Caravan,Final Letter reward from Shambrin → Dreadnought
+g2_12,Dreadnought,Kill 「Jamanra」 → town
+g2_town,The Ardura Caravan,Talk to the Hooded One → Sekhema Asala in the caravan → Act 3
+g3_1,Sandswept Marsh,Go to Ziggurat Encampment
+g3_town,Ziggurat Encampment,Talk → Jungle Ruins
+g3_3,Jungle Ruins,Kill Mighty Silverfist → find The Venom Crypts
+g3_4,The Venom Crypts,Get the 「Venom Draught」 from the corpse → town
+g3_town,Ziggurat Encampment,Collect the Venom Draught reward (choose 1) → Jungle Ruins
+g3_3,Jungle Ruins,Head to Infested Barrens
+g3_2_1,Infested Barrens,Go to Chimeral Wetlands
+g3_5,Chimeral Wetlands,Kill 「Xyclucian」 → Jiquani's Machinarium
+g3_6_1,Jiquani's Machinarium,Enter Jiquani's Sanctum
+g3_6_2,Jiquani's Sanctum,Kill 「Zicoatl」 → Jungle Ruins
+g3_3,Jungle Ruins,Go to The Matlan Waterways
+g3_2_2,The Matlan Waterways,Go to The Azak Bog
+g3_7,The Azak Bog,Azak ritual → The Matlan Waterways
+g3_2_2,The Matlan Waterways,Open the waterways → town
+g3_town,Ziggurat Encampment,Talk → The Drowned City
+g3_8,The Drowned City,Find Apex of Filth
+g3_11,Apex of Filth,Kill 「The Queen of Filth」 → town
+g3_town,Ziggurat Encampment,Talk to Alva → use the idol on the temple door below camp → Temple of Kopec
+g3_12,Temple of Kopec,Kill 「Ketzuli」 → town
+g3_town,Ziggurat Encampment,Talk → Utzaal
+g3_14,Utzaal,Go to Aggorat
+g3_16,Aggorat,Enter The Black Chambers
+g3_17,The Black Chambers,Kill 「Doryani」 → town
+g3_town,Ziggurat Encampment,Talk → Act 4
+g4_town,Kingsmarch,Talk to Alva for the ship's charter → set sail → Kedge Bay
+g4_2_1,Kedge Bay,Go to Journey's End
+g4_2_2,Journey's End,Kill 「Captain Hartlin」 → take the Verisium ingot → town
+g4_town,Kingsmarch,Talk to Dannig → 「Verisium spikes」 → Journey's End
+g4_2_2,Journey's End,Talk to Freya Hartlin → kill 「Omniphobia」 → town
+g4_town,Kingsmarch,Talk to Tujen → set sail → Whakapanu Island
+g4_3_1,Whakapanu Island,(Optional) Great White One → sail to Ngakanu village and give the fin to Kaimana → Enter Singing Caverns
+g4_3_2,Singing Caverns,Kill 「Diamora」 → talk to Matiki (Hinekora's Eye stays locked otherwise) → Abandoned Prison
+g4_5_1,Abandoned Prison,Enter Solitary Confinement
+g4_5_2,Solitary Confinement,Kill 「The Prisoner」 → Isle of Kin
+g4_1_1,Isle of Kin,Enter Volcanic Warrens
+g4_1_2,Volcanic Warrens,Kill 「Krutog」 → Shrike Island
+g4_7,Shrike Island,Kill 「Scourge of the Skies」 → Eye of Hinekora
+g4_4_1,Eye of Hinekora,Enter Halls of the Dead
+g4_4_2,Halls of the Dead,Do the 3 ancestral trials → kill Yama the White → Trial of the Ancestors
+g4_4_3,Trial of the Ancestors,Finish the trial → Arastas
+g4_8b,Arastas,Go to The Excavation
+g4_10,The Excavation,Kill 「Benedictus」 → town
+g4_town,Kingsmarch,Talk → sail with Rhodri → Ngakanu
+g4_11_1b,Ngakanu,Enter Heart of the Tribe
+g4_11_2,Heart of the Tribe,Kill the final boss 「Tavakai」 → town
+g4_town,Kingsmarch,Start the interludes: Travel to Mount Kriar (Interlude 3 first)
+p3_town,The Glade,No need to talk → Ashen Forest
+p3_1,Ashen Forest,Go to Kriar Village
+p3_2,Kriar Village,Go to Glacial Tarn
+p3_3,Glacial Tarn,Enter Howling Caves
+p3_4,Howling Caves,Kill 「The Abominable Yeti」 → Ice Fang → town
+p3_town,The Glade,Give the Ice Fang to Hilda → use the Book of Specialisation (+2 passives) → Glacial Tarn
+p3_3,Glacial Tarn,Kill 「Rakkar, the Frozen Talon」 (opens the way to the peaks) → Kriar Peaks
+p3_5,Kriar Peaks,Go to Etched Ravine
+p3_6,Etched Ravine,Go to The Cuachic Vault
+p3_7,The Cuachic Vault,Kill 「Zolin」 and 「Zelina」 (Zolin surrenders) → town
+p3_town,The Glade,Talk to Doryani → Hooded One: Travel to the Vastiri (Interlude 2, The Khari Bazaar)
+p2_town,The Khari Bazaar,No need to talk → bottom-right portal to The Khari Crossing
+p2_1,The Khari Crossing,Kill 「Akthi」 and 「Anundr」 to the right + right wall: Skullmaw Stairway: pick up Molten One's Gift → right-click to use (5% maximum life) → town
+p2_town,The Khari Bazaar,Reward from Risu (Book of Specialisation, +2 passives) → The Khari Crossing
+p2_1,The Khari Crossing,Go to Pools of Khatal (the Galai Gates come after Sel Khari Sanctuary)
+p2_2,Pools of Khatal,Head south along the left wall to Sel Khari Sanctuary
+p2_3,Sel Khari Sanctuary,Kill 「Elzarah, the Cobra Lord」 (Zado joins you) → The Khari Crossing
+p2_1,The Khari Crossing,Go to The Galai Gates
+p2_5,The Galai Gates,Kill 「Vornas」 at the end of the map → Qimah
+p2_6,Qimah,Seven Pillars at the end of the right wall (pick a boon) → summon Zado at the sealed door → talk → Qimah Reservoir
+p2_7,Qimah Reservoir,Kill 「Azmadi」 top right (elemental damage → check your resistances) → the Great Barya → talk to Zado → town
+p2_town,The Khari Bazaar,Hooded One: Travel to Ogham (Interlude 1, The Refuge)
+p1_town,The Refuge,No need to talk → Scorched Farmlands
+p1_1,Scorched Farmlands,Go to Stones of Serle
+p1_2,Stones of Serle,6 runed megaliths → 「Siora」 → talk to Una → Scorched Farmlands
+p1_1,Scorched Farmlands,Go to The Blackwood
+p1_3,The Blackwood,Go to Holten
+p1_4,Holten,Go to Wolvenhold
+p1_5,Wolvenhold,Kill 「Oswin, the Dread Warden」 (+2 passives) → Holten
+p1_4,Holten,Go to Holten Estate
+p1_6,Holten Estate,Kill 「Wulfric」 and 「Elswyth」 → town
+p1_town,The Refuge,Return to Kingsmarch
+g4_town,Kingsmarch,[0.x] Talk to the Hooded One → use the Book of Specialisation (+2 passives) → travel to Oriath (The Ziggurat Refuge)
+g4_town,Kingsmarch,[1.0] Talk to the Hooded One → sail to Oriath
+g5_1,Oriath Harbour,[1.0] Free the crucified Cedrus → City Walls → kill 「Odyg, the Watch Sergeant」 → The Hideaway
+g5_town,The Hideaway,[1.0] Talk to Cedrus and the Hooded One · ask Elwynian about the Well → Slums of Theopolis
+g5_2,Slums of Theopolis,[1.0] Find the entrance to the Cisterns (「Ursea, Matron of the Slumborn」)
+g5_3_1,The Cisterns,[1.0] Kill 「The Vermin Lord」 · destroy the Roach Nests on the Waterwheel → Plaza of Patrons
+g5_5,Plaza of Patrons,[1.0] 「The Profane Colossus」 · The Grand Arena (optional) → find the Eternal Pantheon
+g5_6,The Grand Arena,[1.0] Kill 「Thrax, Cyclops of Trarthus」 → pick up Veronica → Book of Specialisation in town
+g5_7,Eternal Pantheon,[1.0] 「Phanos, Last Disciple of Auria」 → Temple of Innocence → follow Cedrus and the Hooded One → The Hallowed Tombs
+g5_8_1,The Hallowed Tombs,[1.0] 「Caelus, Blighted Knight」 → Blighted Crypt (Gemcrust Skull) → Gardens of Cecilia
+g5_8_2,Blighted Crypt,[1.0] Destroy 「Heart of the Blight」 → consume the Gemcrust Skull → back to The Hallowed Tombs
+g5_9,Gardens of Cecilia,[1.0] Find the entrance to the Fallen Estates
+g5_10,Fallen Estates,[1.0] Reach the Gate → Den of Pleasure (optional) → Estate of the High Templar
+g5_4,Den of Pleasure,[1.0] Kill 「Armando, the Showman」 → pick up the Book of Specialisation
+g5_11,Estate of the High Templar,[1.0] Meet Elwynian in the Dining Room → put the four Busts on the Plinths → kill 「Siro, the Tortured Beast」 → The Undercroft
+g5_12,The Undercroft,[1.0] Find the exit → Cradle of the Nine
+g5_13,Cradle of the Nine,[1.0] Summon Cedrus → kill 「Paulius, Protector of the Nine」 → investigate the Ancient Sarcophagus → The Procession Hall
+g5_14,The Procession Hall,[1.0] Kill 「Nero, Pontifex of Utopia」 → Noble Terraces
+g5_15,Noble Terraces,[1.0] Kill 「Magnus, Gavel of the Saviour」 → lever to open the Sea Gate → Square of the Saviour
+g5_16,Square of the Saviour,[1.0] Final boss 「Lumerius, the Saviour」 → talk to the Hooded One → Act 6
+g6_town,All That Remains,[1.0] Talk to the Hooded One → Corrupted Expanse
+g6_1,Corrupted Expanse,[1.0] Explore → the three dreams (Asala · Doryani · Tavakai)
+g6_2,Asala's Dream,[1.0] Kill 「Asala, the Divine Sekhema」 → open the Cocoon → back to the Corrupted Expanse
+g6_3,Doryani's Dream,[1.0] Kill 「Doryani, the Prodigium」 → open the Cocoon → back to the Corrupted Expanse
+g6_4,Tavakai's Dream,[1.0] Kill 「Tavakai, the Ngakuramakoi」 → open the Cocoon → talk to the Hooded One → Oriana's Dream
+g6_5,Oriana's Dream,[1.0] Kill 「Oriana, the Fractured」 → Domain of the Beast
+g6_6_1,Domain of the Beast,[1.0] Locate the Beast → Nexus of Nightmare
+g6_6_2,Nexus of Nightmare,[1.0] Final boss 「The Beast」 → talk to Doryani → world map to The Ziggurat Refuge
+g_endgame_town,The Ziggurat Refuge,Campaign complete!

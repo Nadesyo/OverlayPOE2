@@ -1,0 +1,471 @@
+{
+ "_note": "Quêtes 1.0 (recherche web 12/12/2026 : maxroll, poe2db, outputlag, conquestcapped). Actes 5-6 : données récentes, à confirmer en jeu.",
+ "quests": [
+  {
+   "act": 1,
+   "zone": "g1_2",
+   "area": "Clearfell",
+   "quest": "Beira of the Rotten Pack",
+   "reward": "+10% to Cold Resistance",
+   "options": [],
+   "type": "resistance",
+   "optional": true,
+   "tip_fr": "Résistance au froid permanente ; kill facile, faisable vers le niveau 2-3. Tuez Beira en traversant Clearfell ; ouvrez également le Abandoned Stash (Uncut Skill Gem) ici.",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 1,
+   "zone": "g1_11",
+   "area": "Hunting Grounds",
+   "quest": "Crowbell",
+   "reward": "Book of Specialisation (+2 Passive Skill Points, +2 Weapon Set Passive Skill Points)",
+   "options": [],
+   "type": "passive_points",
+   "optional": true,
+   "tip_fr": "2 points passifs gratuits. Tuez Crowbell avant de prendre le chemin jusqu'à Freythorn / Ogham Farmlands.",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 1,
+   "zone": "g1_12",
+   "area": "Freythorn",
+   "quest": "Ominous Altars / The King in the Mists",
+   "reward": "Gembloom Skull: +30 to Maximum Spirit; guaranteed Uncut Spirit Gem (Level 4)",
+   "options": [],
+   "type": "spirit",
+   "optional": true,
+   "tip_fr": "30 premiers Spirit : obligatoire pour toute gemme spirituelle (auras, serviteurs, buffs). Freythorn est une zone latérale à côté du Hunting Grounds ; complétez les autels rituels pour invoquer le roi avant de passer à Ogham.",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 1,
+   "zone": "g1_13_1",
+   "area": "Ogham Farmlands",
+   "quest": "The Lost Lute",
+   "reward": "Book of Specialisation (+2 Passive Skill Points, +2 Weapon Set Passive Skill Points, +2 Passive Respec Points)",
+   "options": [],
+   "type": "passive_points",
+   "optional": true,
+   "tip_fr": "2 points passifs gratuits. Récupérez le luth de Una dans les terres agricoles et remettez-le à Una en ville avant de quitter l'acte 1.",
+   "source": "https://poe2db.tw/us/Act_1"
+  },
+  {
+   "act": 1,
+   "zone": "g1_13_2",
+   "area": "Ogham Village",
+   "quest": "Finding the Forge (Renly's Smithing Tools)",
+   "reward": "Unlocks the Salvage Bench (Renly)",
+   "options": [],
+   "type": "other",
+   "optional": true,
+   "tip_fr": "Récupérez l’équipement en monnaie de qualité ; ouvrez également le coffre du forgeron (Artificer's Orb + Rune vierge). 1.0 : la quête commence désormais à partir de Renly juste après avoir libéré le Hooded One. Prenez les outils dans Ogham Village sur le chemin principal.",
+   "source": "https://conquestcapped.com/guides/path-of-exile-2/patch-notes-1-0/"
+  },
+  {
+   "act": 1,
+   "zone": "g1_15",
+   "area": "Ogham Manor",
+   "quest": "Candlemass, the Living Rite",
+   "reward": "+20 to Maximum Life",
+   "options": [],
+   "type": "life",
+   "optional": true,
+   "tip_fr": "Durée de vie permanente à plat ; combat rapide. Cliquez sur le Psaume de la folie au premier étage de Ogham Manor avant de monter auprès du Comte Geonor.",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 2,
+   "zone": "g2_4_1",
+   "area": "Keth",
+   "quest": "Kabala, Constrictor Queen",
+   "reward": "Book of Specialisation (+2 Passive Skill Points, +2 Weapon Set Passive Skill Points)",
+   "options": [],
+   "type": "passive_points",
+   "optional": true,
+   "tip_fr": "2 points passifs gratuits. Tuez Kabala en faisant Keth sur le chemin de la Cité Perdue.",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 2,
+   "zone": "g2_6",
+   "area": "Valley of the Titans",
+   "quest": "Ancient Vows (Sun Clan + Kabala Clan Relics)",
+   "reward": "Choice at the Relic Altar, each with +1 Charm Slot",
+   "options": [
+    "30% increased Charm Charges gained, +1 Charm Slot",
+    "30% increased Charm Effect Duration, +1 Charm Slot"
+   ],
+   "type": "choice",
+   "optional": true,
+   "tip_fr": "Emplacement de charme supplémentaire (les charmes bloquent les étourdissements/gels, etc.). Le choix peut être échangé à l’autel plus tard. Ramassez d'abord les deux reliques (une en The Bone Pits, une en Keth/The Lost City/Buried Shrines) afin de ne visiter l'autel qu'une seule fois.",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 2,
+   "zone": "g2_8",
+   "area": "Deshar",
+   "quest": "Tradition's Toll (Final Letter to Shambrin)",
+   "reward": "Book of Specialisation (+2 Passive Skill Points, +2 Weapon Set Passive Skill Points, +2 Passive Respec Points)",
+   "options": [],
+   "type": "passive_points",
+   "optional": true,
+   "tip_fr": "2 points passifs gratuits. Vérifiez le rhoa abandonné dans Deshar pour la lettre finale et donnez-le à Shambrin en ville avant le Dreadnought.",
+   "source": "https://poe2db.tw/us/Act_2"
+  },
+  {
+   "act": 2,
+   "zone": "g2_9_2",
+   "area": "The Spires of Deshar",
+   "quest": "Sisters of Garukhan shrine",
+   "reward": "+10% to Lightning Resistance",
+   "options": [],
+   "type": "resistance",
+   "optional": true,
+   "tip_fr": "Résolution d'éclairage permanente, juste un clic. Cliquez sur le sanctuaire en passant par The Spires of Deshar (chemin principal vers Tor Gul).",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 2,
+   "zone": "g2_4_2",
+   "area": "The Lost City",
+   "quest": "Golden Tomb",
+   "reward": "Uncut Spirit Gem (Level 6)",
+   "options": [],
+   "type": "other",
+   "optional": true,
+   "tip_fr": "Gemme spirituelle supplémentaire au début (utile une fois que vous en avez 30 Spirit). Recherchez le Golden Tomb dans The Lost City.",
+   "source": "https://maxroll.gg/poe2/getting-started/path-of-exile-2-campaign-guide"
+  },
+  {
+   "act": 2,
+   "zone": "g2_2",
+   "area": "Traitor's Passage",
+   "quest": "Trial of the Sekhemas (Balbala)",
+   "reward": "Ascendancy (first 2 Ascendancy points)",
+   "options": [],
+   "type": "other",
+   "optional": true,
+   "tip_fr": "Déverrouillage de l'ascendance ; Sekhemas (Acte 2) ou Chaos (Acte 3) donnent les premiers points d'ascendant. Tuez Balbala en Traitor's Passage pour obtenir le Djinn Barya, puis lancez l'essai lorsque vous êtes prêt.",
+   "source": "https://maxroll.gg/poe2/getting-started/path-of-exile-2-campaign-guide"
+  },
+  {
+   "act": 3,
+   "zone": "g3_1",
+   "area": "Sandswept Marsh",
+   "quest": "Orok Campfire basket",
+   "reward": "Lesser Jeweller's Orb (guaranteed)",
+   "options": [],
+   "type": "other",
+   "optional": true,
+   "tip_fr": "Orbe de douille de gemme supplémentaire gratuit en avance. Cliquez dessus dans la première zone de l'acte 3.",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 3,
+   "zone": "g3_3",
+   "area": "Jungle Ruins",
+   "quest": "Mighty Silverfist",
+   "reward": "Book of Specialisation (+2 Passive Skill Points, +2 Weapon Set Passive Skill Points)",
+   "options": [],
+   "type": "passive_points",
+   "optional": true,
+   "tip_fr": "2 points passifs gratuits. Tuez Silverfist en effaçant Jungle Ruins ; The Venom Crypts l'entrée est dans la même zone.",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 3,
+   "zone": "g3_4",
+   "area": "The Venom Crypts",
+   "quest": "The Slithering Dead (Corpse-snake Venom to Servi)",
+   "reward": "Choice of one permanent buff + Artificer's Orb",
+   "options": [
+    "25% increased Stun Threshold",
+    "30% increased Elemental Ailment Threshold",
+    "25% increased Mana Regeneration Rate"
+   ],
+   "type": "choice",
+   "optional": true,
+   "tip_fr": "Buff défensif ou de mana permanent. Les sources ne sont pas d'accord sur l'échange : poe2db dit que le choix est définitif, ConquestCapped (1.0) dit qu'il peut être modifié ultérieurement. Faites les cryptes juste après Jungle Ruins, puis donnez le venin à Servi en Ziggurat Encampment.",
+   "source": "https://poe2db.tw/us/Act_3"
+  },
+  {
+   "act": 3,
+   "zone": "g3_6_1",
+   "area": "Jiquani's Machinarium",
+   "quest": "Blackjaw, the Remnant",
+   "reward": "+10% to Fire Resistance (Flame Core)",
+   "options": [],
+   "type": "resistance",
+   "optional": true,
+   "tip_fr": "Feu permanent. Gardez les petits noyaux d'âme supplémentaires et utilisez-les sur l'autel de pierre pour ouvrir la chambre de Blackjaw pendant que vous êtes dans le machinarium.",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 3,
+   "zone": "g3_7",
+   "area": "The Azak Bog",
+   "quest": "Ignagduk, the Bog Witch (Tribal Vengeance)",
+   "reward": "Gemrot Skull: +30 to Maximum Spirit; guaranteed Uncut Spirit Gem (Level 10); Thawing Charm from Servi",
+   "options": [],
+   "type": "spirit",
+   "optional": true,
+   "tip_fr": "Seconde 30 Spirit (60 au total) : vous permet d'exécuter une deuxième compétence spirituelle. Utilisez le rituel Flameskin avant le combat ; Renvoyez la lance d'Ignagduk à Servi pour le charme.",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 3,
+   "zone": null,
+   "area": "The Molten Vault",
+   "quest": "Treasures of Utzaal (Mektul)",
+   "reward": "Forgemaster's Bench (Oswald) + Uncut Skill Gem (Level 10-11) + Artificer's Orb + 1000 Gold",
+   "options": [],
+   "type": "other",
+   "optional": true,
+   "tip_fr": "Banc d'artisanat et gemme de compétence non taillée de haut niveau. Entré à partir de The Drowned City ; il y a une limite de temps à l'intérieur.",
+   "source": "https://poe2db.tw/us/Act_3"
+  },
+  {
+   "act": 3,
+   "zone": "g3_16",
+   "area": "Aggorat",
+   "quest": "Sacrificial Heart altar",
+   "reward": "Book of Specialisation (+2 Passive Skill Points, +2 Weapon Set Passive Skill Points)",
+   "options": [],
+   "type": "passive_points",
+   "optional": true,
+   "tip_fr": "2 points passifs gratuits. Récupérez un cœur sacrificiel en Utzaal (passé) et utilisez-le sur l'autel en Aggorat devant les Chambres noires.",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 3,
+   "zone": "g3_5",
+   "area": "Chimeral Wetlands",
+   "quest": "The Trials of Chaos (Temple of Chaos)",
+   "reward": "Ascendancy points (alternative to Trial of the Sekhemas)",
+   "options": [],
+   "type": "other",
+   "optional": true,
+   "tip_fr": "Points d'ascendance si vous avez sauté ou échoué les Sekhemas. Apportez l'Ultimatum inscrit (Statue du Chaos) au Temple du Chaos.",
+   "source": "https://poe2db.tw/us/Act_3"
+  },
+  {
+   "act": 4,
+   "zone": "g4_2_2",
+   "area": "Journey's End",
+   "quest": "Dark Mists (Omniphobia)",
+   "reward": "Mist-shrouded Tome (+2 Passive Skill Points) + Uncut Skill Gem (Level 13) + 7500 Gold",
+   "options": [],
+   "type": "passive_points",
+   "optional": false,
+   "tip_fr": "2 points passifs et une gemme de compétence non taillée de niveau 13. Obtenez d'abord les pointes Verisium de Dannig, puis libérez Freya et tuez Omniphobia.",
+   "source": "https://poe2db.tw/us/Act_4"
+  },
+  {
+   "act": 4,
+   "zone": "g4_4_1",
+   "area": "Eye of Hinekora",
+   "quest": "Silent Hall",
+   "reward": "+5% increased Maximum Mana",
+   "options": [],
+   "type": "other",
+   "optional": true,
+   "tip_fr": "Mana permanent, rendez simplement hommage. Cliquez sur le Silent Hall en direction du Halls of the Dead (le guide de campagne le place près du Halls of the Dead).",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 4,
+   "zone": "g4_4_2",
+   "area": "Halls of the Dead",
+   "quest": "Tawhoa's Test",
+   "reward": "Tattoo choice",
+   "options": [
+    "+5 to Dexterity",
+    "+5% to Lightning Resistance"
+   ],
+   "type": "choice",
+   "optional": true,
+   "tip_fr": "Attribut gratuit ou résistance. Faites les trois tests en une seule visite.",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 4,
+   "zone": "g4_4_2",
+   "area": "Halls of the Dead",
+   "quest": "Tasalio's Test",
+   "reward": "Tattoo choice",
+   "options": [
+    "+5 to Intelligence",
+    "+5% to Cold Resistance"
+   ],
+   "type": "choice",
+   "optional": true,
+   "tip_fr": "Attribut gratuit ou résistance. Faites les trois tests en une seule visite.",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 4,
+   "zone": "g4_4_2",
+   "area": "Halls of the Dead",
+   "quest": "Ngamahu's Test",
+   "reward": "Tattoo choice",
+   "options": [
+    "+5 to Strength",
+    "+5% to Fire Resistance"
+   ],
+   "type": "choice",
+   "optional": true,
+   "tip_fr": "Attribut gratuit ou résistance. Faites les trois tests en une seule visite.",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 4,
+   "zone": "g4_4_3",
+   "area": "Trial of the Ancestors",
+   "quest": "Yama the White (speak to Hinekora)",
+   "reward": "Book of Specialisation (+2 Passive Skill Points, +2 Weapon Set Passive Skill Points)",
+   "options": [],
+   "type": "passive_points",
+   "optional": true,
+   "tip_fr": "2 points passifs gratuits. Libérez l'homme en cage dans le Volcanic Warrens pour commencer la quête ; parlez à Hinekora après le meurtre.",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 4,
+   "zone": "g4_5_1",
+   "area": "Abandoned Prison",
+   "quest": "Goddess of Justice (Chapel)",
+   "reward": "Flask recovery choice (can be swapped later)",
+   "options": [
+    "30% increased Life Recovery from Flasks",
+    "30% increased Mana Recovery from Flasks"
+   ],
+   "type": "choice",
+   "optional": true,
+   "tip_fr": "Buff de flacon permanent ; la quête donne également Amber Amulet + Uncut Skill Gem (Niveau 12). Visitez la chapelle en faisant l'île-prison.",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 4,
+   "zone": "g4_3_1",
+   "area": "Whakapanu Island",
+   "quest": "Tribal Medicine (Great White One, Shark Fin to Kaimana)",
+   "reward": "Kaom's Lesson or Rakiata's Lesson",
+   "options": [
+    "30% increased Armour, Evasion and Energy Shield",
+    "15% of Armour applies to Elemental Damage, Deflection Rating equal to 12% of Evasion, 12% faster start of Energy Shield Recharge"
+   ],
+   "type": "choice",
+   "optional": true,
+   "tip_fr": "Gros boost de défense permanent. Tuez le Grand Blanc et remettez l'aileron à Kaimana en ville avant de naviguer vers l'île suivante.",
+   "source": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign"
+  },
+  {
+   "act": 4,
+   "zone": "g4_8b",
+   "area": "Arastas",
+   "quest": "Golden Bells",
+   "reward": "Morning bell: 3 Regal Orbs; Evening bell: 3 Exalted Orbs",
+   "options": [],
+   "type": "other",
+   "optional": true,
+   "tip_fr": "Monnaie libre. Faites sonner les cloches en Arastas.",
+   "source": "https://maxroll.gg/poe2/getting-started/path-of-exile-2-campaign-guide"
+  },
+  {
+   "act": 5,
+   "zone": "g5_3_1",
+   "area": "The Cisterns",
+   "quest": "Restoring the Supply (Waterwheel, Elwynian)",
+   "reward": "Mysterious Vial: 5% increased Maximum Life",
+   "options": [],
+   "type": "life",
+   "optional": true,
+   "tip_fr": "% de vie permanent, nouveau dans la version 1.0. Parlez à Elwynian (le puits) en The Hideaway, puis détruisez les nids de cafards sur la roue hydraulique en The Cisterns ; boire la fiole (clic droit).",
+   "source": "https://poe2db.tw/us/Mysterious_Vial"
+  },
+  {
+   "act": 5,
+   "zone": "g5_6",
+   "area": "The Grand Arena",
+   "quest": "Dear Veronica / Trarthan Gladiator (Thrax, Cyclops of Trarthus)",
+   "reward": "Book of Specialisation (+2 Passive Skill Points, +2 Weapon Set Passive Skill Points)",
+   "options": [],
+   "type": "passive_points",
+   "optional": true,
+   "tip_fr": "2 points passifs gratuits, nouveau dans la version 1.0. Zone latérale désactivée Plaza of Patrons : faites-le avant de passer au Eternal Pantheon. Parlez à Cedrus pour obtenir la récompense.",
+   "source": "https://poe2db.tw/us/The_Grand_Arena"
+  },
+  {
+   "act": 5,
+   "zone": "g5_8_2",
+   "area": "Blighted Crypt",
+   "quest": "The Blighted (Heart of the Blight)",
+   "reward": "Gemcrust Skull: +40 to Maximum Spirit; Uncut Skill Gem (Level 14)",
+   "options": [],
+   "type": "spirit",
+   "optional": true,
+   "tip_fr": "Plus grande récompense Spirit (+40, total 100) : obligatoire pour les builds spirituels. Remplace l'ancien Interlude Lythara +40 Spirit. Zone latérale désactivée The Hallowed Tombs : faites-le avant Gardens of Cecilia. Faites un clic droit sur le crâne pour le briser.",
+   "source": "https://poe2db.tw/us/Blighted_Crypt"
+  },
+  {
+   "act": 5,
+   "zone": "g5_4",
+   "area": "Den of Pleasure",
+   "quest": "Pleasure and Pain (Armando, the Showman)",
+   "reward": "+2 Weapon Set Passive Skill Points (book reward) + Rogue's Marker x5",
+   "options": [],
+   "type": "passive_points",
+   "optional": true,
+   "tip_fr": "2 points passifs gratuits, nouveau dans la version 1.0. Zone latérale liée à Fallen Estates et The Undercroft : faites-le avant Cradle of the Nine.",
+   "source": "https://poe2db.tw/us/Den_of_Pleasure"
+  },
+  {
+   "act": 5,
+   "zone": "g5_2",
+   "area": "Slums of Theopolis",
+   "quest": "The Rat Eater (Deranged Man)",
+   "reward": null,
+   "options": [],
+   "type": "other",
+   "optional": true,
+   "tip_fr": "Récompense non encore confirmée pour la version 1.0 ; enregistrement dans le jeu.",
+   "source": "https://poe2db.tw/us/Act_5"
+  },
+  {
+   "act": 6,
+   "zone": "g6_5",
+   "area": "Oriana's Dream",
+   "quest": "Oriana, the Fractured",
+   "reward": "Book of Specialisation (+2 Passive Skill Points, +2 Weapon Set Passive Skill Points)",
+   "options": [],
+   "type": "passive_points",
+   "optional": false,
+   "tip_fr": "2 points passifs ; sur le chemin principal vers Domain of the Beast. Assurez-vous que le livre est ramassé/utilisé avant de continuer.",
+   "source": "https://poe2db.tw/us/Oriana's_Dream"
+  },
+  {
+   "act": 6,
+   "zone": "g6_6_2",
+   "area": "Nexus of Nightmare",
+   "quest": "The Beast (final boss) / The Edge of Oblivion",
+   "reward": "Book of Specialisation (+2 Passive Skill Points, +2 Weapon Set Passive Skill Points)",
+   "options": [],
+   "type": "passive_points",
+   "optional": false,
+   "tip_fr": "Les 2 derniers points passifs de la campagne ; facile à oublier après le boss final. Le livre tombe lors de la mise à mort de la bête (élément poe2db 'BeastKilledSkillBook') ; Maxroll dit que vous le réclamez en parlant à Doryani en The Ziggurat Refuge. Utilisez-le avant de démarrer les cartes.",
+   "source": "https://outputlag.com/guides/path-of-exile-2-1-0-campaign-acts-zones-bosses/"
+  },
+  {
+   "act": 6,
+   "zone": "g6_1",
+   "area": "Corrupted Expanse",
+   "quest": "Saving the Sekhema / Saving the Thaumaturge / Saving the Chieftain (Asala's, Doryani's, Tavakai's Dreams)",
+   "reward": null,
+   "options": [],
+   "type": "other",
+   "optional": false,
+   "tip_fr": "Histoire principale. Aucune récompense permanente confirmée pour la version 1.0 (poe2db répertorie uniquement le butin des boss). Les trois rêves partent de Corrupted Expanse ; terminer tout avant Oriana's Dream.",
+   "source": "https://poe2db.tw/us/Act_6"
+  }
+ ]
+}

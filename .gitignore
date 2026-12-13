@@ -1,0 +1,7 @@
+.venv/
+dist/
+construire/tmp/
+construire/*.spec
+userdata/
+__pycache__/
+*.pyc

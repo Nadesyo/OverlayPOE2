@@ -1,0 +1,5777 @@
+{
+"_comment": "게임 데이터(Content.ggpk BaseItemTypes)의 젬 이름. tools/update_from_game.py 로 만든다.",
+"ids": {
+"SkillGemAbyssalLivingBomb": {
+"en": "Untether",
+"ko": "연 끊기"
+},
+"SkillGemAlchemistsBoon": {
+"en": "Alchemist's Boon",
+"ko": "연금술사의 은혜"
+},
+"SkillGemAncestralCry": {
+"en": "Ancestral Cry",
+"ko": "선대의 함성"
+},
+"SkillGemAnchorDrop": {
+"en": "Anchor Drop",
+"ko": "닻 낙하"
+},
+"SkillGemArcaneParry": {
+"en": "Arcane Parry",
+"ko": "비전 흘려보내기"
+},
+"SkillGemArchmage": {
+"en": "Archmage",
+"ko": "대마법사"
+},
+"SkillGemArcticCyclone": {
+"en": "Arctic Cyclone",
+"ko": "한기의 회오리바람"
+},
+"SkillGemArmourPiercingRounds": {
+"en": "Armour Piercing Rounds",
+"ko": "방어구 관통 탄환"
+},
+"SkillGemAscendancyAlignFate": {
+"en": "Align Fate",
+"ko": "운명 정렬"
+},
+"SkillGemAscendancyAncestralSpirits": {
+"en": "Ancestral Spirits",
+"ko": "선대의 혼백"
+},
+"SkillGemAscendancyBleedingConcoction": {
+"en": "Bleeding Concoction",
+"ko": "출혈의 혼합물"
+},
+"SkillGemAscendancyBloodBoil": {
+"en": "Blood Boil",
+"ko": "피 종기"
+},
+"SkillGemAscendancyCadigansMasterwork": {
+"en": "Cadigan's Masterwork",
+"ko": "캐디건의 걸작"
+},
+"SkillGemAscendancyCommandFireDjinnFlameRunes": {
+"en": "Ruzhan's Gambit",
+"ko": "루잔의 책략"
+},
+"SkillGemAscendancyCommandFireDjinnMassFusillade": {
+"en": "Ruzhan's Fury",
+"ko": "루잔의 광분"
+},
+"SkillGemAscendancyCommandFireDjinnMeteor": {
+"en": "Ruzhan's Reckoning",
+"ko": "루잔의 선고"
+},
+"SkillGemAscendancyCommandSandDaggerSlam": {
+"en": "Kelari's Judgement",
+"ko": "켈라리의 심판"
+},
+"SkillGemAscendancyCommandSandExplodeTeleport": {
+"en": "Kelari's Deception",
+"ko": "켈라리의 기만"
+},
+"SkillGemAscendancyCommandSquireLeapSlam": {
+"en": "Rapid Reposition",
+"ko": "신속한 위치 변경"
+},
+"SkillGemAscendancyCommandSquireShieldWall": {
+"en": "Bolstered Bulwark",
+"ko": "보강된 방벽"
+},
+"SkillGemAscendancyCommandSquireWarcry": {
+"en": "Fervent Cry",
+"ko": "열광의 함성"
+},
+"SkillGemAscendancyCommandWaterDjinnESRecharge": {
+"en": "Navira's Well",
+"ko": "나비라의 우물"
+},
+"SkillGemAscendancyCommandWaterDjinnGroundBurst": {
+"en": "Navira's Fracturing",
+"ko": "나비라의 파열"
+},
+"SkillGemAscendancyCommandWaterDjinnOasis": {
+"en": "Navira's Oasis",
+"ko": "나비라의 오아시스"
+},
+"SkillGemAscendancyCorpseBeetles": {
+"en": "Kelari's Malediction",
+"ko": "켈라리의 악담"
+},
+"SkillGemAscendancyCovenantOfBeidat": {
+"en": "Covenant of Beidat",
+"ko": "베이다트의 계약"
+},
+"SkillGemAscendancyCovenantOfGhorr": {
+"en": "Covenant of Ghorr",
+"ko": "고르의 계약"
+},
+"SkillGemAscendancyCovenantOfKtash": {
+"en": "Covenant of K'Tash",
+"ko": "크타쉬의 계약"
+},
+"SkillGemAscendancyDemonForm": {
+"en": "Demon Form",
+"ko": "악마 형상"
+},
+"SkillGemAscendancyElementalExpression": {
+"en": "Elemental Expression",
+"ko": "원소 표현"
+},
+"SkillGemAscendancyElementalStorm": {
+"en": "Elemental Storm",
+"ko": "원소 폭풍"
+},
+"SkillGemAscendancyEncasedInJade": {
+"en": "Encase in Jade",
+"ko": "비취에 갇힘"
+},
+"SkillGemAscendancyExplosiveConcoction": {
+"en": "Explosive Concoction",
+"ko": "폭발성 혼합물"
+},
+"SkillGemAscendancyFireSpellOnHit": {
+"en": "Fire Spell on Hit",
+"ko": "명중 시 화염 주문"
+},
+"SkillGemAscendancyFulminatingConcoction": {
+"en": "Fulminating Concoction",
+"ko": "전격의 혼합물"
+},
+"SkillGemAscendancyHollowFocus": {
+"en": "Hollow Focus",
+"ko": "공허의 집중"
+},
+"SkillGemAscendancyHollowForm": {
+"en": "Hollow Form",
+"ko": "공허의 형상"
+},
+"SkillGemAscendancyHollowResonance": {
+"en": "Hollow Resonance",
+"ko": "공허의 공명"
+},
+"SkillGemAscendancyInevitableAgony": {
+"en": "Inevitable Agony",
+"ko": "피할 수 없는 고뇌"
+},
+"SkillGemAscendancyInfuseWeapon": {
+"en": "Elemental Surge",
+"ko": "원소 쇄도"
+},
+"SkillGemAscendancyIntoTheBreach": {
+"en": "Into the Breach",
+"ko": "균열 속으로"
+},
+"SkillGemAscendancyLeylines": {
+"en": "Leylines",
+"ko": "지맥"
+},
+"SkillGemAscendancyLifeRemnants": {
+"en": "Life Remnants",
+"ko": "생명 잔류물"
+},
+"SkillGemAscendancyManifestWeapon": {
+"en": "Manifest Weapon",
+"ko": "무기 현현"
+},
+"SkillGemAscendancyMeditate": {
+"en": "Meditate",
+"ko": "명상"
+},
+"SkillGemAscendancyMirageDeadeye": {
+"en": "Mirage Deadeye",
+"ko": "신기루 명사수"
+},
+"SkillGemAscendancyMomentOfVulnerability": {
+"en": "Moment of Vulnerability",
+"ko": "취약성의 순간"
+},
+"SkillGemAscendancyPoisonousConcoction": {
+"en": "Acidic Concoction",
+"ko": "산성 혼합물"
+},
+"SkillGemAscendancyPyromanticPact": {
+"en": "Pyromantic Pact",
+"ko": "화염술의 맹약"
+},
+"SkillGemAscendancyQueensProcession": {
+"en": "Queen's Procession",
+"ko": "여왕의 행진"
+},
+"SkillGemAscendancyRedbladeForge": {
+"en": "Forge of the Molten One",
+"ko": "녹아내린 신의 용광로"
+},
+"SkillGemAscendancyRemnantsOfKalguur": {
+"en": "Remnants of Kalguur",
+"ko": "칼구르의 잔류물"
+},
+"SkillGemAscendancyRitualSacrifice": {
+"en": "Ritual Sacrifice",
+"ko": "의식 희생"
+},
+"SkillGemAscendancyShatteringConcoction": {
+"en": "Shattering Concoction",
+"ko": "산산조각의 혼합물"
+},
+"SkillGemAscendancySorceryWard": {
+"en": "Sorcery Ward",
+"ko": "마술의 수호"
+},
+"SkillGemAscendancySummonFireDjinn": {
+"en": "Ruzhan, the Blazing Sword",
+"ko": "불타는 검 루잔"
+},
+"SkillGemAscendancySummonInfernalHound": {
+"en": "Summon Infernal Hound",
+"ko": "지옥불 사냥개 소환"
+},
+"SkillGemAscendancySummonSandDjinn": {
+"en": "Kelari, the Tainted Sands",
+"ko": "더럽혀진 사막 켈라리"
+},
+"SkillGemAscendancySummonWaterDjinn": {
+"en": "Navira, the Last Mirage",
+"ko": "최후의 신기루 나비라"
+},
+"SkillGemAscendancyTemperWeapon": {
+"en": "Temper Weapon",
+"ko": "무기 담금질"
+},
+"SkillGemAscendancyTemporalRift": {
+"en": "Temporal Rift",
+"ko": "시간의 균열"
+},
+"SkillGemAscendancyTimeFreeze": {
+"en": "Time Freeze",
+"ko": "시간 동결"
+},
+"SkillGemAscendancyTimeSnap": {
+"en": "Time Snap",
+"ko": "시간 단절"
+},
+"SkillGemAscendancyUnboundAvatar": {
+"en": "Unbound Avatar",
+"ko": "족쇄 풀린 화신"
+},
+"SkillGemAscendancyUnleash": {
+"en": "Unleash",
+"ko": "촉발"
+},
+"SkillGemAscendancyVividStampede": {
+"en": "Vivid Stampede",
+"ko": "혈기 쇄도"
+},
+"SkillGemAscendancyVoidIllusion": {
+"en": "Void Illusion",
+"ko": "공허 환상"
+},
+"SkillGemAscendanyMetaDeadeyeMarks": {
+"en": "Called Shots",
+"ko": "지정 사격"
+},
+"SkillGemAttrition": {
+"en": "Attrition",
+"ko": "소모"
+},
+"SkillGemBarkskin": {
+"en": "Barkskin",
+"ko": "껍질피부"
+},
+"SkillGemBearFuryOfTheMountain": {
+"en": "Fury of the Mountain",
+"ko": "산의 광분"
+},
+"SkillGemBeetleSwarm": {
+"en": "Beetle Swarm",
+"ko": "딱정벌레 무리"
+},
+"SkillGemBerserk": {
+"en": "Berserk",
+"ko": "광폭"
+},
+"SkillGemBlackPowderBlitz": {
+"en": "Black Powder Blitz",
+"ko": "검은 화약 공세"
+},
+"SkillGemBlazingVortex": {
+"en": "Blazing Vortex",
+"ko": "맹렬한 소용돌이"
+},
+"SkillGemBlessingOfLunaris": {
+"en": "Blessing of Lunaris",
+"ko": "루나리스의 축복"
+},
+"SkillGemBlink": {
+"en": "Blink",
+"ko": "점멸"
+},
+"SkillGemBlinkSandPlayer": {
+"en": "Sand Blink",
+"ko": "모래 점멸"
+},
+"SkillGemBloodSacrifice": {
+"en": "Blood Sacrifice",
+"ko": "피의 희생"
+},
+"SkillGemBloodhoundsMark": {
+"en": "Bloodhound's Mark",
+"ko": "피사냥개의 징표"
+},
+"SkillGemBoneBlast": {
+"en": "Bone Blast",
+"ko": "뼈 폭발"
+},
+"SkillGemBoneCage": {
+"en": "Bone Cage",
+"ko": "뼈 창살"
+},
+"SkillGemBonestorm": {
+"en": "Bonestorm",
+"ko": "뼈 폭풍"
+},
+"SkillGemChaoticInfusion": {
+"en": "Chaotic Surge",
+"ko": "혼돈의 쇄도"
+},
+"SkillGemChargeInfusion": {
+"en": "Charge Regulation",
+"ko": "충전 제어"
+},
+"SkillGemClusterGrenade": {
+"en": "Cluster Grenade",
+"ko": "집속 유탄"
+},
+"SkillGemColdSnap": {
+"en": "Snap",
+"ko": "돌발"
+},
+"SkillGemCombatFrenzy": {
+"en": "Combat Frenzy",
+"ko": "전투 격분"
+},
+"SkillGemConvalescence": {
+"en": "Convalescence",
+"ko": "요양"
+},
+"SkillGemCrossbowRequiem": {
+"en": "Requiem",
+"ko": "진혼곡"
+},
+"SkillGemCullTheWeak": {
+"en": "Cull The Weak",
+"ko": "약자 솎아내기"
+},
+"SkillGemCyclone": {
+"en": "Cyclone",
+"ko": "회오리바람"
+},
+"SkillGemDancingMirages": {
+"en": "Dancing Mirages",
+"ko": "춤추는 신기루"
+},
+"SkillGemDarkEffigy": {
+"en": "Dark Effigy",
+"ko": "어둠의 제웅"
+},
+"SkillGemDefianceBanner": {
+"en": "Defiance Banner",
+"ko": "저항의 깃발"
+},
+"SkillGemDetonateMinion": {
+"en": "Detonate Minion",
+"ko": "소환수 폭발"
+},
+"SkillGemDetonatingArrow": {
+"en": "Detonating Arrow",
+"ko": "폭발 화살"
+},
+"SkillGemDreadBanner": {
+"en": "Dread Banner",
+"ko": "공포의 깃발"
+},
+"SkillGemElectrocutingArrow": {
+"en": "Electrocuting Arrow",
+"ko": "전기 처형의 화살"
+},
+"SkillGemElementalConflux": {
+"en": "Elemental Conflux",
+"ko": "원소 융합"
+},
+"SkillGemElementalInvocation": {
+"en": "Elemental Invocation",
+"ko": "원소 기원"
+},
+"SkillGemElementalSiphon": {
+"en": "Elemental Siphon",
+"ko": "원소 착취"
+},
+"SkillGemElementalSundering": {
+"en": "Elemental Sundering",
+"ko": "원소 작렬"
+},
+"SkillGemElementalWeakness": {
+"en": "Elemental Weakness",
+"ko": "원소 약화"
+},
+"SkillGemEmergencyReload": {
+"en": "Emergency Reload",
+"ko": "비상 재장전"
+},
+"SkillGemEngulfInDarknessFromHitWithChaosSkills": {
+"en": "Engulf in Darkness",
+"ko": "어둠에 휩싸기"
+},
+"SkillGemEntangle": {
+"en": "Entangle",
+"ko": "얽어매기"
+},
+"SkillGemExplodingPoisonToad": {
+"en": "Bursting Fen Toad",
+"ko": "터지는 늪 두꺼비"
+},
+"SkillGemExplosiveGrenade": {
+"en": "Explosive Grenade",
+"ko": "폭발 유탄"
+},
+"SkillGemExplosiveShot": {
+"en": "Explosive Shot",
+"ko": "폭발성 사격"
+},
+"SkillGemExplosiveSpear": {
+"en": "Explosive Spear",
+"ko": "폭발 창"
+},
+"SkillGemFangsOfFrost": {
+"en": "Fangs of Frost",
+"ko": "서리의 송곳니"
+},
+"SkillGemFeastOfFlesh": {
+"en": "Feast of Flesh",
+"ko": "육체의 연회"
+},
+"SkillGemFeralInvocation": {
+"en": "Feral Invocation",
+"ko": "야생의 기원"
+},
+"SkillGemFireball": {
+"en": "Fireball",
+"ko": "화염구"
+},
+"SkillGemFlameEffigy": {
+"en": "Burning Effigy",
+"ko": "불타는 인형"
+},
+"SkillGemFlashGrenade": {
+"en": "Flash Grenade",
+"ko": "섬광 유탄"
+},
+"SkillGemForgeHammer": {
+"en": "Forge Hammer",
+"ko": "대장간 망치"
+},
+"SkillGemFortifyingCry": {
+"en": "Fortifying Cry",
+"ko": "보강하는 함성"
+},
+"SkillGemFragmentationRounds": {
+"en": "Fragmentation Rounds",
+"ko": "파편 탄환"
+},
+"SkillGemFreezingMark": {
+"en": "Freezing Mark",
+"ko": "동결의 징표"
+},
+"SkillGemFreezingSalvo": {
+"en": "Freezing Salvo",
+"ko": "얼어붙는 포화"
+},
+"SkillGemFrostDarts": {
+"en": "Frost Darts",
+"ko": "서리 화살침"
+},
+"SkillGemFrozenLocus": {
+"en": "Frozen Locus",
+"ko": "얼어붙은 궤적"
+},
+"SkillGemFulmination": {
+"en": "Fulmination",
+"ko": "노호"
+},
+"SkillGemGalvanicShards": {
+"en": "Shockburst Shards",
+"ko": "감전 파열 파편"
+},
+"SkillGemGasArrow": {
+"en": "Gas Arrow",
+"ko": "가스 화살"
+},
+"SkillGemGasGrenade": {
+"en": "Gas Grenade",
+"ko": "가스 유탄"
+},
+"SkillGemGatheringStorm": {
+"en": "Gathering Storm",
+"ko": "몰려드는 폭풍"
+},
+"SkillGemGeminiSurge": {
+"en": "Gemini Surge",
+"ko": "쌍둥이 쇄도"
+},
+"SkillGemGeyser": {
+"en": "Geyser",
+"ko": "간헐천"
+},
+"SkillGemGlacialBolt": {
+"en": "Glacial Bolt",
+"ko": "빙하 볼트"
+},
+"SkillGemGravenStakes": {
+"en": "Graven Stakes",
+"ko": "조각한 말뚝"
+},
+"SkillGemGrimFeast": {
+"en": "Grim Feast",
+"ko": "으스스한 연회"
+},
+"SkillGemGuillotineDrop": {
+"en": "Guillotine",
+"ko": "단두대"
+},
+"SkillGemHailstormRounds": {
+"en": "Hailstorm Rounds",
+"ko": "우박폭풍 탄환"
+},
+"SkillGemHammerOfTheGods": {
+"en": "Hammer of the Gods",
+"ko": "신들의 망치"
+},
+"SkillGemHandOfChayula": {
+"en": "Hand of Chayula",
+"ko": "차율라의 손"
+},
+"SkillGemHeartOfIce": {
+"en": "Heart of Ice",
+"ko": "얼음의 심장"
+},
+"SkillGemHeraldOfBlood": {
+"en": "Herald of Blood",
+"ko": "피의 전령"
+},
+"SkillGemHeraldOfChayula": {
+"en": "Herald of Chayula",
+"ko": "차율라의 전령"
+},
+"SkillGemHeraldOfPlague": {
+"en": "Herald of Plague",
+"ko": "역병의 전령"
+},
+"SkillGemHighVelocityRounds": {
+"en": "High Velocity Rounds",
+"ko": "고속 탄환"
+},
+"SkillGemHolyflameLink": {
+"en": "Holyflame Link",
+"ko": "신성 화염의 연결"
+},
+"SkillGemHydra": {
+"en": "Hydra Familiar",
+"ko": "히드라 사역수"
+},
+"SkillGemIceFragments": {
+"en": "Ice Fragments",
+"ko": "얼음 파편"
+},
+"SkillGemIceShards": {
+"en": "Ice Shards",
+"ko": "얼음 파편"
+},
+"SkillGemIceShot": {
+"en": "Ice Shot",
+"ko": "얼음 화살"
+},
+"SkillGemIceTippedArrows": {
+"en": "Ice-Tipped Arrows",
+"ko": "얼음촉 화살"
+},
+"SkillGemIcestorm": {
+"en": "Icestorm",
+"ko": "얼음태풍"
+},
+"SkillGemIdleHands": {
+"en": "Idle Hands",
+"ko": "게으른 손"
+},
+"SkillGemIncendiaryShot": {
+"en": "Incendiary Shot",
+"ko": "소이 사격"
+},
+"SkillGemIronWard": {
+"en": "Iron Ward",
+"ko": "철의 수호"
+},
+"SkillGemLightlessStalker": {
+"en": "Lightless Stalker",
+"ko": "Lightless Stalker"
+},
+"SkillGemLightningRod": {
+"en": "Lightning Rod",
+"ko": "피뢰침"
+},
+"SkillGemLivingBombPlayer": {
+"en": "Living Bomb",
+"ko": "살아있는 폭탄"
+},
+"SkillGemLunarAssault": {
+"en": "Lunar Assault",
+"ko": "달의 공격"
+},
+"SkillGemMagmaBarrier": {
+"en": "Magma Barrier",
+"ko": "마그마 장벽"
+},
+"SkillGemMagneticSalvo": {
+"en": "Magnetic Salvo",
+"ko": "자성 포화"
+},
+"SkillGemMalice": {
+"en": "Malice",
+"ko": "적의"
+},
+"SkillGemManaDrain": {
+"en": "Mana Drain",
+"ko": "마나 고갈"
+},
+"SkillGemManaRemnants": {
+"en": "Mana Remnants",
+"ko": "마나 잔류물"
+},
+"SkillGemMantraOfDestruction": {
+"en": "Mantra of Destruction",
+"ko": "파괴의 주문"
+},
+"SkillGemMirageArcher": {
+"en": "Projected Mirage",
+"ko": "투사된 신기루"
+},
+"SkillGemMoltenBlast": {
+"en": "Molten Blast",
+"ko": "녹아내린 폭발"
+},
+"SkillGemMoltenForge": {
+"en": "Molten Forge",
+"ko": "녹아내린 용광로"
+},
+"SkillGemMortarCannon": {
+"en": "Mortar Cannon",
+"ko": "박격포 대포"
+},
+"SkillGemMountedCharge": {
+"en": "Liberator's Chariot",
+"ko": "해방자의 전차"
+},
+"SkillGemOilBarrage": {
+"en": "Oil Barrage",
+"ko": "기름 포화"
+},
+"SkillGemOilGrenade": {
+"en": "Oil Grenade",
+"ko": "기름 유탄"
+},
+"SkillGemOverwhelmingPresence": {
+"en": "Overwhelming Presence",
+"ko": "압도적인 존재감"
+},
+"SkillGemParry": {
+"en": "Parry",
+"ko": "흘려보내기"
+},
+"SkillGemParryDagger": {
+"en": "Parry",
+"ko": "흘려보내기"
+},
+"SkillGemParryQuarterstaff": {
+"en": "Parry",
+"ko": "Parry"
+},
+"SkillGemParrySword": {
+"en": "Parry",
+"ko": "흘려보내기"
+},
+"SkillGemParrySwordTwoHand": {
+"en": "Parry",
+"ko": "흘려보내기"
+},
+"SkillGemPerfectStrike": {
+"en": "Perfect Strike",
+"ko": "완벽한 타격"
+},
+"SkillGemPermafrostBolts": {
+"en": "Permafrost Bolts",
+"ko": "영구 결빙 볼트"
+},
+"SkillGemPhantasmalArrow": {
+"en": "Phantasmal Arrow",
+"ko": "환영의 화살"
+},
+"SkillGemPinnacleOfPower": {
+"en": "Pinnacle of Power",
+"ko": "힘의 정점"
+},
+"SkillGemPlasmaBlast": {
+"en": "Plasma Blast",
+"ko": "플라스마 폭발"
+},
+"SkillGemPlayerDefault1HAxe": {
+"en": "Axe Slash",
+"ko": "도끼 베기"
+},
+"SkillGemPlayerDefault1HMace": {
+"en": "Mace Strike",
+"ko": "철퇴 타격"
+},
+"SkillGemPlayerDefault1HSword": {
+"en": "Sword Slash",
+"ko": "검 베기"
+},
+"SkillGemPlayerDefault2HAxe": {
+"en": "Axe Slash",
+"ko": "도끼 베기"
+},
+"SkillGemPlayerDefault2HMace": {
+"en": "Mace Strike",
+"ko": "철퇴 타격"
+},
+"SkillGemPlayerDefault2HSword": {
+"en": "Sword Slash",
+"ko": "검 베기"
+},
+"SkillGemPlayerDefaultAxeAxe": {
+"en": "Axe Slash",
+"ko": "도끼 베기"
+},
+"SkillGemPlayerDefaultBow": {
+"en": "Bow Shot",
+"ko": "활 사격"
+},
+"SkillGemPlayerDefaultClaw": {
+"en": "Claw Stab",
+"ko": "클로 찌르기"
+},
+"SkillGemPlayerDefaultClawClaw": {
+"en": "Claw Stab",
+"ko": "클로 찌르기"
+},
+"SkillGemPlayerDefaultCrossbow": {
+"en": "Crossbow Shot",
+"ko": "석궁 사격"
+},
+"SkillGemPlayerDefaultDagger": {
+"en": "Dagger Stab",
+"ko": "단검 찌르기"
+},
+"SkillGemPlayerDefaultDaggerDagger": {
+"en": "Dagger Stab",
+"ko": "단검 찌르기"
+},
+"SkillGemPlayerDefaultFlail": {
+"en": "Flail Strike",
+"ko": "도리깨 타격"
+},
+"SkillGemPlayerDefaultGrenadeLauncher": {
+"en": "Grenade",
+"ko": "유탄"
+},
+"SkillGemPlayerDefaultMaceMace": {
+"en": "Mace Strike",
+"ko": "철퇴 타격"
+},
+"SkillGemPlayerDefaultQuarterstaff": {
+"en": "Quarterstaff Strike",
+"ko": "육척봉 타격"
+},
+"SkillGemPlayerDefaultSpear": {
+"en": "Spear Stab",
+"ko": "창 찌르기"
+},
+"SkillGemPlayerDefaultSpearOffHand": {
+"en": "Spear Stab",
+"ko": "창 찌르기"
+},
+"SkillGemPlayerDefaultSpearThrow": {
+"en": "Spear Throw",
+"ko": "창 투척"
+},
+"SkillGemPlayerDefaultSwordShield": {
+"en": "Sword Slash",
+"ko": "검 베기"
+},
+"SkillGemPlayerDefaultSwordSword": {
+"en": "Sword Slash",
+"ko": "검 베기"
+},
+"SkillGemPlayerDefaultUnarmed": {
+"en": "Punch",
+"ko": "주먹질"
+},
+"SkillGemPlaytestAttack": {
+"en": "Playtest Attack",
+"ko": "테스트용 공격"
+},
+"SkillGemPlaytestSlam": {
+"en": "Playtest Slam",
+"ko": "테스트용 강타"
+},
+"SkillGemPlaytestSpell": {
+"en": "Playtest Spell",
+"ko": "테스트용 주문"
+},
+"SkillGemPoisonBurstArrow": {
+"en": "Poisonburst Arrow",
+"ko": "독 폭발 화살"
+},
+"SkillGemPrimalAvatar": {
+"en": "Primal Avatar",
+"ko": "원시 화신"
+},
+"SkillGemPrimalBounty": {
+"en": "Primal Bounty",
+"ko": "원시 하사품"
+},
+"SkillGemPrimalStrikes": {
+"en": "Primal Strikes",
+"ko": "원시 타격"
+},
+"SkillGemProfaneRitual": {
+"en": "Profane Ritual",
+"ko": "부정한 의식"
+},
+"SkillGemRagingSpirits": {
+"en": "Raging Spirits",
+"ko": "격노의 유령"
+},
+"SkillGemRake": {
+"en": "Rake",
+"ko": "갈퀴질"
+},
+"SkillGemRapidShot": {
+"en": "Rapid Shot",
+"ko": "신속한 사격"
+},
+"SkillGemRavenousSwarm": {
+"en": "Ravenous Swarm",
+"ko": "굶주린 무리"
+},
+"SkillGemReapersInvocation": {
+"en": "Reaper's Invocation",
+"ko": "수확자의 기원"
+},
+"SkillGemRedirection": {
+"en": "Redirection",
+"ko": "방향 전환"
+},
+"SkillGemReleaseToxins": {
+"en": "Release Toxins",
+"ko": "독소 방출"
+},
+"SkillGemResonatingShield": {
+"en": "Resonating Shield",
+"ko": "공명하는 방패"
+},
+"SkillGemSacrifice": {
+"en": "Sacrifice",
+"ko": "희생"
+},
+"SkillGemSanguineRevelry": {
+"en": "Sanguine Revelry",
+"ko": "핏빛 환락"
+},
+"SkillGemScavengedPlating": {
+"en": "Scavenged Plating",
+"ko": "주운 판금"
+},
+"SkillGemScrapCollector": {
+"en": "Scrap Collector",
+"ko": "고철 수집가"
+},
+"SkillGemShadowAssault": {
+"en": "Shadow Assault",
+"ko": "그림자 공격"
+},
+"SkillGemShadowIllusion": {
+"en": "Shadow Illusion",
+"ko": "그림자 환상"
+},
+"SkillGemShadowstep": {
+"en": "Shadowstep",
+"ko": "그림자걸음"
+},
+"SkillGemShardScavenger": {
+"en": "Shard Scavenger",
+"ko": "파편 청소부"
+},
+"SkillGemShieldBlock": {
+"en": "Raise Shield",
+"ko": "방패 들기"
+},
+"SkillGemShieldWall": {
+"en": "Shield Wall",
+"ko": "방패의 벽"
+},
+"SkillGemShockburstRounds": {
+"en": "Galvanic Rounds",
+"ko": "충격 탄환"
+},
+"SkillGemShockchainArrow": {
+"en": "Shockchain Arrow",
+"ko": "감전연쇄 화살"
+},
+"SkillGemSiegeCascade": {
+"en": "Siege Cascade",
+"ko": "공성 폭포"
+},
+"SkillGemSiphonElements": {
+"en": "Siphon Elements",
+"ko": "원소 착취"
+},
+"SkillGemSiphoningStrike": {
+"en": "Siphoning Strike",
+"ko": "착취 타격"
+},
+"SkillGemSnipe": {
+"en": "Snipe",
+"ko": "저격"
+},
+"SkillGemSolarOrb": {
+"en": "Solar Orb",
+"ko": "태양의 보주"
+},
+"SkillGemSoulOffering": {
+"en": "Soul Offering",
+"ko": "영혼 공물"
+},
+"SkillGemSpearOfSolaris": {
+"en": "Spear of Solaris",
+"ko": "솔라리스의 창"
+},
+"SkillGemSpellslinger": {
+"en": "Spellslinger",
+"ko": "주문투척"
+},
+"SkillGemStampede": {
+"en": "Stampede",
+"ko": "쇄도"
+},
+"SkillGemStoneWard": {
+"en": "Stone Ward",
+"ko": "돌의 수호"
+},
+"SkillGemStormLance": {
+"en": "Storm Lance",
+"ko": "폭풍의 창"
+},
+"SkillGemStormWave": {
+"en": "Storm Wave",
+"ko": "폭풍 파도"
+},
+"SkillGemStormblastBolts": {
+"en": "Stormblast Bolts",
+"ko": "태풍 파열 볼트"
+},
+"SkillGemStormcallerArrow": {
+"en": "Stormcaller Arrow",
+"ko": "폭풍 소환사 화살"
+},
+"SkillGemStormhunt": {
+"en": "Stormhunt",
+"ko": "폭풍사냥"
+},
+"SkillGemSulphiteGrenade": {
+"en": "Sulphite Grenade",
+"ko": "아황산염 유탄"
+},
+"SkillGemTameBeast": {
+"en": "Tame Beast",
+"ko": "짐승 길들이기"
+},
+"SkillGemTempestBell": {
+"en": "Tempest Bell",
+"ko": "폭풍의 종"
+},
+"SkillGemThrashingVines": {
+"en": "Thrashing Vines",
+"ko": "몸부림치는 덩굴"
+},
+"SkillGemThunderousLeap": {
+"en": "Thunderous Leap",
+"ko": "천둥 같은 도약"
+},
+"SkillGemTimeOfNeed": {
+"en": "Time of Need",
+"ko": "긴요한 시기"
+},
+"SkillGemTornadoShot": {
+"en": "Tornado Shot",
+"ko": "회오리 사격"
+},
+"SkillGemToxicDomain": {
+"en": "Toxic Domain",
+"ko": "맹독성 영역"
+},
+"SkillGemToxicGrowth": {
+"en": "Toxic Growth",
+"ko": "맹독성 종양"
+},
+"SkillGemTrapConduit": {
+"en": "Conduit",
+"ko": "도관"
+},
+"SkillGemTriggeredAbyssalApparition": {
+"en": "Abyssal Apparition",
+"ko": "심연의 유령"
+},
+"SkillGemTrinity": {
+"en": "Trinity",
+"ko": "삼위일체"
+},
+"SkillGemTwister": {
+"en": "Twister",
+"ko": "돌개바람"
+},
+"SkillGemUnearth": {
+"en": "Unearth",
+"ko": "발굴"
+},
+"SkillGemUniqueBreachLightningBolt": {
+"en": "Lightning Bolt",
+"ko": "낙뢰"
+},
+"SkillGemUniqueDuskVigilTriggeredBlazingCluster": {
+"en": "Ember Fusillade",
+"ko": "불씨 일제 사격"
+},
+"SkillGemUniqueEarthboundTriggeredSpark": {
+"en": "Spark",
+"ko": "전기불꽃"
+},
+"SkillGemUniqueSandsOfTimeSuspendInTime": {
+"en": "Suspend in Time",
+"ko": "시간 속 정지"
+},
+"SkillGemUnusable": {
+"en": "Removed Skill",
+"ko": "제거된 스킬"
+},
+"SkillGemVaultingImpact": {
+"en": "Vaulting Impact",
+"ko": "뜀틀 충격"
+},
+"SkillGemVineArrow": {
+"en": "Vine Arrow",
+"ko": "덩굴 화살"
+},
+"SkillGemVoltaicMark": {
+"en": "Voltaic Mark",
+"ko": "전도성 징표"
+},
+"SkillGemWarBanner": {
+"en": "War Banner",
+"ko": "전쟁 깃발"
+},
+"SkillGemWhirlwindLance": {
+"en": "Whirlwind Lance",
+"ko": "와류 기병창"
+},
+"SkillGemWildProtector": {
+"en": "Wild Protector",
+"ko": "야생 보호자"
+},
+"SkillGemWindDancer": {
+"en": "Wind Dancer",
+"ko": "바람의 무희"
+},
+"SkillGemWindSerpentsFury": {
+"en": "Wind Serpent's Fury",
+"ko": "바람 독사의 광분"
+},
+"SkillGemWingBlast": {
+"en": "Wing Blast",
+"ko": "날개 돌풍"
+},
+"SkillGemWitheringPresence": {
+"en": "Withering Presence",
+"ko": "고사시키는 존재"
+},
+"SkillGemWolfArcticHowl": {
+"en": "Arctic Howl",
+"ko": "한기의 울부짖음"
+},
+"SkillGemWolfCrossSlash": {
+"en": "Cross Slash",
+"ko": "십자 베기"
+},
+"SkillGemWolfLunarBlessing": {
+"en": "Lunar Blessing",
+"ko": "달의 축복"
+},
+"SkillGemWolfShred": {
+"en": "Shred",
+"ko": "발기기"
+},
+"SkillGemWyvernDevour": {
+"en": "Devour",
+"ko": "포식"
+},
+"SkillGemWyvernFlameBreath": {
+"en": "Flame Breath",
+"ko": "화염 숨결"
+},
+"SupportGemAbidingHex": {
+"en": "Abiding Hex",
+"ko": "변치 않는 사술"
+},
+"SupportGemAblation": {
+"en": "Sacrificial Offering",
+"ko": "희생의 공물"
+},
+"SupportGemAcrimony": {
+"en": "Acrimony",
+"ko": "신랄"
+},
+"SupportGemAdhere": {
+"en": "Adhesive Grenades I",
+"ko": "접착 유탄 I"
+},
+"SupportGemAdhereThree": {
+"en": "Adhesive Grenades III",
+"ko": "접착 유탄 III"
+},
+"SupportGemAdhereTwo": {
+"en": "Adhesive Grenades II",
+"ko": "접착 유탄 II"
+},
+"SupportGemAdmixture": {
+"en": "Admixture",
+"ko": "배합물"
+},
+"SupportGemAdvancingStorm": {
+"en": "Advancing Storm",
+"ko": "전진하는 폭풍"
+},
+"SupportGemAhuanasAid": {
+"en": "Ahuana's Aid",
+"ko": "아후아나의 도움"
+},
+"SupportGemAlignment": {
+"en": "Alignment I",
+"ko": "정렬 I"
+},
+"SupportGemAlignmentThree": {
+"en": "Alignment III",
+"ko": "정렬 III"
+},
+"SupportGemAlignmentTwo": {
+"en": "Alignment II",
+"ko": "정렬 II"
+},
+"SupportGemAmanamusTithe": {
+"en": "Amanamu's Tithe",
+"ko": "아마나무의 십일조"
+},
+"SupportGemAmbrosia": {
+"en": "Ambrosia I",
+"ko": "암브로시아 I"
+},
+"SupportGemAmbrosiaTwo": {
+"en": "Ambrosia II",
+"ko": "암브로시아 II"
+},
+"SupportGemAmmoConservation": {
+"en": "Ammo Conservation I",
+"ko": "탄약 보존 I"
+},
+"SupportGemAmmoConservationFour": {
+"en": "Arjun's Medal",
+"ko": "아르준의 메달"
+},
+"SupportGemAmmoConservationThree": {
+"en": "Measured Ammo Conservation",
+"ko": "계획적인 탄약 보존"
+},
+"SupportGemAmmoConservationTwo": {
+"en": "Ammo Conservation II",
+"ko": "탄약 보존 II"
+},
+"SupportGemAncestralAid": {
+"en": "Ancestral Aid",
+"ko": "선대의 도움"
+},
+"SupportGemAncestralCall": {
+"en": "Ancestral Call I",
+"ko": "선대의 부름 I"
+},
+"SupportGemAncestralCallTwo": {
+"en": "Ancestral Call II",
+"ko": "선대의 부름 II"
+},
+"SupportGemAncestralUrgency": {
+"en": "Urgent Totems I",
+"ko": "긴급한 토템 I"
+},
+"SupportGemAncestralUrgencyThree": {
+"en": "Urgent Totems III",
+"ko": "긴급한 토템 III"
+},
+"SupportGemAncestralUrgencyTwo": {
+"en": "Urgent Totems II",
+"ko": "긴급한 토템 II"
+},
+"SupportGemArakaalisLust": {
+"en": "Arakaali's Lust",
+"ko": "아라칼리의 욕망"
+},
+"SupportGemArbitersIgnition": {
+"en": "Arbiter's Ignition",
+"ko": "중재자의 점화"
+},
+"SupportGemArbitersReach": {
+"en": "Arbiter's Reach",
+"ko": "중재자의 역량"
+},
+"SupportGemArmourExplosion": {
+"en": "Armour Explosion",
+"ko": "방어구 폭발"
+},
+"SupportGemArmourImplosion": {
+"en": "Armour Implosion",
+"ko": "방어구 내파"
+},
+"SupportGemArmsLength": {
+"en": "Arms Length",
+"ko": "거리 유지"
+},
+"SupportGemAstralProjection": {
+"en": "Astral Projection",
+"ko": "우주의 영사"
+},
+"SupportGemAtzirisAllure": {
+"en": "Atziri's Allure",
+"ko": "앗지리의 매혹"
+},
+"SupportGemAtzirisCall": {
+"en": "Atziri's Call",
+"ko": "앗지리의 부름"
+},
+"SupportGemAtzirisCommunion": {
+"en": "Atziri's Communion",
+"ko": "앗지리의 성찬식"
+},
+"SupportGemAtzirisImpatience": {
+"en": "Atziri's Impatience",
+"ko": "앗지리의 조바심"
+},
+"SupportGemAutoReload": {
+"en": "Auto Reload",
+"ko": "자동 재장전"
+},
+"SupportGemBarbs": {
+"en": "Barbs I",
+"ko": "미늘 I"
+},
+"SupportGemBarbsThree": {
+"en": "Barbs III",
+"ko": "미늘 III"
+},
+"SupportGemBarbsTwo": {
+"en": "Barbs II",
+"ko": "미늘 II"
+},
+"SupportGemBattershout": {
+"en": "Battershout",
+"ko": "구타하는 고함"
+},
+"SupportGemBidding": {
+"en": "Bidding I",
+"ko": "지시 I"
+},
+"SupportGemBiddingThree": {
+"en": "Master's Will",
+"ko": "주인의 뜻"
+},
+"SupportGemBiddingTwo": {
+"en": "Bidding II",
+"ko": "지시 II"
+},
+"SupportGemBlindside": {
+"en": "Blindside",
+"ko": "맹점 공략"
+},
+"SupportGemBloodintheEyes": {
+"en": "Hobble",
+"ko": "절뚝거림"
+},
+"SupportGemBoneShrapnel": {
+"en": "Bone Shrapnel",
+"ko": "뼈 파편"
+},
+"SupportGemBrambleslam": {
+"en": "Brambleslam",
+"ko": "가시나무 강타"
+},
+"SupportGemBranchingFissures": {
+"en": "Branching Fissures I",
+"ko": "파생하는 균열 I"
+},
+"SupportGemBranchingFissuresTwo": {
+"en": "Branching Fissures II",
+"ko": "파생하는 균열 II"
+},
+"SupportGemBreachlordsAmalgam": {
+"en": "Breachlord's Amalgam",
+"ko": "균열 군주의 융합체"
+},
+"SupportGemBreachlordsRift": {
+"en": "Breachlord's Rift",
+"ko": "균열 군주의 틈새"
+},
+"SupportGemBreakEndurance": {
+"en": "Break Endurance",
+"ko": "인내 파괴"
+},
+"SupportGemBrink": {
+"en": "Brink I",
+"ko": "목전 I"
+},
+"SupportGemBrinkTwo": {
+"en": "Brink II",
+"ko": "목전 II"
+},
+"SupportGemBurgeon": {
+"en": "Burgeon I",
+"ko": "급성장 I"
+},
+"SupportGemBurgeonTwo": {
+"en": "Burgeon II",
+"ko": "급성장 II"
+},
+"SupportGemCadence": {
+"en": "Cadence",
+"ko": "운율"
+},
+"SupportGemCaltrops": {
+"en": "Caltrops",
+"ko": "마름쇠"
+},
+"SupportGemCapacitor": {
+"en": "Energy Capacitor",
+"ko": "에너지 축전기"
+},
+"SupportGemCatharsis": {
+"en": "Catharsis",
+"ko": "카타르시스"
+},
+"SupportGemCathasBrilliance": {
+"en": "Catha's Brilliance",
+"ko": "캐사의 광채"
+},
+"SupportGemChaoticFreeze": {
+"en": "Chaotic Freeze",
+"ko": "혼돈의 동결"
+},
+"SupportGemChargedShots": {
+"en": "Charged Shots I",
+"ko": "충전 사격 I"
+},
+"SupportGemChargedShotsTwo": {
+"en": "Charged Shots II",
+"ko": "충전 사격 II"
+},
+"SupportGemCharmBounty": {
+"en": "Charm Bounty",
+"ko": "넉넉한 호신부"
+},
+"SupportGemClash": {
+"en": "Clash",
+"ko": "격돌"
+},
+"SupportGemColdInhibitor": {
+"en": "Cold Inhibitor",
+"ko": "냉기 억제자"
+},
+"SupportGemCombatReload": {
+"en": "Ratha's Assault",
+"ko": "라타의 공격"
+},
+"SupportGemCommandment": {
+"en": "Commandment",
+"ko": "율령"
+},
+"SupportGemCommiserate": {
+"en": "Commiserate",
+"ko": "동정"
+},
+"SupportGemConceal": {
+"en": "Conceal",
+"ko": "은폐"
+},
+"SupportGemConcoct": {
+"en": "Concoct I",
+"ko": "배합 I"
+},
+"SupportGemConcoctTwo": {
+"en": "Concoct II",
+"ko": "배합 II"
+},
+"SupportGemConsideredCasting": {
+"en": "Considered Casting",
+"ko": "신중한 시전"
+},
+"SupportGemCoolHeaded": {
+"en": "Cool Headed",
+"ko": "차가운 머리"
+},
+"SupportGemCorpseConservation": {
+"en": "Corpse Conservation",
+"ko": "시체 보존"
+},
+"SupportGemCracklingBarrier": {
+"en": "Crackling Barrier",
+"ko": "치직대는 방벽"
+},
+"SupportGemCrater": {
+"en": "Crater",
+"ko": "분화구"
+},
+"SupportGemCrazedMinions": {
+"en": "Crazed Minions",
+"ko": "미쳐버린 소환수"
+},
+"SupportGemCrazedMinionsTwo": {
+"en": "From the Icy Brink",
+"ko": "얼음의 끝에서"
+},
+"SupportGemCrystallineShards": {
+"en": "Crystalline Shards",
+"ko": "결정체 파편"
+},
+"SupportGemCullingStrike": {
+"en": "Culling Strike I",
+"ko": "마무리 타격 I"
+},
+"SupportGemCullingStrikeTwo": {
+"en": "Culling Strike II",
+"ko": "마무리 타격 II"
+},
+"SupportGemCulmination": {
+"en": "Culmination I",
+"ko": "고조 I"
+},
+"SupportGemCulminationTwo": {
+"en": "Culmination II",
+"ko": "고조 II"
+},
+"SupportGemCursedGround": {
+"en": "Cursed Ground",
+"ko": "저주받은 지대"
+},
+"SupportGemDanseMacabre": {
+"en": "Danse Macabre",
+"ko": "섬뜩한 무도"
+},
+"SupportGemDaressosPassion": {
+"en": "Daresso's Passion",
+"ko": "다레소의 열정"
+},
+"SupportGemDarktonguesReproach": {
+"en": "Darktongue's Reproach",
+"ko": "검은혀의 책망"
+},
+"SupportGemDauntless": {
+"en": "Dauntless",
+"ko": "대담"
+},
+"SupportGemDazingCry": {
+"en": "Dazing Cry",
+"ko": "혼미의 함성"
+},
+"SupportGemDazzle": {
+"en": "Dazzle",
+"ko": "현란"
+},
+"SupportGemDeadlyResolve": {
+"en": "Deadly Resolve",
+"ko": "치명적인 투지"
+},
+"SupportGemDeatheater": {
+"en": "Deatheater",
+"ko": "죽음포식자"
+},
+"SupportGemDeathmarch": {
+"en": "Deathmarch",
+"ko": "죽음의 행군"
+},
+"SupportGemDecayingHex": {
+"en": "Decaying Hex",
+"ko": "쇠퇴의 사술"
+},
+"SupportGemDefy": {
+"en": "Defy I",
+"ko": "거역 I"
+},
+"SupportGemDefyTwo": {
+"en": "Defy II",
+"ko": "거역 II"
+},
+"SupportGemDelayedGratification": {
+"en": "Delayed Gratification",
+"ko": "보상 유예"
+},
+"SupportGemDelayedReaction": {
+"en": "Delayed Reaction",
+"ko": "지연 반응"
+},
+"SupportGemDeliberation": {
+"en": "Deliberation",
+"ko": "신중"
+},
+"SupportGemDerange": {
+"en": "Derange",
+"ko": "분란"
+},
+"SupportGemDesperation": {
+"en": "Desperation",
+"ko": "필사"
+},
+"SupportGemDiallasDesire": {
+"en": "Dialla's Desire",
+"ko": "디알라의 갈망"
+},
+"SupportGemDireStrike": {
+"en": "Direstrike I",
+"ko": "극한타격 I"
+},
+"SupportGemDireStrikeTwo": {
+"en": "Direstrike II",
+"ko": "극한타격 II"
+},
+"SupportGemDissipate": {
+"en": "Harmonic Remnants I",
+"ko": "조화로운 잔류물 I"
+},
+"SupportGemDissipateTwo": {
+"en": "Harmonic Remnants II",
+"ko": "조화로운 잔류물 II"
+},
+"SupportGemDoedresUndoing": {
+"en": "Doedre's Undoing",
+"ko": "도이드리의 파멸"
+},
+"SupportGemDomain": {
+"en": "Persistent Ground I",
+"ko": "유지되는 대지 I"
+},
+"SupportGemDomainThree": {
+"en": "Persistent Ground III",
+"ko": "유지되는 대지 III"
+},
+"SupportGemDomainTwo": {
+"en": "Persistent Ground II",
+"ko": "유지되는 대지 II"
+},
+"SupportGemDoubleBarrel": {
+"en": "Double Barrel I",
+"ko": "더블배럴 I"
+},
+"SupportGemDoubleBarrelThree": {
+"en": "Double Barrel III",
+"ko": "더블배럴 III"
+},
+"SupportGemDoubleBarrelTwo": {
+"en": "Double Barrel II",
+"ko": "더블배럴 II"
+},
+"SupportGemDreamersKnell": {
+"en": "Dreamer's Knell",
+"ko": "몽상가의 종소리"
+},
+"SupportGemDurability": {
+"en": "Durability I",
+"ko": "내구도 I"
+},
+"SupportGemEmbitter": {
+"en": "Embitter",
+"ko": "혹독"
+},
+"SupportGemEnduringImpact": {
+"en": "Enduring Impact I",
+"ko": "지속되는 충격 I"
+},
+"SupportGemEnduringImpactTwo": {
+"en": "Enduring Impact II",
+"ko": "지속되는 충격 II"
+},
+"SupportGemEnergyRetention": {
+"en": "Energy Retention",
+"ko": "에너지 유지"
+},
+"SupportGemEnormity": {
+"en": "Hulking Minions",
+"ko": "육중한 소환수"
+},
+"SupportGemEshsProwess": {
+"en": "Esh's Prowess",
+"ko": "에쉬의 기량"
+},
+"SupportGemEshsRadiance": {
+"en": "Esh's Radiance",
+"ko": "에쉬의 광휘"
+},
+"SupportGemExcise": {
+"en": "Excise",
+"ko": "절제"
+},
+"SupportGemExcoriate": {
+"en": "Excoriate",
+"ko": "박피"
+},
+"SupportGemExecrate": {
+"en": "Execrate",
+"ko": "혐오 표출"
+},
+"SupportGemExpanse": {
+"en": "Expanse",
+"ko": "광장"
+},
+"SupportGemExpedite": {
+"en": "Short Fuse I",
+"ko": "짧은 퓨즈 I"
+},
+"SupportGemExpediteTwo": {
+"en": "Short Fuse II",
+"ko": "짧은 퓨즈 II"
+},
+"SupportGemExtraction": {
+"en": "Extraction",
+"ko": "추출"
+},
+"SupportGemFerocity": {
+"en": "Ferocity",
+"ko": "흉포함"
+},
+"SupportGemFigurehead": {
+"en": "Selfless Remnants",
+"ko": "이타적인 잔류물"
+},
+"SupportGemFireInhibitor": {
+"en": "Fire Inhibitor",
+"ko": "화염 억제자"
+},
+"SupportGemFirstBlood": {
+"en": "First Blood",
+"ko": "첫 출혈"
+},
+"SupportGemFlamePillar": {
+"en": "Flame Pillar",
+"ko": "화염 기둥"
+},
+"SupportGemFlamepierce": {
+"en": "Innocence's Ambition",
+"ko": "이노센스의 야심"
+},
+"SupportGemFlow": {
+"en": "Flow",
+"ko": "흐름"
+},
+"SupportGemFluke": {
+"en": "Fluke",
+"ko": "요행"
+},
+"SupportGemFlukeTwo": {
+"en": "Ixchel's Torment",
+"ko": "익스첼의 고통"
+},
+"SupportGemFocusedCurse": {
+"en": "Focused Curse",
+"ko": "집중된 저주"
+},
+"SupportGemFreezefork": {
+"en": "Sin's Lament",
+"ko": "씬의 한탄"
+},
+"SupportGemFreshClip": {
+"en": "Fresh Clip",
+"ko": "새 탄창"
+},
+"SupportGemFreshClipTwo": {
+"en": "Rapid Clip",
+"ko": "신속한 탄창"
+},
+"SupportGemFrozenSpite": {
+"en": "Frozen Spite",
+"ko": "얼어붙은 악의"
+},
+"SupportGemGambleshot": {
+"en": "Gambleshot",
+"ko": "도박 사격"
+},
+"SupportGemGarukhansResolve": {
+"en": "Garukhan's Resolve",
+"ko": "가루칸의 투지"
+},
+"SupportGemGlacier": {
+"en": "Glacier",
+"ko": "빙하"
+},
+"SupportGemGreatwood": {
+"en": "Cirel's Cultivation",
+"ko": "키렐의 함양"
+},
+"SupportGemGreatwoodTwo": {
+"en": "Greatwood II",
+"ko": "큰나무 II"
+},
+"SupportGemGroundingRod": {
+"en": "Grounding Rod",
+"ko": "접지침"
+},
+"SupportGemGrudge": {
+"en": "Relentless Rage",
+"ko": "그치지 않는 격노"
+},
+"SupportGemGuatelitzi": {
+"en": "Guatelitzi's Ablation",
+"ko": "과텔리치의 삭마"
+},
+"SupportGemHaemocrystals": {
+"en": "Haemocrystals",
+"ko": "혈액수정"
+},
+"SupportGemHardyTotems": {
+"en": "Hardy Totems I",
+"ko": "강인한 토템 I"
+},
+"SupportGemHardyTotemsThree": {
+"en": "Tawhoa's Tending",
+"ko": "타호아의 보살핌"
+},
+"SupportGemHardyTotemsTwo": {
+"en": "Hardy Totems II",
+"ko": "강인한 토템 II"
+},
+"SupportGemHayoxisFulmination": {
+"en": "Hayoxi's Fulmination",
+"ko": "하욕시의 뇌전"
+},
+"SupportGemHeft": {
+"en": "Heft",
+"ko": "중량"
+},
+"SupportGemHelbrymsHide": {
+"en": "Helbrym's Hide",
+"ko": "헬브림의 가죽"
+},
+"SupportGemHerDeclaration": {
+"en": "Her Declaration",
+"ko": "그녀의 선언"
+},
+"SupportGemHinder": {
+"en": "Hinder",
+"ko": "이동 방해"
+},
+"SupportGemHitAndRun": {
+"en": "Hit and Run",
+"ko": "치고 빠지기"
+},
+"SupportGemHoarfrost": {
+"en": "Hoarfrost",
+"ko": "흰서리"
+},
+"SupportGemHolyDescent": {
+"en": "Holy Descent",
+"ko": "상서로운 비탈"
+},
+"SupportGemIcicle": {
+"en": "Icicle",
+"ko": "고드름"
+},
+"SupportGemImpale": {
+"en": "Impale",
+"ko": "꿰뚫기"
+},
+"SupportGemImpetus": {
+"en": "Boundless Energy I",
+"ko": "무한한 에너지 I"
+},
+"SupportGemImpetusTwo": {
+"en": "Boundless Energy II",
+"ko": "무한한 에너지 II"
+},
+"SupportGemIncision": {
+"en": "Incision",
+"ko": "절개"
+},
+"SupportGemInfusionInhibitor": {
+"en": "Infusion Inhibitor",
+"ko": "주입 억제자"
+},
+"SupportGemInhibitor": {
+"en": "Charge Inhibitor",
+"ko": "충전 억제자"
+},
+"SupportGemInnervate": {
+"en": "Innervate",
+"ko": "자극"
+},
+"SupportGemIntenseAgony": {
+"en": "Intense Agony",
+"ko": "격렬한 고통"
+},
+"SupportGemInterlude": {
+"en": "Remnant Potency",
+"ko": "잔류물 효력"
+},
+"SupportGemInterludeThree": {
+"en": "Remnant Potency III",
+"ko": "잔류물 효력 III"
+},
+"SupportGemInterludeTwo": {
+"en": "Remnant Resonance",
+"ko": "잔류하는 공명"
+},
+"SupportGemIronwood": {
+"en": "Reinforced Totems I",
+"ko": "보강된 토템 I"
+},
+"SupportGemIronwoodTwo": {
+"en": "Reinforced Totems II",
+"ko": "보강된 토템 II"
+},
+"SupportGemKalisasCrescendo": {
+"en": "Kalisa's Crescendo",
+"ko": "칼리사의 크레센도"
+},
+"SupportGemKaomsMadness": {
+"en": "Kaom's Madness",
+"ko": "카옴의 광기"
+},
+"SupportGemKhatalsRejuvenation": {
+"en": "Khatal's Rejuvenation",
+"ko": "카탈의 회춘"
+},
+"SupportGemKnightsAnthem": {
+"en": "Styrn's Anthem",
+"ko": "스티른의 찬가"
+},
+"SupportGemKulemaksDominion": {
+"en": "Kulemak's Dominion",
+"ko": "쿨레막의 지배"
+},
+"SupportGemKurgalsLeash": {
+"en": "Kurgal's Leash",
+"ko": "쿠르갈의 가죽끈"
+},
+"SupportGemLastGasp": {
+"en": "Last Gasp",
+"ko": "마지막 헐떡임"
+},
+"SupportGemLeverage": {
+"en": "Leverage",
+"ko": "지렛대 효과"
+},
+"SupportGemLightningInhibitor": {
+"en": "Lightning Inhibitor",
+"ko": "번개 억제자"
+},
+"SupportGemLivingLightning": {
+"en": "Living Lightning I",
+"ko": "살아 있는 번개 I"
+},
+"SupportGemLivingLightningTwo": {
+"en": "Living Lightning II",
+"ko": "살아 있는 번개 II"
+},
+"SupportGemLongFuse": {
+"en": "Long Fuse I",
+"ko": "긴 퓨즈 I"
+},
+"SupportGemLongFuseTwo": {
+"en": "Long Fuse II",
+"ko": "긴 퓨즈 II"
+},
+"SupportGemLoyalty": {
+"en": "Loyalty",
+"ko": "충성심"
+},
+"SupportGemLundarasGale": {
+"en": "Lundara's Gale",
+"ko": "룬다라의 강풍"
+},
+"SupportGemMagnetism": {
+"en": "Magnetic Remnants",
+"ko": "자성 잔류물"
+},
+"SupportGemMalady": {
+"en": "Malady",
+"ko": "질병"
+},
+"SupportGemMedvedsFelling": {
+"en": "Medved's Felling",
+"ko": "메드베드의 살상"
+},
+"SupportGemMeginordsPride": {
+"en": "Meginord's Pride",
+"ko": "메기노드의 자부심"
+},
+"SupportGemMinionInstability": {
+"en": "Minion Instability",
+"ko": "소환수 불안정"
+},
+"SupportGemMinionPact": {
+"en": "Minion Pact I",
+"ko": "소환수 맹약 I"
+},
+"SupportGemMinionPactTwo": {
+"en": "Minion Pact II",
+"ko": "소환수 맹약 II"
+},
+"SupportGemMorganasTempest": {
+"en": "Morgana's Tempest",
+"ko": "모르가나의 폭풍"
+},
+"SupportGemMorrigansInsight": {
+"en": "Mórrigan's Insight",
+"ko": "모리건의 통찰"
+},
+"SupportGemMuster": {
+"en": "Muster",
+"ko": "결집"
+},
+"SupportGemMysticism": {
+"en": "Mysticism I",
+"ko": "신비주의 I"
+},
+"SupportGemMysticismTwo": {
+"en": "Mysticism II",
+"ko": "신비주의 II"
+},
+"SupportGemNadir": {
+"en": "Nadir",
+"ko": "나락"
+},
+"SupportGemNimbleReload": {
+"en": "Nimble Reload",
+"ko": "가뿐한 재장전"
+},
+"SupportGemOutmaneuver": {
+"en": "Outmaneuver",
+"ko": "허 찌르기"
+},
+"SupportGemOverextend": {
+"en": "Overextend",
+"ko": "무리"
+},
+"SupportGemPayload": {
+"en": "Payload",
+"ko": "화물"
+},
+"SupportGemPerfectedEndurance": {
+"en": "Perfected Endurance",
+"ko": "다듬어진 인내"
+},
+"SupportGemPerfection": {
+"en": "Perfection",
+"ko": "완벽"
+},
+"SupportGemPietysMercy": {
+"en": "Dominus' Grasp",
+"ko": "도미누스의 장악"
+},
+"SupportGemPoisonSpores": {
+"en": "Poison Spores",
+"ko": "독 포자"
+},
+"SupportGemPotential": {
+"en": "Potential",
+"ko": "잠재력"
+},
+"SupportGemPracticedCombo": {
+"en": "Practiced Combo",
+"ko": "숙련된 연계"
+},
+"SupportGemProfanity": {
+"en": "Profanity",
+"ko": "불경"
+},
+"SupportGemProfanityTwo": {
+"en": "Pervasive Profanity",
+"ko": "만연한 불경"
+},
+"SupportGemPrototypeSeventeen": {
+"en": "Prototype Seventeen",
+"ko": "프로토타입 17호"
+},
+"SupportGemPunchThrough": {
+"en": "Punch Through",
+"ko": "흘려 치기"
+},
+"SupportGemPursuit": {
+"en": "Pursuit I",
+"ko": "추격 I"
+},
+"SupportGemPursuitThree": {
+"en": "Pursuit III",
+"ko": "추격 III"
+},
+"SupportGemPursuitTwo": {
+"en": "Pursuit II",
+"ko": "추격 II"
+},
+"SupportGemQuillBurst": {
+"en": "Quill Burst",
+"ko": "가시 격발"
+},
+"SupportGemRageforged": {
+"en": "Rageforged I",
+"ko": "격노벼림 I"
+},
+"SupportGemRageforgedTwo": {
+"en": "Rageforged II",
+"ko": "격노벼림 II"
+},
+"SupportGemRagingCry": {
+"en": "Raging Cry",
+"ko": "격노하는 함성"
+},
+"SupportGemRakiatasFlow": {
+"en": "Rakiata's Flow",
+"ko": "라키아타의 흐름"
+},
+"SupportGemRally": {
+"en": "Rally",
+"ko": "집결"
+},
+"SupportGemReach": {
+"en": "Overreach",
+"ko": "질러 뻗기"
+},
+"SupportGemRearm": {
+"en": "Rearm I",
+"ko": "재무장 I"
+},
+"SupportGemRearmTwo": {
+"en": "Rearm II",
+"ko": "재무장 II"
+},
+"SupportGemRefraction": {
+"en": "Refraction I",
+"ko": "굴절 I"
+},
+"SupportGemRefractionThree": {
+"en": "Subjugation",
+"ko": "예속"
+},
+"SupportGemRefractionTwo": {
+"en": "Refraction II",
+"ko": "굴절 II"
+},
+"SupportGemRetaliate": {
+"en": "Retaliate I",
+"ko": "보복 I"
+},
+"SupportGemRetaliateTwo": {
+"en": "Retaliate II",
+"ko": "보복 II"
+},
+"SupportGemRetort": {
+"en": "Frenzied Riposte",
+"ko": "열광적인 반격"
+},
+"SupportGemRetreat": {
+"en": "Retreat I",
+"ko": "퇴각 I"
+},
+"SupportGemRetreatThree": {
+"en": "Retreat III",
+"ko": "퇴각 III"
+},
+"SupportGemRetreatTwo": {
+"en": "Retreat II",
+"ko": "퇴각 II"
+},
+"SupportGemReverberate": {
+"en": "Reverberate",
+"ko": "울림"
+},
+"SupportGemRicochet": {
+"en": "Ricochet I",
+"ko": "튕겨 쏘기 I"
+},
+"SupportGemRicochetThree": {
+"en": "Ricochet III",
+"ko": "튕겨 쏘기 III"
+},
+"SupportGemRicochetTwo": {
+"en": "Ricochet II",
+"ko": "튕겨 쏘기 II"
+},
+"SupportGemRigwaldsFerocity": {
+"en": "Rigwald's Ferocity",
+"ko": "리그월드의 흉포함"
+},
+"SupportGemRime": {
+"en": "Rime",
+"ko": "흰서리"
+},
+"SupportGemRip": {
+"en": "Rip",
+"ko": "뜯기"
+},
+"SupportGemRitualisticCurse": {
+"en": "Ritualistic Curse",
+"ko": "의식의 저주"
+},
+"SupportGemRomirasRequital": {
+"en": "Romira's Requital",
+"ko": "로미라의 보답"
+},
+"SupportGemRupture": {
+"en": "Compound Fracture",
+"ko": "파열"
+},
+"SupportGemRustedSpikes": {
+"en": "Rusted Spikes",
+"ko": "녹슨 가시"
+},
+"SupportGemSacrificialLamb": {
+"en": "Sacrificial Lamb I",
+"ko": "희생양 I"
+},
+"SupportGemSacrificialLambTwo": {
+"en": "Sacrificial Lamb II",
+"ko": "희생양 II"
+},
+"SupportGemSalvo": {
+"en": "Salvo",
+"ko": "포화"
+},
+"SupportGemSeeRed": {
+"en": "See Red",
+"ko": "빨간색 보기"
+},
+"SupportGemSeraphsHeart": {
+"en": "Seraph's Heart",
+"ko": "고위 천사의 심장"
+},
+"SupportGemShockingLeap": {
+"en": "Shocking Leap",
+"ko": "감전 도약"
+},
+"SupportGemShockingRift": {
+"en": "Electromagnetism",
+"ko": "전자기력"
+},
+"SupportGemSingleOut": {
+"en": "Mark for Death I",
+"ko": "죽음의 징표 I"
+},
+"SupportGemSingleOutTwo": {
+"en": "Mark for Death II",
+"ko": "죽음의 징표 II"
+},
+"SupportGemSkitteringStone": {
+"en": "Skittering Stone I",
+"ko": "달리는 돌 I"
+},
+"SupportGemSkitteringStoneTwo": {
+"en": "Skittering Stone II",
+"ko": "달리는 돌 II"
+},
+"SupportGemSoulbreaker": {
+"en": "Soulbreaker",
+"ko": "영혼파괴자"
+},
+"SupportGemSpar": {
+"en": "Spar",
+"ko": "대련"
+},
+"SupportGemSpectralVolley": {
+"en": "Spectral Volley",
+"ko": "영체 사격 공세"
+},
+"SupportGemSpellCascade": {
+"en": "Spell Cascade",
+"ko": "연속 주문"
+},
+"SupportGemSplinteringIce": {
+"en": "Splintering Ice",
+"ko": "파편화하는 얼음"
+},
+"SupportGemSplinteringTotem": {
+"en": "Splinter Totem I",
+"ko": "파편 토템 I"
+},
+"SupportGemSplinteringTotemTwo": {
+"en": "Splinter Totem II",
+"ko": "파편 토템 II"
+},
+"SupportGemStaticShocks": {
+"en": "Static Shocks",
+"ko": "정전기 감전"
+},
+"SupportGemSteadfast": {
+"en": "Steadfast I",
+"ko": "요지부동 I"
+},
+"SupportGemSteadfastTwo": {
+"en": "Steadfast II",
+"ko": "요지부동 II"
+},
+"SupportGemStoicism": {
+"en": "Stoicism I",
+"ko": "극기 I"
+},
+"SupportGemStoicismTwo": {
+"en": "Stoicism II",
+"ko": "극기 II"
+},
+"SupportGemStompingGround": {
+"en": "Stomping Ground",
+"ko": "짓밟는 지대"
+},
+"SupportGemStormchain": {
+"en": "Stormchain",
+"ko": "폭풍연쇄"
+},
+"SupportGemStreamlinedRounds": {
+"en": "Streamlined Rounds",
+"ko": "유선형 탄환"
+},
+"SupportGemStripAway": {
+"en": "Potent Exposure",
+"ko": "효력 있는 노출"
+},
+"SupportGemStrongHearted": {
+"en": "Strong Hearted",
+"ko": "강심장"
+},
+"SupportGemStyrnsFerocity": {
+"en": "Styrn's Ferocity",
+"ko": "스티른의 흉포함"
+},
+"SupportGemStyrnsMountain": {
+"en": "Styrn's Mountain",
+"ko": "스티른의 산"
+},
+"SupportGemSuffuse": {
+"en": "Encroaching Ground",
+"ko": "잠식하는 지대"
+},
+"SupportGemSwiftAffliction": {
+"en": "Swift Affliction I",
+"ko": "고통 격화 I"
+},
+"SupportGemSwiftAfflictionThree": {
+"en": "Acute Affliction",
+"ko": "격심한 고통"
+},
+"SupportGemSwiftAfflictionTwo": {
+"en": "Swift Affliction II",
+"ko": "고통 격화 II"
+},
+"SupportGemSyzygy": {
+"en": "Syzygy",
+"ko": "삭망"
+},
+"SupportGemTacatisIre": {
+"en": "Tacati's Ire",
+"ko": "타카티의 진노"
+},
+"SupportGemTangmazusThurible": {
+"en": "Tangmazu's Thurible",
+"ko": "탕마주의 향로"
+},
+"SupportGemTasaliosRhythm": {
+"en": "Tasalio's Rhythm",
+"ko": "타살리오의 리듬"
+},
+"SupportGemTear": {
+"en": "Tear",
+"ko": "찢기"
+},
+"SupportGemTecrodsRevenge": {
+"en": "Tecrod's Revenge",
+"ko": "테크로드의 복수"
+},
+"SupportGemThornskin": {
+"en": "Thornskin I",
+"ko": "가시피부 I"
+},
+"SupportGemThornskinTwo": {
+"en": "Thornskin II",
+"ko": "가시피부 II"
+},
+"SupportGemTireless": {
+"en": "Tireless",
+"ko": "끈기"
+},
+"SupportGemTremors": {
+"en": "Tremors",
+"ko": "진동"
+},
+"SupportGemTrickstersShard": {
+"en": "Trickster's Shard",
+"ko": "협잡꾼의 파편"
+},
+"SupportGemTulsAvalanche": {
+"en": "Tul's Avalanche",
+"ko": "툴의 산사태"
+},
+"SupportGemTulsStillness": {
+"en": "Tul's Stillness",
+"ko": "툴의 고요"
+},
+"SupportGemTumult": {
+"en": "Tumult",
+"ko": "격동"
+},
+"SupportGemTwofold": {
+"en": "Heightened Charges",
+"ko": "고조된 충전"
+},
+"SupportGemUhtredsAugury": {
+"en": "Uhtred's Augury",
+"ko": "우트레드의 점술"
+},
+"SupportGemUhtredsConstellation": {
+"en": "Uhtred's Constellation",
+"ko": "우트레드의 별자리"
+},
+"SupportGemUhtredsExodus": {
+"en": "Uhtred's Exodus",
+"ko": "우트레드의 탈출"
+},
+"SupportGemUhtredsOmen": {
+"en": "Uhtred's Omen",
+"ko": "우트레드의 징조"
+},
+"SupportGemUhtredsRite": {
+"en": "Uhtred's Rite",
+"ko": "우트레드의 의례"
+},
+"SupportGemUnabating": {
+"en": "Unabating",
+"ko": "불요불굴"
+},
+"SupportGemUnbending": {
+"en": "Unbending",
+"ko": "부동"
+},
+"SupportGemUndermine": {
+"en": "Undermine",
+"ko": "기반 약화"
+},
+"SupportGemUnerringPower": {
+"en": "Unerring Power",
+"ko": "흔들리지 않는 힘"
+},
+"SupportGemUnsteadyTempo": {
+"en": "Unsteady Tempo",
+"ko": "불안정한 속도"
+},
+"SupportGemUntouchable": {
+"en": "Untouchable",
+"ko": "불가촉"
+},
+"SupportGemUnyielding": {
+"en": "Unyielding",
+"ko": "완고"
+},
+"SupportGemUpheaval": {
+"en": "Upheaval",
+"ko": "격변"
+},
+"SupportGemUpheavalTwo": {
+"en": "Seismic Upheaval",
+"ko": "지각 격변"
+},
+"SupportGemUpwelling": {
+"en": "Upwelling I",
+"ko": "용승 I"
+},
+"SupportGemUpwellingTwo": {
+"en": "Upwelling II",
+"ko": "용승 II"
+},
+"SupportGemUulNetolsEmbrace": {
+"en": "Uul-Netol's Embrace",
+"ko": "울네톨의 포옹"
+},
+"SupportGemVanguard": {
+"en": "Vanguard I",
+"ko": "선봉대 I"
+},
+"SupportGemVanguardTwo": {
+"en": "Vanguard II",
+"ko": "선봉대 II"
+},
+"SupportGemVarashtasBlessing": {
+"en": "Varashta's Blessing",
+"ko": "바라시타의 축복"
+},
+"SupportGemVerglas": {
+"en": "Verglas",
+"ko": "베르글라"
+},
+"SupportGemVolatilePower": {
+"en": "Volatile Power",
+"ko": "일촉즉발의 힘"
+},
+"SupportGemVolatility": {
+"en": "Volatility",
+"ko": "일촉즉발"
+},
+"SupportGemVolcanicEruption": {
+"en": "Volcanic Eruption",
+"ko": "화산 분출"
+},
+"SupportGemVolt": {
+"en": "Volt",
+"ko": "전압"
+},
+"SupportGemVoranasSiege": {
+"en": "Vorana's Siege",
+"ko": "보라나의 공성"
+},
+"SupportGemVruunsAftermath": {
+"en": "Vruun's Aftermath",
+"ko": "브룬의 여파"
+},
+"SupportGemVruunsInevitability": {
+"en": "Vruun's Inevitability",
+"ko": "브룬의 필연"
+},
+"SupportGemWarmBlooded": {
+"en": "Warm Blooded",
+"ko": "따뜻한 피"
+},
+"SupportGemWastingHex": {
+"en": "Wasting Hex",
+"ko": "소진의 사술"
+},
+"SupportGemWildshards": {
+"en": "Wildshards I",
+"ko": "난무하는 파편 I"
+},
+"SupportGemWildshardsThree": {
+"en": "Sione's Temper",
+"ko": "시온의 성미"
+},
+"SupportGemWildshardsTwo": {
+"en": "Wildshards II",
+"ko": "난무하는 파편 II"
+},
+"SupportGemXibaquasRending": {
+"en": "Xibaqua's Rending",
+"ko": "지바콰의 분리"
+},
+"SupportGemXophsPyre": {
+"en": "Xoph's Pyre",
+"ko": "조프의 장작"
+},
+"SupportGemZarokhsRefrain": {
+"en": "Zarokh's Refrain",
+"ko": "자로크의 절제"
+},
+"SupportGemZenith": {
+"en": "Zenith I",
+"ko": "북극성 I"
+},
+"SupportGemZenithTwo": {
+"en": "Zenith II",
+"ko": "북극성 II"
+},
+"SupportGemZerphisLegacy": {
+"en": "Zerphi's Infamy",
+"ko": "제르피의 악명"
+},
+"ReservationGemUncut": {
+"en": "Uncut Spirit Gem",
+"ko": "미가공 정신력 젬"
+},
+"ReservationGemUncut10": {
+"en": "Uncut Spirit Gem (Level 10)",
+"ko": "미가공 정신력 젬 (10레벨)"
+},
+"ReservationGemUncut11": {
+"en": "Uncut Spirit Gem (Level 11)",
+"ko": "미가공 정신력 젬 (11레벨)"
+},
+"ReservationGemUncut12": {
+"en": "Uncut Spirit Gem (Level 12)",
+"ko": "미가공 정신력 젬 (12레벨)"
+},
+"ReservationGemUncut13": {
+"en": "Uncut Spirit Gem (Level 13)",
+"ko": "미가공 정신력 젬 (13레벨)"
+},
+"ReservationGemUncut14": {
+"en": "Uncut Spirit Gem (Level 14)",
+"ko": "미가공 정신력 젬 (14레벨)"
+},
+"ReservationGemUncut15": {
+"en": "Uncut Spirit Gem (Level 15)",
+"ko": "미가공 정신력 젬 (15레벨)"
+},
+"ReservationGemUncut16": {
+"en": "Uncut Spirit Gem (Level 16)",
+"ko": "미가공 정신력 젬 (16레벨)"
+},
+"ReservationGemUncut17": {
+"en": "Uncut Spirit Gem (Level 17)",
+"ko": "미가공 정신력 젬 (17레벨)"
+},
+"ReservationGemUncut18": {
+"en": "Uncut Spirit Gem (Level 18)",
+"ko": "미가공 정신력 젬 (18레벨)"
+},
+"ReservationGemUncut19": {
+"en": "Uncut Spirit Gem (Level 19)",
+"ko": "미가공 정신력 젬 (19레벨)"
+},
+"ReservationGemUncut20": {
+"en": "Uncut Spirit Gem (Level 20)",
+"ko": "미가공 정신력 젬 (20레벨)"
+},
+"ReservationGemUncut4": {
+"en": "Uncut Spirit Gem (Level 4)",
+"ko": "미가공 정신력 젬 (4레벨)"
+},
+"ReservationGemUncut5": {
+"en": "Uncut Spirit Gem (Level 5)",
+"ko": "미가공 정신력 젬 (5레벨)"
+},
+"ReservationGemUncut6": {
+"en": "Uncut Spirit Gem (Level 6)",
+"ko": "미가공 정신력 젬 (6레벨)"
+},
+"ReservationGemUncut7": {
+"en": "Uncut Spirit Gem (Level 7)",
+"ko": "미가공 정신력 젬 (7레벨)"
+},
+"ReservationGemUncut8": {
+"en": "Uncut Spirit Gem (Level 8)",
+"ko": "미가공 정신력 젬 (8레벨)"
+},
+"ReservationGemUncut9": {
+"en": "Uncut Spirit Gem (Level 9)",
+"ko": "미가공 정신력 젬 (9레벨)"
+},
+"ReservationSkillGemUnknown1": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"ReservationSkillGemUnknown2": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"ReservationSkillGemUnknown3": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"ReservationSkillGemUnknown4": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"ReservationSkillGemUnknown5": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"ReservationSkillGemUnknown6": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"ReservationSkillGemUnknown7": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"ReservationSkillGemUnknown8": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"ReservationSkillGemUnknown9": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemAbyssalPact": {
+"en": "Abyssal Pact",
+"ko": "심연의 맹약"
+},
+"SkillGemAncestralWarriorTotem": {
+"en": "Ancestral Warrior Totem",
+"ko": "선대의 전사 토템"
+},
+"SkillGemAncientGifts": {
+"en": "Wildwood's Gifts",
+"ko": "야생림의 선물"
+},
+"SkillGemAnimusExchange": {
+"en": "Animus Exchange",
+"ko": "아니무스 교환"
+},
+"SkillGemAnimusSplinters": {
+"en": "Animus Splinters",
+"ko": "아니무스 파편"
+},
+"SkillGemArc": {
+"en": "Arc",
+"ko": "연쇄 번개"
+},
+"SkillGemArchonOfChayula": {
+"en": "Archon of Chayula",
+"ko": "아콘 오브 차율라"
+},
+"SkillGemArcticArmour": {
+"en": "Arctic Armour",
+"ko": "한기의 방어구"
+},
+"SkillGemArcticTombPlayer": {
+"en": "Arctic Tomb",
+"ko": "한기의 무덤"
+},
+"SkillGemArmourBreaker": {
+"en": "Armour Breaker",
+"ko": "방어구 파괴자"
+},
+"SkillGemArohonguiBloodMoon": {
+"en": "Arohongui's Bloodmoon",
+"ko": "아로호누이의 혈월"
+},
+"SkillGemArtilleryBallista": {
+"en": "Siege Ballista",
+"ko": "공성 쇠뇌"
+},
+"SkillGemAscendancyApocalypse": {
+"en": "Apocalypse",
+"ko": "종말"
+},
+"SkillGemAscendancyBloodOfTheArena": {
+"en": "Blood of the Arena",
+"ko": "투기장의 피"
+},
+"SkillGemAscendancyBloodstalker": {
+"en": "Bloodstalker",
+"ko": "피추적자"
+},
+"SkillGemAscendancyConductiveRunes": {
+"en": "Conductive Runes",
+"ko": "전도성 룬"
+},
+"SkillGemAscendancyDartTraps": {
+"en": "Dart Traps",
+"ko": "화살침 덫"
+},
+"SkillGemAscendancyFragmentsOfThePast": {
+"en": "Fragments Of The Past",
+"ko": "과거의 조각"
+},
+"SkillGemAscendancyIntoTheShadows": {
+"en": "Into The Shadows",
+"ko": "그림자 속으로"
+},
+"SkillGemAscendancySandOfTheSlums": {
+"en": "Sand of the Dunes",
+"ko": "사구의 모래"
+},
+"SkillGemAscendancyScapegoat": {
+"en": "Scapegoat",
+"ko": "희생양"
+},
+"SkillGemAscendancySquireCompanion": {
+"en": "Summon Squire",
+"ko": "종자 소환"
+},
+"SkillGemAscendancySupportingFire": {
+"en": "Supporting Fire",
+"ko": "지원 사격"
+},
+"SkillGemAscendancyVirtuousBarrier": {
+"en": "Virtuous Barrier",
+"ko": "고결한 방어막"
+},
+"SkillGemAssassinsMark": {
+"en": "Assassin's Mark",
+"ko": "암살자의 징표"
+},
+"SkillGemAzmerianSwarm": {
+"en": "Azmerian Swarms",
+"ko": "아즈메리 무리"
+},
+"SkillGemAzmerianWolf": {
+"en": "Azmerian Wolf",
+"ko": "아즈메리 늑대"
+},
+"SkillGemBallLightning": {
+"en": "Ball Lightning",
+"ko": "구형 번개"
+},
+"SkillGemBarrage": {
+"en": "Barrage",
+"ko": "연발 사격"
+},
+"SkillGemBarrierInvocation": {
+"en": "Barrier Invocation",
+"ko": "방어 기원"
+},
+"SkillGemBastionOfLight": {
+"en": "Bastion of Light",
+"ko": "빛의 보루"
+},
+"SkillGemBatwingBrume": {
+"en": "Batwing Brume",
+"ko": "박쥐날개 안개"
+},
+"SkillGemBearMaul": {
+"en": "Maul",
+"ko": "사나운 발톱"
+},
+"SkillGemBearRampage": {
+"en": "Rampage",
+"ko": "광란"
+},
+"SkillGemBindSpectre": {
+"en": "Bind Spectre",
+"ko": "망령 속박"
+},
+"SkillGemBitterDead": {
+"en": "Bitter Dead",
+"ko": "원통한 망자"
+},
+"SkillGemBladeConduit": {
+"en": "Blade Conduit",
+"ko": "칼날 도관"
+},
+"SkillGemBladeOfNight": {
+"en": "Blade of Night",
+"ko": "밤의 칼날"
+},
+"SkillGemBladePlunge": {
+"en": "Blade Plunge",
+"ko": "칼날 내리꽂기"
+},
+"SkillGemBladeVortex": {
+"en": "Blade Vortex",
+"ko": "칼날 소용돌이"
+},
+"SkillGemBlasphemy": {
+"en": "Blasphemy",
+"ko": "신성 모독"
+},
+"SkillGemBlazingGlare": {
+"en": "Blazing Glare",
+"ko": "맹렬한 섬광"
+},
+"SkillGemBloodHarvestReservation": {
+"en": "Feasting Blade",
+"ko": "연회의 칼날"
+},
+"SkillGemBloodHunt": {
+"en": "Blood Hunt",
+"ko": "피의 사냥"
+},
+"SkillGemBloodRage": {
+"en": "Blood Rage",
+"ko": "피의 격노"
+},
+"SkillGemBloodiedBlade": {
+"en": "Bloodied Blade",
+"ko": "피 묻은 칼날"
+},
+"SkillGemBlueflameBracersChargedflame": {
+"en": "Chargedflame",
+"ko": "충전된 불길"
+},
+"SkillGemBlueflameBracersFrostflame": {
+"en": "Frostflame",
+"ko": "서리불꽃"
+},
+"SkillGemBoneOffering": {
+"en": "Bone Offering",
+"ko": "뼈 공물"
+},
+"SkillGemBoneshatter": {
+"en": "Boneshatter",
+"ko": "뼈 박살"
+},
+"SkillGemBonespearField": {
+"en": "Bonespear Field",
+"ko": "뼈창의 장"
+},
+"SkillGemBriarpatch": {
+"en": "Briarpatch",
+"ko": "가시밭"
+},
+"SkillGemBrinerotConduit": {
+"en": "Conduit of the Stormy Seas",
+"ko": "폭풍이 치는 바다의 도관"
+},
+"SkillGemBunkerbuster": {
+"en": "Bunkerbuster",
+"ko": "벙커 파괴자"
+},
+"SkillGemByrnabasTornadoCold": {
+"en": "Storm Caster",
+"ko": "폭풍 시전자"
+},
+"SkillGemByrnabasTornadoLightning": {
+"en": "Storm Caster",
+"ko": "폭풍 시전자"
+},
+"SkillGemCandlemakersIncinerate": {
+"en": "Candlemaker's Incinerate",
+"ko": "양초 제작자의 소각"
+},
+"SkillGemCastCurseOnBlock": {
+"en": "Curse on Block",
+"ko": "막기 시 저주"
+},
+"SkillGemCastOnBlock": {
+"en": "Cast on Block",
+"ko": "막기 시 시전"
+},
+"SkillGemCastOnCharmUse": {
+"en": "Cast on Charm Use",
+"ko": "호신부 사용 시 시전"
+},
+"SkillGemCastOnCritical": {
+"en": "Cast on Critical",
+"ko": "치명타 시 시전"
+},
+"SkillGemCastOnDeath": {
+"en": "Cast on Death",
+"ko": "사망 시 시전"
+},
+"SkillGemCastOnDodge": {
+"en": "Cast on Dodge",
+"ko": "회피 구르기 시 시전"
+},
+"SkillGemCastOnElementalAilment": {
+"en": "Cast on Elemental Ailment",
+"ko": "원소 상태 이상 시 시전"
+},
+"SkillGemCastOnFreeze": {
+"en": "Cast on Freeze",
+"ko": "동결 시 시전"
+},
+"SkillGemCastOnIgnite": {
+"en": "Cast on Ignite",
+"ko": "점화 시 시전"
+},
+"SkillGemCastOnMeleeKill": {
+"en": "Cast on Melee Kill",
+"ko": "근접 처치 시 시전"
+},
+"SkillGemCastOnMeleeStun": {
+"en": "Cast on Melee Stun",
+"ko": "근접 기절 시 시전"
+},
+"SkillGemCastOnMinionDeath": {
+"en": "Cast on Minion Death",
+"ko": "소환수 사망 시 시전"
+},
+"SkillGemCastOnShock": {
+"en": "Cast on Shock",
+"ko": "감전 시 시전"
+},
+"SkillGemCastWhenDamageTaken": {
+"en": "Cast when Damage Taken",
+"ko": "피해 받을 시 시전"
+},
+"SkillGemCastWhenStunned": {
+"en": "Cast when Stunned",
+"ko": "기절 시 시전"
+},
+"SkillGemCastWhileChannelling": {
+"en": "Cast while Channelling",
+"ko": "집중 유지 중 시전"
+},
+"SkillGemChaosbolt": {
+"en": "Chaos Bolt",
+"ko": "카오스 화살"
+},
+"SkillGemChargedSlash": {
+"en": "Charged Slash",
+"ko": "충전 베기"
+},
+"SkillGemChargedStaff": {
+"en": "Charged Staff",
+"ko": "충전 지팡이"
+},
+"SkillGemChayulaClone": {
+"en": "Keeper of the Flame",
+"ko": "불길의 수호자"
+},
+"SkillGemChayulaCloneBodySwap": {
+"en": "Dreamer's Path",
+"ko": "몽상가의 길"
+},
+"SkillGemChayulasGrasp": {
+"en": "Chayula's Grasp",
+"ko": "차율라의 손아귀"
+},
+"SkillGemCloakOfDarkness": {
+"en": "Cloak of Darkness",
+"ko": "어둠의 망토"
+},
+"SkillGemClusterTrap": {
+"en": "Cluster Trap",
+"ko": "집속 덫"
+},
+"SkillGemCobraLash": {
+"en": "Cobra Lash",
+"ko": "코브라 채찍"
+},
+"SkillGemCoilingBolts": {
+"en": "Coiling Bolts",
+"ko": "똬리를 트는 볼트"
+},
+"SkillGemComet": {
+"en": "Comet",
+"ko": "혜성"
+},
+"SkillGemConcussiveTrap": {
+"en": "Concussive Trap",
+"ko": "뇌진탕 덫"
+},
+"SkillGemConductiveRunes": {
+"en": "Conductive Runes",
+"ko": "전도성 룬"
+},
+"SkillGemConductivity": {
+"en": "Conductivity",
+"ko": "전도성"
+},
+"SkillGemContagion": {
+"en": "Contagion",
+"ko": "전염"
+},
+"SkillGemContingencyPlan": {
+"en": "Contingency Plan",
+"ko": "비상 대책"
+},
+"SkillGemCorpseCloud": {
+"en": "Decompose",
+"ko": "부패"
+},
+"SkillGemCorpsewadeCorpseCloud": {
+"en": "Decompose",
+"ko": "부패"
+},
+"SkillGemCracklingPalm": {
+"en": "Crackling Palm",
+"ko": "치직대는 손바닥"
+},
+"SkillGemCrushingEarth": {
+"en": "Crushing Earth",
+"ko": "타쇄하는 대지"
+},
+"SkillGemCrushingFear": {
+"en": "Crushing Fear",
+"ko": "타쇄하는 공포"
+},
+"SkillGemCulturalBannerEzomyte": {
+"en": "Ezomyte Standard",
+"ko": "에조미어 전기"
+},
+"SkillGemCulturalBannerKalguur": {
+"en": "Kalguuran Standard",
+"ko": "칼구르 전기"
+},
+"SkillGemCulturalBannerKarui": {
+"en": "Karui Standard",
+"ko": "카루이 전기"
+},
+"SkillGemCulturalBannerMaraketh": {
+"en": "Maraketh Standard",
+"ko": "마라케스 전기"
+},
+"SkillGemCulturalBannerVaal": {
+"en": "Vaal Standard",
+"ko": "바알 전기"
+},
+"SkillGemCurtainCall": {
+"en": "Curtain Call",
+"ko": "커튼콜"
+},
+"SkillGemDarkPact": {
+"en": "Dark Pact",
+"ko": "어둠의 서약"
+},
+"SkillGemDarkTempest": {
+"en": "His Dark Horizon",
+"ko": "그의 어두운 지평선"
+},
+"SkillGemDeadRinger": {
+"en": "Dead Ringer",
+"ko": "시체 분신"
+},
+"SkillGemDemonMagus": {
+"en": "Demon Magus",
+"ko": "악마 신관"
+},
+"SkillGemDespair": {
+"en": "Despair",
+"ko": "절망"
+},
+"SkillGemDetonate": {
+"en": "Detonate",
+"ko": "기폭"
+},
+"SkillGemDetonateDead": {
+"en": "Detonate Dead",
+"ko": "시체 폭발"
+},
+"SkillGemDetonateLiving": {
+"en": "Detonate Living",
+"ko": "생체 폭발"
+},
+"SkillGemDiscipline": {
+"en": "Discipline",
+"ko": "단련"
+},
+"SkillGemDisengage": {
+"en": "Disengage",
+"ko": "철수"
+},
+"SkillGemDominate": {
+"en": "Dominate",
+"ko": "지배"
+},
+"SkillGemDuplicity": {
+"en": "Duplicity",
+"ko": "이중성"
+},
+"SkillGemEarthquake": {
+"en": "Earthquake",
+"ko": "지진"
+},
+"SkillGemEarthrend": {
+"en": "Earthrend",
+"ko": "대지 분리"
+},
+"SkillGemEarthshatter": {
+"en": "Earthshatter",
+"ko": "지면 분쇄"
+},
+"SkillGemEchoingStrikes": {
+"en": "Echoing Strikes",
+"ko": "메아리치는 타격"
+},
+"SkillGemEclipse": {
+"en": "Eclipse",
+"ko": "일식"
+},
+"SkillGemElectrocutionTrap": {
+"en": "Electrocution Trap",
+"ko": "전기 처형 덫"
+},
+"SkillGemEmberFusillade": {
+"en": "Ember Fusillade",
+"ko": "불씨 일제 사격"
+},
+"SkillGemEmpoweredMedallion": {
+"en": "Empower Medallion",
+"ko": "메달리온 강화"
+},
+"SkillGemEnduringLegacyReservation": {
+"en": "Enduring Legacy",
+"ko": "오래 남는 유산"
+},
+"SkillGemEnervatingNova": {
+"en": "Enervating Nova",
+"ko": "피폐의 폭발"
+},
+"SkillGemEnfeeble": {
+"en": "Enfeeble",
+"ko": "쇠약화"
+},
+"SkillGemEngage": {
+"en": "Engage",
+"ko": "교전"
+},
+"SkillGemEscapeShot": {
+"en": "Escape Shot",
+"ko": "탈출 사격"
+},
+"SkillGemEssenceDrain": {
+"en": "Essence Drain",
+"ko": "정수 흡수"
+},
+"SkillGemEternalManaTempest": {
+"en": "Mana Battery",
+"ko": "마나 충전기"
+},
+"SkillGemEternalMarch": {
+"en": "Eternal March",
+"ko": "영원한 행진"
+},
+"SkillGemEternalRage": {
+"en": "Eternal Rage",
+"ko": "영원한 격노"
+},
+"SkillGemEternalScreams": {
+"en": "Eternal Screams",
+"ko": "영원한 비명"
+},
+"SkillGemEtherealKnives": {
+"en": "Ethereal Knives",
+"ko": "천상의 단도"
+},
+"SkillGemEviscerate": {
+"en": "Eviscerate",
+"ko": "내장 적출"
+},
+"SkillGemExplosiveTransmutation": {
+"en": "Explosive Transmutation",
+"ko": "폭발성 변형"
+},
+"SkillGemExsanguinate": {
+"en": "Exsanguinate",
+"ko": "방혈"
+},
+"SkillGemEyeOfWinter": {
+"en": "Eye of Winter",
+"ko": "겨울의 눈"
+},
+"SkillGemFallingThunder": {
+"en": "Falling Thunder",
+"ko": "떨어지는 천둥"
+},
+"SkillGemFangsOfAgnar": {
+"en": "Fangs of Agnar",
+"ko": "아그나의 송곳니"
+},
+"SkillGemFerociousRoar": {
+"en": "Ferocious Roar",
+"ko": "사나운 포효"
+},
+"SkillGemFireTrap": {
+"en": "Fire Trap",
+"ko": "화염 덫"
+},
+"SkillGemFirebolt": {
+"en": "Firebolt",
+"ko": "화염 화살"
+},
+"SkillGemFirestorm": {
+"en": "Firestorm",
+"ko": "화염 폭풍"
+},
+"SkillGemFlameWall": {
+"en": "Flame Wall",
+"ko": "화염 벽"
+},
+"SkillGemFlameblast": {
+"en": "Flameblast",
+"ko": "화염파"
+},
+"SkillGemFlamewalker": {
+"en": "Flamewalker",
+"ko": "불길보행자"
+},
+"SkillGemFlammability": {
+"en": "Flammability",
+"ko": "인화성"
+},
+"SkillGemFlickerStrike": {
+"en": "Flicker Strike",
+"ko": "점멸 타격"
+},
+"SkillGemFragmentsOfThePast": {
+"en": "Fragments Of The Past",
+"ko": "과거의 조각"
+},
+"SkillGemFreezingShards": {
+"en": "Freezing Shards",
+"ko": "동결의 파편"
+},
+"SkillGemFreezingTrap": {
+"en": "Freezing Trap",
+"ko": "동결의 덫"
+},
+"SkillGemFrostBomb": {
+"en": "Frost Bomb",
+"ko": "서리 폭탄"
+},
+"SkillGemFrostWall": {
+"en": "Frost Wall",
+"ko": "서리 방벽"
+},
+"SkillGemFrostbolt": {
+"en": "Frostbolt",
+"ko": "서리 구체"
+},
+"SkillGemFrostflameNova": {
+"en": "Frostflame Nova",
+"ko": "서리불꽃 폭발"
+},
+"SkillGemFungalTerrain": {
+"en": "Fungal Terrain",
+"ko": "곰팡이 지형"
+},
+"SkillGemFuriousSlam": {
+"en": "Furious Slam",
+"ko": "분개한 강타"
+},
+"SkillGemFuturePast": {
+"en": "Future-Past",
+"ko": "미래-과거"
+},
+"SkillGemGalvanicField": {
+"en": "Galvanic Field",
+"ko": "충격장"
+},
+"SkillGemGelidPalm": {
+"en": "Gelid Palm",
+"ko": "극한 장법"
+},
+"SkillGemGhostDance": {
+"en": "Ghost Dance",
+"ko": "혼의 춤"
+},
+"SkillGemGlacialCascade": {
+"en": "Glacial Cascade",
+"ko": "빙하 폭포"
+},
+"SkillGemGlacialClash": {
+"en": "Soaring Midnight",
+"ko": "솟구치는 심야"
+},
+"SkillGemGlacialLance": {
+"en": "Glacial Lance",
+"ko": "빙하 창"
+},
+"SkillGemGladiatorsProwess": {
+"en": "Gladiator's Prowess",
+"ko": "검투사의 기량"
+},
+"SkillGemGraveCommand": {
+"en": "His Grave Command",
+"ko": "그의 중한 명령"
+},
+"SkillGemGrimBargain": {
+"en": "Grim Bargain",
+"ko": "음울한 협상"
+},
+"SkillGemGrimPillars": {
+"en": "Grim Pillars",
+"ko": "으스스한 기둥"
+},
+"SkillGemHaemorrhage": {
+"en": "Haemorrhage",
+"ko": "실혈"
+},
+"SkillGemHarbingerOfMadness": {
+"en": "Harbinger of Madness",
+"ko": "광기의 선구자"
+},
+"SkillGemHeraldOfAsh": {
+"en": "Herald of Ash",
+"ko": "재의 전령"
+},
+"SkillGemHeraldOfIce": {
+"en": "Herald of Ice",
+"ko": "얼음의 전령"
+},
+"SkillGemHeraldOfThunder": {
+"en": "Herald of Thunder",
+"ko": "천둥의 전령"
+},
+"SkillGemHexblast": {
+"en": "Hexblast",
+"ko": "사술 폭발"
+},
+"SkillGemHisFoulEmergence": {
+"en": "His Foul Emergence",
+"ko": "그의 부정한 등장"
+},
+"SkillGemHisWinnowingFlame": {
+"en": "His Winnowing Flame",
+"ko": "그의 까부르는 화염"
+},
+"SkillGemHollowShell": {
+"en": "Hollow Shell",
+"ko": "공허의 껍데기"
+},
+"SkillGemHonourboundBlade": {
+"en": "Honourbound Blade",
+"ko": "명예결속 칼날"
+},
+"SkillGemHyenaCackle": {
+"en": "Cackling Companions",
+"ko": "하이에나 반려수"
+},
+"SkillGemHypothermia": {
+"en": "Hypothermia",
+"ko": "체온저하"
+},
+"SkillGemIceNova": {
+"en": "Ice Nova",
+"ko": "얼음 폭발"
+},
+"SkillGemIceStrike": {
+"en": "Ice Strike",
+"ko": "얼음 타격"
+},
+"SkillGemImpurity": {
+"en": "Impurity",
+"ko": "부정함"
+},
+"SkillGemIncinerate": {
+"en": "Incinerate",
+"ko": "소각"
+},
+"SkillGemInfernalCry": {
+"en": "Infernal Cry",
+"ko": "지옥불 함성"
+},
+"SkillGemInfernalStep": {
+"en": "Infernal Step",
+"ko": "지옥불 걸음"
+},
+"SkillGemIntimidate": {
+"en": "Intimidate",
+"ko": "위협"
+},
+"SkillGemIzarosPrototype": {
+"en": "Izaro's Prototype",
+"ko": "이자로의 프로토타입"
+},
+"SkillGemJaggedEdge": {
+"en": "Jagged Edge",
+"ko": "삐죽삐죽한 칼날"
+},
+"SkillGemKillingPalm": {
+"en": "Killing Palm",
+"ko": "살상 장법"
+},
+"SkillGemKineticOverload": {
+"en": "Kinetic Overload",
+"ko": "역학 과부하"
+},
+"SkillGemLeapSlam": {
+"en": "Leap Slam",
+"ko": "도약 강타"
+},
+"SkillGemLeechBearer": {
+"en": "Blood Reservoir",
+"ko": "피 저장고"
+},
+"SkillGemLeylines": {
+"en": "Leylines",
+"ko": "지맥"
+},
+"SkillGemLightningArrow": {
+"en": "Lightning Arrow",
+"ko": "번개 화살"
+},
+"SkillGemLightningBolt": {
+"en": "Lightning Bolt",
+"ko": "낙뢰"
+},
+"SkillGemLightningConduit": {
+"en": "Lightning Conduit",
+"ko": "번개 도관"
+},
+"SkillGemLightningSpear": {
+"en": "Lightning Spear",
+"ko": "번개 창"
+},
+"SkillGemLightningSpellOnHit": {
+"en": "Thundergod's Wrath",
+"ko": "천둥신의 진노"
+},
+"SkillGemLightningWarp": {
+"en": "Lightning Warp",
+"ko": "번개 차원 이동"
+},
+"SkillGemLiguriumSelfSacrificePlayer": {
+"en": "Self Sacrifice",
+"ko": "자기 희생"
+},
+"SkillGemLingeringIllusion": {
+"en": "Lingering Illusion",
+"ko": "지속되는 환상"
+},
+"SkillGemMaligarosPerfection": {
+"en": "Maligaro's Extraction",
+"ko": "말리가로의 추출"
+},
+"SkillGemManaTempest": {
+"en": "Mana Tempest",
+"ko": "마나 폭풍"
+},
+"SkillGemMidnightStar": {
+"en": "Midnight Zenith",
+"ko": "심야의 북극성"
+},
+"SkillGemMirrorOfRefraction": {
+"en": "Mirror of Refraction",
+"ko": "굴절의 거울"
+},
+"SkillGemMistRaven": {
+"en": "Mist Raven",
+"ko": "연무의 큰까마귀"
+},
+"SkillGemMoltenCrash": {
+"en": "Molten Crash",
+"ko": "용암 충격"
+},
+"SkillGemMoltenShower": {
+"en": "Molten Shower",
+"ko": "녹아내린 소나기"
+},
+"SkillGemMountainsWake": {
+"en": "Mountain's Wake",
+"ko": "산의 흔적"
+},
+"SkillGemNightmare": {
+"en": "Nightmare",
+"ko": "악몽"
+},
+"SkillGemNullTrap": {
+"en": "Null Trap",
+"ko": "무의 덫"
+},
+"SkillGemOakswornFlame": {
+"en": "Oaksworn Flame",
+"ko": "참나무맹세 불길"
+},
+"SkillGemOrbOfStorms": {
+"en": "Orb of Storms",
+"ko": "폭풍 보주"
+},
+"SkillGemPainOffering": {
+"en": "Pain Offering",
+"ko": "고통의 공물"
+},
+"SkillGemPerfectDraw": {
+"en": "Perfect Draw",
+"ko": "완벽한 뽑기"
+},
+"SkillGemPerfectSquall": {
+"en": "Perfect Squall",
+"ko": "완벽한 돌풍"
+},
+"SkillGemPerforate": {
+"en": "Perforate",
+"ko": "천공"
+},
+"SkillGemPestilentVolley": {
+"en": "Pestilent Volley",
+"ko": "전염성 사격 공세"
+},
+"SkillGemPlagueBearer": {
+"en": "Plague Bearer",
+"ko": "독성 운반자"
+},
+"SkillGemPoisonTrap": {
+"en": "Poison Trap",
+"ko": "독 덫"
+},
+"SkillGemPowerLeylines": {
+"en": "Power Leylines",
+"ko": "권능의 지맥"
+},
+"SkillGemPowerSiphon": {
+"en": "Power Siphon",
+"ko": "권능 착취"
+},
+"SkillGemPoweredByVerisium": {
+"en": "Powered by Verisium",
+"ko": "베리시움 동력 공급"
+},
+"SkillGemPurityOfFire": {
+"en": "Purity of Fire",
+"ko": "불의 순수함"
+},
+"SkillGemPurityOfIce": {
+"en": "Purity of Ice",
+"ko": "얼음의 순수함"
+},
+"SkillGemPurityOfLightning": {
+"en": "Purity of Lightning",
+"ko": "번개의 순수함"
+},
+"SkillGemRadiance": {
+"en": "Radiance",
+"ko": "광휘"
+},
+"SkillGemRainOfArrows": {
+"en": "Rain of Arrows",
+"ko": "화살비"
+},
+"SkillGemRainOfBlades": {
+"en": "Rain of Blades",
+"ko": "칼날의 비"
+},
+"SkillGemRainOfSteel": {
+"en": "Rain of Steel",
+"ko": "강철 비"
+},
+"SkillGemRaiseHusk": {
+"en": "Raise Husk",
+"ko": "허스크 소환"
+},
+"SkillGemRaiseZombie": {
+"en": "Raise Zombie",
+"ko": "좀비 소환"
+},
+"SkillGemRapidAssault": {
+"en": "Rapid Assault",
+"ko": "신속한 공격"
+},
+"SkillGemReap": {
+"en": "Reap",
+"ko": "낫질"
+},
+"SkillGemReflection": {
+"en": "Reflection",
+"ko": "투영"
+},
+"SkillGemRefutation": {
+"en": "Refutation",
+"ko": "부인"
+},
+"SkillGemRemnantsOfKalguur": {
+"en": "Remnants of Kalguur",
+"ko": "칼구르의 잔류물"
+},
+"SkillGemRend": {
+"en": "Rend",
+"ko": "분리"
+},
+"SkillGemRendingDash": {
+"en": "Rending Dash",
+"ko": "찢는 질주"
+},
+"SkillGemRepulsion": {
+"en": "Repulsion",
+"ko": "반발"
+},
+"SkillGemRhoaMount": {
+"en": "Rhoa Mount",
+"ko": "로아 탈것"
+},
+"SkillGemRighteousDescent": {
+"en": "Righteous Descent",
+"ko": "정의로운 강하"
+},
+"SkillGemRipwireBallista": {
+"en": "Artillery Ballista",
+"ko": "포대 쇠뇌"
+},
+"SkillGemRollingMagma": {
+"en": "Rolling Magma",
+"ko": "몰려오는 마그마"
+},
+"SkillGemRollingSlam": {
+"en": "Rolling Slam",
+"ko": "몰려오는 강타"
+},
+"SkillGemRunicReprieve": {
+"en": "Runic Reprieve",
+"ko": "룬의 유예"
+},
+"SkillGemRunicTempering": {
+"en": "Runic Tempering",
+"ko": "룬의 담금질"
+},
+"SkillGemSandScour": {
+"en": "Sand Scour",
+"ko": "모래 휩쓸기"
+},
+"SkillGemSandblast": {
+"en": "Sandblast",
+"ko": "모래돌풍"
+},
+"SkillGemSavageFury": {
+"en": "Savage Fury",
+"ko": "야만적인 광분"
+},
+"SkillGemScatteringCalamity": {
+"en": "His Scattering Calamity",
+"ko": "그의 흩어 버리는 대재난"
+},
+"SkillGemSeethingMetal": {
+"en": "Seething Metal",
+"ko": "끓어오르는 금속"
+},
+"SkillGemSeismicCry": {
+"en": "Seismic Cry",
+"ko": "지진 함성"
+},
+"SkillGemSerpentBearer": {
+"en": "Serpent Bearer",
+"ko": "독사 운반자"
+},
+"SkillGemShadowExtraction": {
+"en": "Shadow Extraction",
+"ko": "그림자 추출"
+},
+"SkillGemShardOfWinter": {
+"en": "Shard of Winter",
+"ko": "겨울의 조각"
+},
+"SkillGemShatteringPalm": {
+"en": "Shattering Palm",
+"ko": "격파 장법"
+},
+"SkillGemShatteringSpite": {
+"en": "Shattering Spite",
+"ko": "악의 파편"
+},
+"SkillGemShieldCharge": {
+"en": "Shield Charge",
+"ko": "방패 돌진"
+},
+"SkillGemShieldThrowParryDash": {
+"en": "Shield Throw",
+"ko": "방패 투척"
+},
+"SkillGemShockAndAwe": {
+"en": "Shock and Awe",
+"ko": "충격과 경외"
+},
+"SkillGemShockwaveTotem": {
+"en": "Shockwave Totem",
+"ko": "충격파 토템"
+},
+"SkillGemShrapnelTrap": {
+"en": "Shrapnel Trap",
+"ko": "파편 덫"
+},
+"SkillGemShroud": {
+"en": "Shroud",
+"ko": "연막"
+},
+"SkillGemSiegeOfSands": {
+"en": "Siege of Sands",
+"ko": "모래의 공성전"
+},
+"SkillGemSiegeOfTime": {
+"en": "Siege of Time",
+"ko": "시간의 포위 공격"
+},
+"SkillGemSigilOfLife": {
+"en": "Rite of Restoration",
+"ko": "재생의 의례"
+},
+"SkillGemSigilOfPower": {
+"en": "Sigil of Power",
+"ko": "힘의 부적"
+},
+"SkillGemSirensScales": {
+"en": "Siren's Scales",
+"ko": "사이렌의 비늘"
+},
+"SkillGemSkeletalArsonist": {
+"en": "Skeletal Arsonist",
+"ko": "해골 방화범"
+},
+"SkillGemSkeletalBrute": {
+"en": "Skeletal Brute",
+"ko": "해골 돌격병"
+},
+"SkillGemSkeletalCleric": {
+"en": "Skeletal Cleric",
+"ko": "해골 성직자"
+},
+"SkillGemSkeletalFrostMage": {
+"en": "Skeletal Frost Mage",
+"ko": "해골 서리 마법사"
+},
+"SkillGemSkeletalReaver": {
+"en": "Skeletal Reaver",
+"ko": "해골 강탈자"
+},
+"SkillGemSkeletalSniper": {
+"en": "Skeletal Sniper",
+"ko": "해골 저격수"
+},
+"SkillGemSkeletalStormMage": {
+"en": "Skeletal Storm Mage",
+"ko": "해골 폭풍 마법사"
+},
+"SkillGemSkeletalWarrior": {
+"en": "Skeletal Sniper",
+"ko": "해골 저격수"
+},
+"SkillGemSkeletalWarriorWeaponSkill": {
+"en": "Skeletal Warrior",
+"ko": "해골 전사"
+},
+"SkillGemSkewer": {
+"en": "Skewer",
+"ko": "꿰기"
+},
+"SkillGemSkyfall": {
+"en": "Skyfall",
+"ko": "하늘 붕괴"
+},
+"SkillGemSlicingWinds": {
+"en": "Slicing Winds",
+"ko": "저미는 바람"
+},
+"SkillGemSmashToSmithereens": {
+"en": "Smash to Smithereens",
+"ko": "묵사발 만들기"
+},
+"SkillGemSnipersMark": {
+"en": "Sniper's Mark",
+"ko": "저격수의 징표"
+},
+"SkillGemSoulCrystal": {
+"en": "Soul Crystal: {0}",
+"ko": "영혼 수정: {0}"
+},
+"SkillGemSoulExtraction": {
+"en": "Soul Extraction",
+"ko": "영혼 추출"
+},
+"SkillGemSoulrend": {
+"en": "Soulrend",
+"ko": "영혼 분리"
+},
+"SkillGemSpark": {
+"en": "Spark",
+"ko": "전기불꽃"
+},
+"SkillGemSpearfield": {
+"en": "Spearfield",
+"ko": "창의 지대"
+},
+"SkillGemSpellTotem": {
+"en": "Spell Totem",
+"ko": "주문 토템"
+},
+"SkillGemSpinningInferno": {
+"en": "Spinning Inferno",
+"ko": "회전 지옥불"
+},
+"SkillGemSpiralVolley": {
+"en": "Spiral Volley",
+"ko": "나선 사격 공세"
+},
+"SkillGemSpiralingConspiracy": {
+"en": "Spiralling Conspiracy",
+"ko": "고조되는 음모"
+},
+"SkillGemSpiritVessel": {
+"en": "Spirit Vessel",
+"ko": "혼백 그릇"
+},
+"SkillGemSpiritsOfSolerai": {
+"en": "Spirits of Solerai",
+"ko": "솔레라이의 혼백"
+},
+"SkillGemStaggeringPalm": {
+"en": "Staggering Palm",
+"ko": "충격 장법"
+},
+"SkillGemStarbornOnslaught": {
+"en": "Starborn Onslaught",
+"ko": "별붙이 맹공"
+},
+"SkillGemSummonBeast": {
+"en": "Companion: {0}",
+"ko": "반려수: {0}"
+},
+"SkillGemSummonMercenaryCompanion": {
+"en": "Summon Companion",
+"ko": "반려수 소환"
+},
+"SkillGemSummonSpectre": {
+"en": "Spectre: {0}",
+"ko": "망령: {0}"
+},
+"SkillGemSummonSpiritOfNgamahu": {
+"en": "Spirit of Ngamahu",
+"ko": "나마후의 혼백"
+},
+"SkillGemSunder": {
+"en": "Sunder",
+"ko": "산산조각"
+},
+"SkillGemSuperchargedSlam": {
+"en": "Supercharged Slam",
+"ko": "초과 충전 강타"
+},
+"SkillGemTasaliosCharge": {
+"en": "Tasalio's Charge",
+"ko": "타살리오의 돌진"
+},
+"SkillGemTearThroughReality": {
+"en": "Tear Through Reality",
+"ko": "현실 찢기"
+},
+"SkillGemTempestFlurry": {
+"en": "Tempest Flurry",
+"ko": "폭풍의 질풍"
+},
+"SkillGemTempestOfTheMutewind": {
+"en": "Tempest of the Snowy Peaks",
+"ko": "눈 덮인 봉우리의 폭풍"
+},
+"SkillGemTemporalChains": {
+"en": "Temporal Chains",
+"ko": "시간의 사슬"
+},
+"SkillGemTheStarsAnswer": {
+"en": "The Stars Answer",
+"ko": "별들의 응답"
+},
+"SkillGemThunderstorm": {
+"en": "Thunderstorm",
+"ko": "뇌우"
+},
+"SkillGemTornado": {
+"en": "Tornado",
+"ko": "회오리"
+},
+"SkillGemTrailOfCaltrops": {
+"en": "Trail of Caltrops",
+"ko": "마름쇠의 발자취"
+},
+"SkillGemTransience": {
+"en": "Transience",
+"ko": "덧없음"
+},
+"SkillGemTriggeredAcceleratedGrowthOnDrench": {
+"en": "Accelerated Growth",
+"ko": "Accelerated Growth"
+},
+"SkillGemTriggeredBloodMoonCrystal": {
+"en": "Bloodmoon Crystals",
+"ko": "혈월 수정"
+},
+"SkillGemTriggeredBloodNovaFromLifeFlask": {
+"en": "Blood Nova",
+"ko": "Blood Nova"
+},
+"SkillGemTriggeredBoneShrapnelOnPin": {
+"en": "Bone Shrapnel",
+"ko": "Bone Shrapnel"
+},
+"SkillGemTriggeredBuriedBladeFromFrenzyCharge": {
+"en": "Buried Blade",
+"ko": "Buried Blade"
+},
+"SkillGemTriggeredCraterFromEnduranceCharge": {
+"en": "Crater",
+"ko": "Crater"
+},
+"SkillGemTriggeredElementalDischargeOnConsumeIgnite": {
+"en": "Elemental Discharge",
+"ko": "Elemental Discharge"
+},
+"SkillGemTriggeredFleshChunksOnKill": {
+"en": "Flesh Chunks",
+"ko": "Flesh Chunks"
+},
+"SkillGemTriggeredIceFragmentsOnHit": {
+"en": "Ice Fragments",
+"ko": "Ice Fragments"
+},
+"SkillGemTriggeredImpalingBladeOnStun": {
+"en": "Impaling Blade",
+"ko": "Impaling Blade"
+},
+"SkillGemTriggeredMoonbeamFromPowerCharge": {
+"en": "Moonbeams",
+"ko": "Moonbeams"
+},
+"SkillGemTriggeredSandDiskBloodGround": {
+"en": "Blood Pool",
+"ko": "피 웅덩이"
+},
+"SkillGemTriggeredSkitteringStoneOnSlam": {
+"en": "Skittering Stone",
+"ko": "Skittering Stone"
+},
+"SkillGemTriggeredThunderousImpact": {
+"en": "Thunderous Impact",
+"ko": "천둥 같은 충격"
+},
+"SkillGemTriggeredToxicPustuleOnPoison": {
+"en": "Toxic Pustules",
+"ko": "Toxic Pustules"
+},
+"SkillGemTriskelionCascade": {
+"en": "Triskelion Cascade",
+"ko": "트리스켈리온의 폭포"
+},
+"SkillGemUncut": {
+"en": "Uncut Skill Gem",
+"ko": "미가공 스킬 젬"
+},
+"SkillGemUncut1": {
+"en": "Uncut Skill Gem (Level 1)",
+"ko": "미가공 스킬 젬 (1레벨)"
+},
+"SkillGemUncut10": {
+"en": "Uncut Skill Gem (Level 10)",
+"ko": "미가공 스킬 젬 (10레벨)"
+},
+"SkillGemUncut11": {
+"en": "Uncut Skill Gem (Level 11)",
+"ko": "미가공 스킬 젬 (11레벨)"
+},
+"SkillGemUncut12": {
+"en": "Uncut Skill Gem (Level 12)",
+"ko": "미가공 스킬 젬 (12레벨)"
+},
+"SkillGemUncut13": {
+"en": "Uncut Skill Gem (Level 13)",
+"ko": "미가공 스킬 젬 (13레벨)"
+},
+"SkillGemUncut14": {
+"en": "Uncut Skill Gem (Level 14)",
+"ko": "미가공 스킬 젬 (14레벨)"
+},
+"SkillGemUncut15": {
+"en": "Uncut Skill Gem (Level 15)",
+"ko": "미가공 스킬 젬 (15레벨)"
+},
+"SkillGemUncut16": {
+"en": "Uncut Skill Gem (Level 16)",
+"ko": "미가공 스킬 젬 (16레벨)"
+},
+"SkillGemUncut17": {
+"en": "Uncut Skill Gem (Level 17)",
+"ko": "미가공 스킬 젬 (17레벨)"
+},
+"SkillGemUncut18": {
+"en": "Uncut Skill Gem (Level 18)",
+"ko": "미가공 스킬 젬 (18레벨)"
+},
+"SkillGemUncut19": {
+"en": "Uncut Skill Gem (Level 19)",
+"ko": "미가공 스킬 젬 (19레벨)"
+},
+"SkillGemUncut2": {
+"en": "Uncut Skill Gem (Level 2)",
+"ko": "미가공 스킬 젬 (2레벨)"
+},
+"SkillGemUncut20": {
+"en": "Uncut Skill Gem (Level 20)",
+"ko": "미가공 스킬 젬 (20레벨)"
+},
+"SkillGemUncut3": {
+"en": "Uncut Skill Gem (Level 3)",
+"ko": "미가공 스킬 젬 (3레벨)"
+},
+"SkillGemUncut4": {
+"en": "Uncut Skill Gem (Level 4)",
+"ko": "미가공 스킬 젬 (4레벨)"
+},
+"SkillGemUncut5": {
+"en": "Uncut Skill Gem (Level 5)",
+"ko": "미가공 스킬 젬 (5레벨)"
+},
+"SkillGemUncut6": {
+"en": "Uncut Skill Gem (Level 6)",
+"ko": "미가공 스킬 젬 (6레벨)"
+},
+"SkillGemUncut7": {
+"en": "Uncut Skill Gem (Level 7)",
+"ko": "미가공 스킬 젬 (7레벨)"
+},
+"SkillGemUncut8": {
+"en": "Uncut Skill Gem (Level 8)",
+"ko": "미가공 스킬 젬 (8레벨)"
+},
+"SkillGemUncut9": {
+"en": "Uncut Skill Gem (Level 9)",
+"ko": "미가공 스킬 젬 (9레벨)"
+},
+"SkillGemUncutQuest": {
+"en": "Uncut Skill Gem",
+"ko": "미가공 스킬 젬"
+},
+"SkillGemUncutQuest1": {
+"en": "Uncut Skill Gem (Level 1)",
+"ko": "미가공 스킬 젬 (1레벨)"
+},
+"SkillGemUniqueAtziriHerald": {
+"en": "Herald of the Royal Queen",
+"ko": "위풍당당한 여왕의 전령"
+},
+"SkillGemUnknown1": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown10": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown11": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown12": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown13": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown14": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown15": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown16": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown17": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown18": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown19": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown2": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown20": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown21": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown22": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown23": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown24": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown25": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown26": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown27": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown3": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown4": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown5": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown6": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown7": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown8": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemUnknown9": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SkillGemValakosCharge": {
+"en": "Valako's Charge",
+"ko": "발라코의 책임"
+},
+"SkillGemVerisiumManifestation": {
+"en": "Verisium Manifestations",
+"ko": "베리시움 현신"
+},
+"SkillGemVileDisruption": {
+"en": "His Vile Intrusion",
+"ko": "그의 끔찍한 침투"
+},
+"SkillGemViperStrike": {
+"en": "Viper Strike",
+"ko": "맹독 타격"
+},
+"SkillGemVipersBite": {
+"en": "Viper's Bite",
+"ko": "독사의 이빨"
+},
+"SkillGemVolatileDead": {
+"en": "Volatile Dead",
+"ko": "시체 불덩이"
+},
+"SkillGemVolcanicFissure": {
+"en": "Volcanic Fissure",
+"ko": "화산 균열"
+},
+"SkillGemVolcano": {
+"en": "Volcano",
+"ko": "화산"
+},
+"SkillGemVoltaicBarrier": {
+"en": "Voltaic Barrier",
+"ko": "전도성 방어막"
+},
+"SkillGemVoltaicGrenade": {
+"en": "Voltaic Grenade",
+"ko": "전도성 유탄"
+},
+"SkillGemVulnerability": {
+"en": "Vulnerability",
+"ko": "취약성"
+},
+"SkillGemWalkingCalamity": {
+"en": "Walking Calamity",
+"ko": "걸어다니는 대재난"
+},
+"SkillGemWardboundMinions": {
+"en": "Wardbound Minions",
+"ko": "수호결속 소환수"
+},
+"SkillGemWarmth": {
+"en": "Warmth",
+"ko": "온기"
+},
+"SkillGemWaveOfFrost": {
+"en": "Wave of Frost",
+"ko": "서리의 파도"
+},
+"SkillGemWeaponmasterTriggeredBladePillar": {
+"en": "Blades of the Blackguard",
+"ko": "검은 근위대의 칼날"
+},
+"SkillGemWeaverTrap": {
+"en": "Weaver's Trap",
+"ko": "엮는 자의 덫"
+},
+"SkillGemWerewolfPack": {
+"en": "Werewolf Pack",
+"ko": "늑대인간 무리"
+},
+"SkillGemWhirlingAssault": {
+"en": "Whirling Assault",
+"ko": "선회 공격"
+},
+"SkillGemWhirlingBlades": {
+"en": "Whirling Blades",
+"ko": "칼날 선회"
+},
+"SkillGemWhirlingSlash": {
+"en": "Whirling Slash",
+"ko": "소용돌이 베기"
+},
+"SkillGemWhispersOfTheDamned": {
+"en": "Whispers of the Damned",
+"ko": "저주받은 자의 속삭임"
+},
+"SkillGemWindBlast": {
+"en": "Wind Blast",
+"ko": "바람 폭발"
+},
+"SkillGemWither": {
+"en": "Wither",
+"ko": "위축"
+},
+"SkillGemWolfPack": {
+"en": "Wolf Pack",
+"ko": "늑대 무리"
+},
+"SkillGemWolfPounce": {
+"en": "Pounce",
+"ko": "급습"
+},
+"SkillGemWorldcutter": {
+"en": "Worldcutter",
+"ko": "세계절단자"
+},
+"SupportEnervation": {
+"en": "Enervation",
+"ko": "피폐"
+},
+"SupportGemAcceleration": {
+"en": "Projectile Acceleration",
+"ko": "투사체 가속"
+},
+"SupportGemAccelerationThree": {
+"en": "Ballistics",
+"ko": "탄도학"
+},
+"SupportGemAccelerationTwo": {
+"en": "Phasing",
+"ko": "차원 능력"
+},
+"SupportGemAdditionalRemnant": {
+"en": "Abundant Remnants I",
+"ko": "풍부한 잔류물 I"
+},
+"SupportGemAdditionalRemnantTwo": {
+"en": "Abundant Remnants II",
+"ko": "풍부한 잔류물 II"
+},
+"SupportGemAftershock": {
+"en": "Aftershock I",
+"ko": "여진 I"
+},
+"SupportGemAftershockThree": {
+"en": "Aftershock III",
+"ko": "여진 III"
+},
+"SupportGemAftershockTwo": {
+"en": "Aftershock II",
+"ko": "여진 II"
+},
+"SupportGemAhnsCitadel": {
+"en": "Ahn's Citadel",
+"ko": "안의 성채"
+},
+"SupportGemAilithLineage": {
+"en": "Ailith's Chimes",
+"ko": "아일리트의 종"
+},
+"SupportGemAmbush": {
+"en": "Find Weakness",
+"ko": "약점 찾기"
+},
+"SupportGemAmplification": {
+"en": "Amplification",
+"ko": "증폭"
+},
+"SupportGemAncestralAdvantage": {
+"en": "Ancestral Advantage",
+"ko": "선대의 우위"
+},
+"SupportGemArcaneSurge": {
+"en": "Arcane Surge",
+"ko": "비전 쇄도"
+},
+"SupportGemArcaneTempo": {
+"en": "Rapid Casting I",
+"ko": "빠른 시전 I"
+},
+"SupportGemArcaneTempoThree": {
+"en": "Shifting Rapid Casting",
+"ko": "변화하는 빠른 시전"
+},
+"SupportGemArcaneTempoTwo": {
+"en": "Rapid Casting II",
+"ko": "빠른 시전 II"
+},
+"SupportGemAtaluiBloodletting": {
+"en": "Atalui's Bloodletting",
+"ko": "아탈루이의 사혈"
+},
+"SupportGemAtmosphericMana": {
+"en": "Atmospheric Mana",
+"ko": "대기의 마나"
+},
+"SupportGemBeguilingShades": {
+"en": "Beguiling Shades",
+"ko": "음흉한 음영"
+},
+"SupportGemBehead": {
+"en": "Behead I",
+"ko": "참수 I"
+},
+"SupportGemBeheadTwo": {
+"en": "Behead II",
+"ko": "참수 II"
+},
+"SupportGemBhatairsVengeance": {
+"en": "Bhatair's Vengeance",
+"ko": "바타이르의 복수"
+},
+"SupportGemBitingFrost": {
+"en": "Biting Frost I",
+"ko": "살을 에는 서리 I"
+},
+"SupportGemBitingFrostTwo": {
+"en": "Biting Frost II",
+"ko": "살을 에는 서리 II"
+},
+"SupportGemBladeEruption": {
+"en": "Blade Eruption",
+"ko": "칼날 분출"
+},
+"SupportGemBlazingCritical": {
+"en": "Blazing Critical",
+"ko": "타오르는 치명타"
+},
+"SupportGemBlind": {
+"en": "Surprise Attack",
+"ko": "기습 공격"
+},
+"SupportGemBlindTwo": {
+"en": "Blinding Potency",
+"ko": "눈부신 효력"
+},
+"SupportGemBloodRage": {
+"en": "Bloodthirst",
+"ko": "피의 갈증"
+},
+"SupportGemBloodReave": {
+"en": "Blood Reave",
+"ko": "피 약탈"
+},
+"SupportGemBloodlust": {
+"en": "Bloodlust",
+"ko": "유혈 충동"
+},
+"SupportGemBludgeon": {
+"en": "Knockback",
+"ko": "밀어내기"
+},
+"SupportGemBounty": {
+"en": "Bounty",
+"ko": "하사품"
+},
+"SupportGemBountyTwo": {
+"en": "Bounty II",
+"ko": "하사품 II"
+},
+"SupportGemBreakPosture": {
+"en": "Break Posture",
+"ko": "자세 파괴"
+},
+"SupportGemBreakingPin": {
+"en": "Breaking Pin",
+"ko": "궁지 탈출"
+},
+"SupportGemBrittleArmour": {
+"en": "Brittle Armour",
+"ko": "깨지기 쉬운 방어구"
+},
+"SupportGemBrutality": {
+"en": "Brutality I",
+"ko": "포악함 I"
+},
+"SupportGemBrutalityThree": {
+"en": "Pure Brutality",
+"ko": "순수한 잔인성"
+},
+"SupportGemBrutalityTwo": {
+"en": "Brutality II",
+"ko": "포악함 II"
+},
+"SupportGemBrutusBrain": {
+"en": "Brutus' Brain",
+"ko": "브루투스의 두뇌"
+},
+"SupportGemBullseye": {
+"en": "Heightened Accuracy I",
+"ko": "고조된 정확도 I"
+},
+"SupportGemBullseyeTwo": {
+"en": "Heightened Accuracy II",
+"ko": "고조된 정확도 II"
+},
+"SupportGemBurningInscription": {
+"en": "Burning Inscription",
+"ko": "용암 명문"
+},
+"SupportGemBurstingPlague": {
+"en": "Bursting Plague",
+"ko": "터져 나오는 역병"
+},
+"SupportGemCalculatedTraps": {
+"en": "Calculated Traps",
+"ko": "계산된 덫"
+},
+"SupportGemCannibalism": {
+"en": "Cannibalism I",
+"ko": "식인 I"
+},
+"SupportGemCannibalismTwo": {
+"en": "Cannibalism II",
+"ko": "식인 II"
+},
+"SupportGemCatalysingElements": {
+"en": "Catalysing Elements",
+"ko": "촉진시키는 원소"
+},
+"SupportGemChain": {
+"en": "Chain I",
+"ko": "연쇄 I"
+},
+"SupportGemChainReaction": {
+"en": "Chain Reaction",
+"ko": "연쇄 반응"
+},
+"SupportGemChainThree": {
+"en": "Chain III",
+"ko": "연쇄 III"
+},
+"SupportGemChainTwo": {
+"en": "Chain II",
+"ko": "연쇄 II"
+},
+"SupportGemChanceToFreeze": {
+"en": "Chance to Freeze",
+"ko": "동결 확률"
+},
+"SupportGemChaosInfusion": {
+"en": "Chaos Attunement",
+"ko": "카오스 조율"
+},
+"SupportGemChaosMastery": {
+"en": "Chaos Mastery",
+"ko": "카오스 숙련"
+},
+"SupportGemChargedMark": {
+"en": "Charged Mark",
+"ko": "충전된 징표"
+},
+"SupportGemClarity": {
+"en": "Clarity I",
+"ko": "명상 I"
+},
+"SupportGemClarityTwo": {
+"en": "Clarity II",
+"ko": "명상 II"
+},
+"SupportGemCleavingStance": {
+"en": "Cleaving Stance",
+"ko": "쪼개기 태세"
+},
+"SupportGemCloseCombat": {
+"en": "Close Combat I",
+"ko": "근접 전투 I"
+},
+"SupportGemCloseCombatTwo": {
+"en": "Close Combat II",
+"ko": "근접 전투 II"
+},
+"SupportGemCloudOfVipers": {
+"en": "Cloud Of Vipers",
+"ko": "독사 구름"
+},
+"SupportGemColdExposure": {
+"en": "Cold Exposure",
+"ko": "냉기 노출"
+},
+"SupportGemColdInfusion": {
+"en": "Cold Attunement",
+"ko": "냉기 조율"
+},
+"SupportGemColdMastery": {
+"en": "Cold Mastery",
+"ko": "냉기 숙련"
+},
+"SupportGemColdPenetration": {
+"en": "Elemental Penetration",
+"ko": "원소 관통"
+},
+"SupportGemComboFinisher": {
+"en": "Combo Finisher I",
+"ko": "연계 마무리 I"
+},
+"SupportGemComboFinisherTwo": {
+"en": "Combo Finisher II",
+"ko": "연계 마무리 II"
+},
+"SupportGemCombustion": {
+"en": "Combustion",
+"ko": "연소"
+},
+"SupportGemComorbidity": {
+"en": "Escalating Poison",
+"ko": "격화되는 중독"
+},
+"SupportGemConcentratedEffect": {
+"en": "Concentrated Area",
+"ko": "범위 집중"
+},
+"SupportGemConcussiveRunes": {
+"en": "Concussive Runes",
+"ko": "뇌진탕 룬"
+},
+"SupportGemConcussiveSpells": {
+"en": "Concussive Spells",
+"ko": "뇌진탕 주문"
+},
+"SupportGemConduction": {
+"en": "Shock",
+"ko": "감전"
+},
+"SupportGemControlledDestruction": {
+"en": "Controlled Destruction",
+"ko": "제어된 파괴"
+},
+"SupportGemControlledHazard": {
+"en": "Controlled Hazard",
+"ko": "제어된 위해 요소"
+},
+"SupportGemCorrosion": {
+"en": "Corrosion",
+"ko": "부식"
+},
+"SupportGemCorruptingCry": {
+"en": "Corrupting Cry I",
+"ko": "타락시키는 비명 I"
+},
+"SupportGemCorruptingCryThree": {
+"en": "Paquate's Pact",
+"ko": "파콰테의 맹약"
+},
+"SupportGemCorruptingCryTwo": {
+"en": "Corrupting Cry II",
+"ko": "타락시키는 비명 II"
+},
+"SupportGemCoursingCurrent": {
+"en": "Shock Conduction I",
+"ko": "감전 전도 I"
+},
+"SupportGemCoursingCurrentTwo": {
+"en": "Shock Conduction II",
+"ko": "감전 전도 II"
+},
+"SupportGemCreepingChill": {
+"en": "Creeping Chill",
+"ko": "엄습하는 오한"
+},
+"SupportGemCrescendo": {
+"en": "Crescendo I",
+"ko": "크레센도 I"
+},
+"SupportGemCrescendoThree": {
+"en": "Ancestral Crescendo",
+"ko": "선대의 크레센도"
+},
+"SupportGemCrescendoTwo": {
+"en": "Crescendo II",
+"ko": "크레센도 II"
+},
+"SupportGemDarkTorture": {
+"en": "Dark Torture",
+"ko": "어두운 고문"
+},
+"SupportGemDeadlyCurrent": {
+"en": "Coursing Current",
+"ko": "세차게 흐르는 전류"
+},
+"SupportGemDeadlyHeralds": {
+"en": "Deadly Herald",
+"ko": "치명적인 전령"
+},
+"SupportGemDeadlyPoison": {
+"en": "Deadly Poison I",
+"ko": "치명적인 중독 I"
+},
+"SupportGemDeadlyPoisonTwo": {
+"en": "Deadly Poison II",
+"ko": "치명적인 중독 II"
+},
+"SupportGemDecay": {
+"en": "Decay",
+"ko": "부패"
+},
+"SupportGemDeceleration": {
+"en": "Heavy Projectiles I",
+"ko": "무거운 투사체 I"
+},
+"SupportGemDecelerationTwo": {
+"en": "Heavy Projectiles II",
+"ko": "무거운 투사체 II"
+},
+"SupportGemDeepCuts": {
+"en": "Deep Cuts I",
+"ko": "깊은 상처 I"
+},
+"SupportGemDeepCutsTwo": {
+"en": "Deep Cuts II",
+"ko": "깊은 상처 II"
+},
+"SupportGemDeepFreeze": {
+"en": "Deep Freeze",
+"ko": "결빙"
+},
+"SupportGemDefensiveStance": {
+"en": "Defensive Stance",
+"ko": "방어 태세"
+},
+"SupportGemDemolisher": {
+"en": "Armour Demolisher I",
+"ko": "방어구 철거자 I"
+},
+"SupportGemDemolisherTwo": {
+"en": "Armour Demolisher II",
+"ko": "방어구 철거자 II"
+},
+"SupportGemDespoiler": {
+"en": "Lasting Ground",
+"ko": "오래가는 지대"
+},
+"SupportGemDevastate": {
+"en": "Devastate",
+"ko": "파괴"
+},
+"SupportGemDiscombobulate": {
+"en": "Daze",
+"ko": "혼미"
+},
+"SupportGemDismember": {
+"en": "Dismember I",
+"ko": "해체 I"
+},
+"SupportGemDismemberTwo": {
+"en": "Dismember II",
+"ko": "해체 II"
+},
+"SupportGemDrainAilments": {
+"en": "Drain Ailments",
+"ko": "상태 이상 흡수"
+},
+"SupportGemDurabilityTwo": {
+"en": "Durability II",
+"ko": "내구도 II"
+},
+"SupportGemEchoingCry": {
+"en": "Echoing Cry",
+"ko": "메아리치는 함성"
+},
+"SupportGemEinharsBeastrite": {
+"en": "Einhar's Beastrite",
+"ko": "아인하르의 야수의식"
+},
+"SupportGemElectrocute": {
+"en": "Electrocute",
+"ko": "전기 처형"
+},
+"SupportGemElementalArmy": {
+"en": "Elemental Army",
+"ko": "원소의 군단"
+},
+"SupportGemElementalDischarge": {
+"en": "Elemental Discharge",
+"ko": "원소 방출"
+},
+"SupportGemElementalFocus": {
+"en": "Elemental Focus",
+"ko": "원소 집중"
+},
+"SupportGemElementalPenetration": {
+"en": "Elemental Penetration",
+"ko": "원소 관통"
+},
+"SupportGemEmpoweredSparks": {
+"en": "Charged Sparks",
+"ko": "충전된 전기불꽃"
+},
+"SupportGemEmpoweredSparksTwo": {
+"en": "Polar Sparks",
+"ko": "극지 전기불꽃"
+},
+"SupportGemEncumbrance": {
+"en": "Slow Potency",
+"ko": "느린 효력"
+},
+"SupportGemEnergyBarrier": {
+"en": "Energy Barrier",
+"ko": "에너지 방벽"
+},
+"SupportGemEnragedWarcry": {
+"en": "Enraged Warcry I",
+"ko": "격앙된 함성 I"
+},
+"SupportGemEnragedWarcryTwo": {
+"en": "Enraged Warcry II",
+"ko": "격앙된 함성 II"
+},
+"SupportGemEnvenom": {
+"en": "Poison I",
+"ko": "중독 I"
+},
+"SupportGemEnvenomThree": {
+"en": "Poison III",
+"ko": "중독 III"
+},
+"SupportGemEnvenomTwo": {
+"en": "Poison II",
+"ko": "중독 II"
+},
+"SupportGemEonyrsThunder": {
+"en": "Eonyr's Thunder",
+"ko": "에오니르의 천둥"
+},
+"SupportGemErodingSands": {
+"en": "Eroding Sands",
+"ko": "침식하는 모래"
+},
+"SupportGemEscalatingTotems": {
+"en": "Escalating Totems",
+"ko": "격화되는 토템"
+},
+"SupportGemEssenceHarvest": {
+"en": "Essence Harvest",
+"ko": "정수 수확"
+},
+"SupportGemEternalFlame": {
+"en": "Eternal Flame I",
+"ko": "영원한 화염 I"
+},
+"SupportGemEternalFlameThree": {
+"en": "Inferno",
+"ko": "지옥불"
+},
+"SupportGemEternalFlameTwo": {
+"en": "Eternal Flame II",
+"ko": "영원한 화염 II"
+},
+"SupportGemEternalMark": {
+"en": "Eternal Mark",
+"ko": "영원한 징표"
+},
+"SupportGemExcision": {
+"en": "Excision",
+"ko": "적출"
+},
+"SupportGemExecute": {
+"en": "Execute I",
+"ko": "처형 I"
+},
+"SupportGemExecuteThree": {
+"en": "Execute III",
+"ko": "처형 III"
+},
+"SupportGemExecuteTwo": {
+"en": "Execute II",
+"ko": "처형 II"
+},
+"SupportGemExpand": {
+"en": "Expand",
+"ko": "확장"
+},
+"SupportGemExploitWeakness": {
+"en": "Exploit Weakness",
+"ko": "약점 이용"
+},
+"SupportGemExplosiveGrowth": {
+"en": "Accelerated Growth",
+"ko": "가속된 성장"
+},
+"SupportGemExplosiveGrowthTwo": {
+"en": "Malignant Growth",
+"ko": "불길한 성장"
+},
+"SupportGemExplosiveRetreat": {
+"en": "Explosive Retreat",
+"ko": "폭발적인 퇴각"
+},
+"SupportGemExposingCry": {
+"en": "Exposing Cry",
+"ko": "노출의 함성"
+},
+"SupportGemFanTheFlames": {
+"en": "Fan The Flames I",
+"ko": "불난 집 부채질 I"
+},
+"SupportGemFanTheFlamesTwo": {
+"en": "Fan The Flames II",
+"ko": "불난 집 부채질 II"
+},
+"SupportGemFastForward": {
+"en": "Compressed Duration I",
+"ko": "지속시간 압축 I"
+},
+"SupportGemFastForwardTwo": {
+"en": "Compressed Duration II",
+"ko": "지속시간 압축 II"
+},
+"SupportGemFeedingFrenzy": {
+"en": "Feeding Frenzy I",
+"ko": "격분 주입 I"
+},
+"SupportGemFeedingFrenzyTwo": {
+"en": "Feeding Frenzy II",
+"ko": "격분 주입 II"
+},
+"SupportGemFieryDeath": {
+"en": "Fiery Death",
+"ko": "불타는 죽음"
+},
+"SupportGemFireAncestralBoost": {
+"en": "Ancestral Inferno",
+"ko": "선대의 지옥불"
+},
+"SupportGemFireExposure": {
+"en": "Fire Exposure",
+"ko": "화염 노출"
+},
+"SupportGemFireInfusion": {
+"en": "Fire Attunement",
+"ko": "화염 조율"
+},
+"SupportGemFireMastery": {
+"en": "Fire Mastery",
+"ko": "화염 숙련"
+},
+"SupportGemFirePenetration": {
+"en": "Elemental Penetration",
+"ko": "원소 관통"
+},
+"SupportGemFirePenetrationTwo": {
+"en": "Fire Penetration II",
+"ko": "화염 관통 II"
+},
+"SupportGemFistOfKalguur": {
+"en": "Fist Of Kalguur",
+"ko": "칼구르의 주먹"
+},
+"SupportGemFistOfWar": {
+"en": "Fist of War I",
+"ko": "전쟁의 주먹 I"
+},
+"SupportGemFistOfWarThree": {
+"en": "Fist of War III",
+"ko": "전쟁의 주먹 III"
+},
+"SupportGemFistOfWarTwo": {
+"en": "Fist of War II",
+"ko": "전쟁의 주먹 II"
+},
+"SupportGemFontofAnger": {
+"en": "Font of Anger",
+"ko": "분노의 샘"
+},
+"SupportGemFontofBlood": {
+"en": "Font of Blood",
+"ko": "피의 샘"
+},
+"SupportGemFontofMana": {
+"en": "Font of Mana",
+"ko": "마나의 샘"
+},
+"SupportGemFontofRage": {
+"en": "Font of Rage",
+"ko": "격노의 샘"
+},
+"SupportGemFork": {
+"en": "Fork",
+"ko": "갈래"
+},
+"SupportGemFortress": {
+"en": "Fortress I",
+"ko": "요새 I"
+},
+"SupportGemFortressTwo": {
+"en": "Fortress II",
+"ko": "요새 II"
+},
+"SupportGemFrenzyOnDismember": {
+"en": "Frenzied Slicing",
+"ko": "격분의 가르기"
+},
+"SupportGemFrostNexus": {
+"en": "Frost Nexus",
+"ko": "서리 연결부"
+},
+"SupportGemFrostfire": {
+"en": "Frostfire",
+"ko": "서리화염"
+},
+"SupportGemFrozenVortex": {
+"en": "Frozen Vortex",
+"ko": "얼어붙은 소용돌이"
+},
+"SupportGemFusillade": {
+"en": "Fusillade",
+"ko": "일제 사격"
+},
+"SupportGemGalvanisingBlades": {
+"en": "Galvanising Blades I",
+"ko": "자극하는 칼날 I"
+},
+"SupportGemGalvanisingBladesTwo": {
+"en": "Galvanising Blades II",
+"ko": "자극하는 칼날 II"
+},
+"SupportGemGlaciation": {
+"en": "Freeze",
+"ko": "동결"
+},
+"SupportGemGloriousCarnage": {
+"en": "Glorious Carnage",
+"ko": "찬란한 학살"
+},
+"SupportGemGorge": {
+"en": "Gorge",
+"ko": "탐식"
+},
+"SupportGemGouge": {
+"en": "Gouge",
+"ko": "파내기"
+},
+"SupportGemGreatwolfsBane": {
+"en": "Greatwolf's Bane",
+"ko": "위대한 늑대의 파멸"
+},
+"SupportGemGrowingStorms": {
+"en": "Growing Storm",
+"ko": "커지는 폭풍"
+},
+"SupportGemHealingRunes": {
+"en": "Healing Runes",
+"ko": "치유 룬"
+},
+"SupportGemHeavySwing": {
+"en": "Heavy Swing",
+"ko": "묵직한 휘두르기"
+},
+"SupportGemHeightenedCurse": {
+"en": "Heightened Curse",
+"ko": "고조된 저주"
+},
+"SupportGemHerbalism": {
+"en": "Herbalism I",
+"ko": "약초학 I"
+},
+"SupportGemHerbalismTwo": {
+"en": "Herbalism II",
+"ko": "약초학 II"
+},
+"SupportGemHexBloom": {
+"en": "Hex Bloom",
+"ko": "사술의 꽃"
+},
+"SupportGemHourglass": {
+"en": "Hourglass",
+"ko": "모래시계"
+},
+"SupportGemHyrrisDraw": {
+"en": "Hyrri's Draw",
+"ko": "하이리의 당기기"
+},
+"SupportGemIceBite": {
+"en": "Ice Bite I",
+"ko": "얼음 쐐기 I"
+},
+"SupportGemIceBiteTwo": {
+"en": "Ice Bite II",
+"ko": "얼음 쐐기 II"
+},
+"SupportGemIgnition": {
+"en": "Ignite I",
+"ko": "점화 I"
+},
+"SupportGemIgnitionThree": {
+"en": "Ignite III",
+"ko": "점화 III"
+},
+"SupportGemIgnitionTwo": {
+"en": "Ignite II",
+"ko": "점화 II"
+},
+"SupportGemImmolate": {
+"en": "Immolate",
+"ko": "번제"
+},
+"SupportGemImpactShockwave": {
+"en": "Impact Shockwave",
+"ko": "충돌 충격파"
+},
+"SupportGemImpalingBlade": {
+"en": "Impaling Blade I",
+"ko": "꿰뚫는 칼날 I"
+},
+"SupportGemImpalingBladeThree": {
+"en": "Impaling Blade III",
+"ko": "꿰뚫는 칼날 III"
+},
+"SupportGemImpalingBladeTwo": {
+"en": "Impaling Blade II",
+"ko": "꿰뚫는 칼날 II"
+},
+"SupportGemImpendingDoom": {
+"en": "Impending Doom",
+"ko": "임박한 멸망"
+},
+"SupportGemImpendingDoomTwo": {
+"en": "Imminent Doom",
+"ko": "닥쳐오는 멸망"
+},
+"SupportGemInevitableCritical": {
+"en": "Inexorable Critical",
+"ko": "거침없는 치명타"
+},
+"SupportGemInevitableCriticalTwo": {
+"en": "Avowed Inexorable Critical",
+"ko": "공공연한 거침없는 치명타"
+},
+"SupportGemInfernalEmpowerment": {
+"en": "Infernal Empowerment",
+"ko": "지옥불의 강화"
+},
+"SupportGemInfernalLegion": {
+"en": "Infernal Legion I",
+"ko": "지옥불 군단 I"
+},
+"SupportGemInfernalLegionThree": {
+"en": "Infernal Legion III",
+"ko": "지옥불 군단 III"
+},
+"SupportGemInfernalLegionTwo": {
+"en": "Infernal Legion II",
+"ko": "지옥불 군단 II"
+},
+"SupportGemInfusion": {
+"en": "Infusion",
+"ko": "주입"
+},
+"SupportGemIngenuity": {
+"en": "Cooldown Recovery I",
+"ko": "재사용 대기시간 회복 I"
+},
+"SupportGemIngenuityTwo": {
+"en": "Cooldown Recovery II",
+"ko": "재사용 대기시간 회복 II"
+},
+"SupportGemInnerRage": {
+"en": "Inner Rage",
+"ko": "내면의 격노"
+},
+"SupportGemInspiration": {
+"en": "Efficiency I",
+"ko": "효율 I"
+},
+"SupportGemInspirationTwo": {
+"en": "Efficiency II",
+"ko": "효율 II"
+},
+"SupportGemInvocation": {
+"en": "Invocation",
+"ko": "기원"
+},
+"SupportGemJaggedGround": {
+"en": "Jagged Ground",
+"ko": "요철 지대"
+},
+"SupportGemJaggedGroundTwo": {
+"en": "Tectonic Ground",
+"ko": "단층 지대"
+},
+"SupportGemLacerate": {
+"en": "Bleed I",
+"ko": "출혈 I"
+},
+"SupportGemLacerateFour": {
+"en": "Bleed IV",
+"ko": "출혈 IV"
+},
+"SupportGemLacerateThree": {
+"en": "Bleed III",
+"ko": "출혈 III"
+},
+"SupportGemLacerateTwo": {
+"en": "Bleed II",
+"ko": "출혈 II"
+},
+"SupportGemLastingShock": {
+"en": "Lasting Shock",
+"ko": "이어지는 충격"
+},
+"SupportGemLifeBounty": {
+"en": "Life Bounty",
+"ko": "생명력 하사품"
+},
+"SupportGemLifeDrain": {
+"en": "Life Drain",
+"ko": "생명력 고갈"
+},
+"SupportGemLifeThief": {
+"en": "Life Leech I",
+"ko": "생명력 흡수 I"
+},
+"SupportGemLifeThiefThree": {
+"en": "Life Leech III",
+"ko": "생명력 흡수 III"
+},
+"SupportGemLifeThiefTwo": {
+"en": "Life Leech II",
+"ko": "생명력 흡수 II"
+},
+"SupportGemLifetap": {
+"en": "Lifetap",
+"ko": "생명력 전환"
+},
+"SupportGemLightningExposure": {
+"en": "Lightning Exposure",
+"ko": "번개 노출"
+},
+"SupportGemLightningInfusion": {
+"en": "Lightning Attunement",
+"ko": "번개 조율"
+},
+"SupportGemLightningMastery": {
+"en": "Lightning Mastery",
+"ko": "번개 숙련"
+},
+"SupportGemLightningPenetration": {
+"en": "Elemental Penetration",
+"ko": "원소 관통"
+},
+"SupportGemLineageViridisLead": {
+"en": "Viridi's Lead",
+"ko": "비리디의 솔선"
+},
+"SupportGemLockdown": {
+"en": "Lockdown",
+"ko": "폐쇄"
+},
+"SupportGemLongshot": {
+"en": "Longshot I",
+"ko": "원거리 사격 I"
+},
+"SupportGemLongshotTwo": {
+"en": "Longshot II",
+"ko": "원거리 사격 II"
+},
+"SupportGemLunarBombardment": {
+"en": "Lunar Bombardment",
+"ko": "달의 포격"
+},
+"SupportGemMagnifiedEffect": {
+"en": "Magnified Area I",
+"ko": "범위 확대 I"
+},
+"SupportGemMagnifiedEffectTwo": {
+"en": "Magnified Area II",
+"ko": "범위 확대 II"
+},
+"SupportGemMaim": {
+"en": "Maim",
+"ko": "힘줄 절단"
+},
+"SupportGemManaBounty": {
+"en": "Mana Bounty",
+"ko": "마나 하사품"
+},
+"SupportGemManaFlare": {
+"en": "Mana Flare",
+"ko": "마나 섬광"
+},
+"SupportGemManaFlareTwo": {
+"en": "Mana Burst",
+"ko": "마나 격발"
+},
+"SupportGemMarkOfSiphoning": {
+"en": "Mark of Siphoning I",
+"ko": "착취의 징표 I"
+},
+"SupportGemMarkOfSiphoningTwo": {
+"en": "Mark of Siphoning II",
+"ko": "착취의 징표 II"
+},
+"SupportGemMartialTempo": {
+"en": "Rapid Attacks I",
+"ko": "빠른 공격 I"
+},
+"SupportGemMartialTempoThree": {
+"en": "Frantic Rapid Attacks",
+"ko": "정신없이 빠른 공격"
+},
+"SupportGemMartialTempoTwo": {
+"en": "Rapid Attacks II",
+"ko": "빠른 공격 II"
+},
+"SupportGemMeatShield": {
+"en": "Meat Shield I",
+"ko": "육탄 방어 I"
+},
+"SupportGemMeatShieldTwo": {
+"en": "Meat Shield II",
+"ko": "육탄 방어 II"
+},
+"SupportGemMinionMastery": {
+"en": "Minion Mastery",
+"ko": "소환수 숙련"
+},
+"SupportGemMinionMeleeSplash": {
+"en": "Minion Splash I",
+"ko": "소환수 방사 I"
+},
+"SupportGemMinionMeleeSplashTwo": {
+"en": "Minion Splash II",
+"ko": "소환수 방사 II"
+},
+"SupportGemMobility": {
+"en": "Mobility",
+"ko": "기동성"
+},
+"SupportGemMomentum": {
+"en": "Momentum",
+"ko": "기세"
+},
+"SupportGemMultitrap": {
+"en": "Multitrap",
+"ko": "다중 덫"
+},
+"SupportGemMurderousIntent": {
+"en": "Murderous Intent",
+"ko": "의도적인 살인"
+},
+"SupportGemNeuralOverload": {
+"en": "Neural Overload",
+"ko": "신경 과부하"
+},
+"SupportGemNgamahusFire": {
+"en": "Ngamahu's Fire",
+"ko": "나마후의 불"
+},
+"SupportGemNovaProjectiles": {
+"en": "Nova Projectiles",
+"ko": "폭발 투사체 I"
+},
+"SupportGemNovaProjectilesTwo": {
+"en": "Burst Nova",
+"ko": "격발 폭발"
+},
+"SupportGemOisinsOath": {
+"en": "Oisín's Oath",
+"ko": "오이신의 서약"
+},
+"SupportGemOlrothsHubris": {
+"en": "Olroth's Hubris",
+"ko": "올로스의 오만"
+},
+"SupportGemOpenWound": {
+"en": "Open Wound",
+"ko": "상처 벌리기"
+},
+"SupportGemOpenWoundTwo": {
+"en": "Open Wound II",
+"ko": "상처 벌리기 II"
+},
+"SupportGemOpeningMove": {
+"en": "Opening Move",
+"ko": "첫 수"
+},
+"SupportGemOverabundance": {
+"en": "Overabundance I",
+"ko": "과잉 I"
+},
+"SupportGemOverabundanceThree": {
+"en": "Overabundance III",
+"ko": "과잉 III"
+},
+"SupportGemOverabundanceTwo": {
+"en": "Overabundance II",
+"ko": "과잉 II"
+},
+"SupportGemOverchannel": {
+"en": "Overchannel",
+"ko": "과집중"
+},
+"SupportGemOvercharge": {
+"en": "Overamplification",
+"ko": "과증폭"
+},
+"SupportGemOverpower": {
+"en": "Stun I",
+"ko": "기절 I"
+},
+"SupportGemOverpowerThree": {
+"en": "Relentless Stun",
+"ko": "가차 없는 기절"
+},
+"SupportGemOverpowerTwo": {
+"en": "Stun II",
+"ko": "기절 II"
+},
+"SupportGemOverpoweringFury": {
+"en": "Overpowering Fury",
+"ko": "압도적인 분노"
+},
+"SupportGemPerpetualCharge": {
+"en": "Perpetual Charge",
+"ko": "영속적인 충전"
+},
+"SupportGemPersistence": {
+"en": "Prolonged Duration I",
+"ko": "지속시간 연장 I"
+},
+"SupportGemPersistenceThree": {
+"en": "Prolonged Duration III",
+"ko": "지속시간 연장 III"
+},
+"SupportGemPersistenceTwo": {
+"en": "Prolonged Duration II",
+"ko": "지속시간 연장 II"
+},
+"SupportGemPhysicalMastery": {
+"en": "Physical Mastery",
+"ko": "물리 숙련"
+},
+"SupportGemPierce": {
+"en": "Pierce I",
+"ko": "관통 I"
+},
+"SupportGemPierceThree": {
+"en": "Pierce III",
+"ko": "관통 III"
+},
+"SupportGemPierceTwo": {
+"en": "Pierce II",
+"ko": "관통 II"
+},
+"SupportGemPin": {
+"en": "Pin",
+"ko": "고정"
+},
+"SupportGemPinThree": {
+"en": "Pin III",
+"ko": "고정 III"
+},
+"SupportGemPinTwo": {
+"en": "Pin II",
+"ko": "고정 II"
+},
+"SupportGemPinned": {
+"en": "Pinned",
+"ko": "고정"
+},
+"SupportGemPinpointCritical": {
+"en": "Pinpoint Critical",
+"ko": "핵심 조준 치명타"
+},
+"SupportGemPlannedFuse": {
+"en": "Planned Fuse",
+"ko": "설계된 퓨즈"
+},
+"SupportGemPracticalMagic": {
+"en": "Practical Magic",
+"ko": "실전 마법"
+},
+"SupportGemPracticalMagicTwo": {
+"en": "Practical Magic II",
+"ko": "실전 마법 II"
+},
+"SupportGemPrecision": {
+"en": "Precision I",
+"ko": "정밀함 I"
+},
+"SupportGemPrecisionTwo": {
+"en": "Precision II",
+"ko": "정밀함 II"
+},
+"SupportGemPremeditation": {
+"en": "Premeditation",
+"ko": "모의"
+},
+"SupportGemPrimalArmament": {
+"en": "Elemental Armament I",
+"ko": "원소 병기 I"
+},
+"SupportGemPrimalArmamentThree": {
+"en": "Elemental Confluence",
+"ko": "원소 융합"
+},
+"SupportGemPrimalArmamentTwo": {
+"en": "Elemental Armament II",
+"ko": "원소 병기 II"
+},
+"SupportGemProfusion": {
+"en": "Charge Profusion I",
+"ko": "넘치는 충전 I"
+},
+"SupportGemProfusionTwo": {
+"en": "Charge Profusion II",
+"ko": "넘치는 충전 II"
+},
+"SupportGemProlongedElectrocution": {
+"en": "Prolonged Electrocution",
+"ko": "지속되는 전기 처형"
+},
+"SupportGemPuppetMaster": {
+"en": "Puppet Master I",
+"ko": "인형사 I"
+},
+"SupportGemPuppetMasterTwo": {
+"en": "Puppet Master II",
+"ko": "인형사 II"
+},
+"SupportGemQuench": {
+"en": "Quench",
+"ko": "불 끄기"
+},
+"SupportGemRage": {
+"en": "Rage I",
+"ko": "격노 I"
+},
+"SupportGemRageThree": {
+"en": "Rage III",
+"ko": "격노 III"
+},
+"SupportGemRageTwo": {
+"en": "Rage II",
+"ko": "격노 II"
+},
+"SupportGemRendingApex": {
+"en": "Rending Apex",
+"ko": "분리하는 정점"
+},
+"SupportGemReprieve": {
+"en": "Reprieve",
+"ko": "유예"
+},
+"SupportGemResilientShades": {
+"en": "Resilient Shades I",
+"ko": "내성 있는 음영 I"
+},
+"SupportGemResilientShadesTwo": {
+"en": "Resilient Shades II",
+"ko": "내성 있는 음영 II"
+},
+"SupportGemRisingTempest": {
+"en": "Rising Tempest",
+"ko": "밀려오는 폭풍"
+},
+"SupportGemRuneforgedBlades": {
+"en": "Runeforged Blades",
+"ko": "룬벼림 칼날"
+},
+"SupportGemRunicExtraction": {
+"en": "Runic Extraction",
+"ko": "룬의 추출"
+},
+"SupportGemRunicInfusion": {
+"en": "Runic Infusion",
+"ko": "룬 주입"
+},
+"SupportGemRuthless": {
+"en": "Ruthless",
+"ko": "무자비"
+},
+"SupportGemSandCoated": {
+"en": "Sand and Death",
+"ko": "모래와 죽음"
+},
+"SupportGemSandstorm": {
+"en": "Sandstorm",
+"ko": "모래 폭풍"
+},
+"SupportGemScattershot": {
+"en": "Multishot I",
+"ko": "다중 사격 I"
+},
+"SupportGemScattershotTwo": {
+"en": "Multishot II",
+"ko": "다중 사격 II"
+},
+"SupportGemScouringFlame": {
+"en": "Scouring Flame",
+"ko": "정제의 불길"
+},
+"SupportGemSearingFlame": {
+"en": "Searing Flame I",
+"ko": "이글거리는 화염 I"
+},
+"SupportGemSearingFlameThree": {
+"en": "Searing Flame III",
+"ko": "이글거리는 화염 III"
+},
+"SupportGemSearingFlameTwo": {
+"en": "Searing Flame II",
+"ko": "이글거리는 화염 II"
+},
+"SupportGemSecondWind": {
+"en": "Second Wind I",
+"ko": "새로운 활력 I"
+},
+"SupportGemSecondWindThree": {
+"en": "Second Wind III",
+"ko": "새로운 활력 III"
+},
+"SupportGemSecondWindTwo": {
+"en": "Second Wind II",
+"ko": "새로운 활력 II"
+},
+"SupportGemSevirasDevotion": {
+"en": "Sevira's Devotion",
+"ko": "세비라의 헌신"
+},
+"SupportGemSevirasMalice": {
+"en": "Sevira's Malice",
+"ko": "세비라의 적의"
+},
+"SupportGemSharpenedBlades": {
+"en": "Sharpened Blades",
+"ko": "연마된 칼날"
+},
+"SupportGemShatteringParry": {
+"en": "Shattering Parry",
+"ko": "박살 흘려보내기"
+},
+"SupportGemShockSiphon": {
+"en": "Shock Siphon",
+"ko": "충격 착취"
+},
+"SupportGemSilasHunger": {
+"en": "Silas' Hunger",
+"ko": "실라스의 굶주림"
+},
+"SupportGemSittingDuck": {
+"en": "Sitting Duck",
+"ko": "앉은 오리"
+},
+"SupportGemSkitterbots": {
+"en": "Skitterbots",
+"ko": "원격 기폭 장치"
+},
+"SupportGemSlamAftershocks": {
+"en": "Tectonic Slams",
+"ko": "지층 강타"
+},
+"SupportGemSoleraisSpite": {
+"en": "Solerai's Spite",
+"ko": "솔레라이의 앙심"
+},
+"SupportGemSoulDrain": {
+"en": "Soul Drain",
+"ko": "영혼 고갈"
+},
+"SupportGemSoulThief": {
+"en": "Mana Leech",
+"ko": "마나 흡수"
+},
+"SupportGemSpectralStaggershot": {
+"en": "Spectral Staggershot",
+"ko": "영체 순차사격"
+},
+"SupportGemSpectralTwinshot": {
+"en": "Spectral Twinshot",
+"ko": "영체 쌍사격"
+},
+"SupportGemSpellEcho": {
+"en": "Spell Echo",
+"ko": "주문 메아리"
+},
+"SupportGemSplinter": {
+"en": "Armour Break",
+"ko": "방어구 파괴"
+},
+"SupportGemSplinterThree": {
+"en": "Armour Break III",
+"ko": "방어구 파괴 III"
+},
+"SupportGemSplinterTwo": {
+"en": "Armour Break II",
+"ko": "방어구 파괴 II"
+},
+"SupportGemSpreadingFrost": {
+"en": "Spreading Frost",
+"ko": "퍼져가는 서리"
+},
+"SupportGemStormfire": {
+"en": "Stormfire",
+"ko": "태풍불길"
+},
+"SupportGemStunforged": {
+"en": "Stunforged",
+"ko": "기절벼림"
+},
+"SupportGemSupercritical": {
+"en": "Supercritical",
+"ko": "초치명타"
+},
+"SupportGemThrillOfTheKill": {
+"en": "Thrill of the Kill I",
+"ko": "살인의 전율 I"
+},
+"SupportGemThrillOfTheKillTwo": {
+"en": "Thrill of the Kill II",
+"ko": "살인의 전율 II"
+},
+"SupportGemUnbreakable": {
+"en": "Unbreakable",
+"ko": "무적"
+},
+"SupportGemUncut": {
+"en": "Uncut Support Gem",
+"ko": "미가공 보조 젬"
+},
+"SupportGemUncut1": {
+"en": "Uncut Support Gem (Level 1)",
+"ko": "미가공 보조 젬 (1레벨)"
+},
+"SupportGemUncut2": {
+"en": "Uncut Support Gem (Level 2)",
+"ko": "미가공 보조 젬 (2레벨)"
+},
+"SupportGemUncut3": {
+"en": "Uncut Support Gem (Level 3)",
+"ko": "미가공 보조 젬 (3레벨)"
+},
+"SupportGemUncut4": {
+"en": "Uncut Support Gem (Level 4)",
+"ko": "미가공 보조 젬 (4레벨)"
+},
+"SupportGemUncut5": {
+"en": "Uncut Support Gem (Level 5)",
+"ko": "미가공 보조 젬 (5레벨)"
+},
+"SupportGemUnknown1": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SupportGemUnknown2": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SupportGemUnknown3": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SupportGemUnknown4": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SupportGemUnknown5": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SupportGemUnknown6": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SupportGemUnknown7": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SupportGemUnknown8": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SupportGemUnknown9": {
+"en": "Coming Soon",
+"ko": "곧 공개"
+},
+"SupportGemUnleash": {
+"en": "Unleash",
+"ko": "촉발"
+},
+"SupportGemUnstableGround": {
+"en": "Unstable Ground",
+"ko": "불안정한 지대"
+},
+"SupportGemUruksSmelting": {
+"en": "Uruk's Smelting",
+"ko": "우루크의 제련"
+},
+"SupportGemVampirism": {
+"en": "Vampirism",
+"ko": "흡혈"
+},
+"SupportGemVilentasPropulsion": {
+"en": "Vilenta's Propulsion",
+"ko": "바일렌타의 추진"
+},
+"SupportGemVitality": {
+"en": "Vitality I",
+"ko": "활력 I"
+},
+"SupportGemVitalityTwo": {
+"en": "Vitality II",
+"ko": "활력 II"
+},
+"SupportGemVolatileShades": {
+"en": "Volatile Shades",
+"ko": "폭발성 음영"
+},
+"SupportGemWildfire": {
+"en": "Wildfire",
+"ko": "도깨비불"
+},
+"SupportGemWindBlades": {
+"en": "Wind Blades",
+"ko": "바람 칼날"
+},
+"SupportGemWindWave": {
+"en": "Wind Wave",
+"ko": "바람 파장"
+},
+"SupportGemWindowOfOpportunity": {
+"en": "Window of Opportunity I",
+"ko": "기회의 창 I"
+},
+"SupportGemWindowOfOpportunityTwo": {
+"en": "Window of Opportunity II",
+"ko": "기회의 창 II"
+},
+"SupportGemWitheringTouch": {
+"en": "Withering Touch",
+"ko": "위축의 손길"
+},
+"SupportGemZarokhsRevolt": {
+"en": "Zarokh's Revolt",
+"ko": "자로크의 봉기"
+},
+"SupportOlrothsConviction": {
+"en": "Olroth's Conviction",
+"ko": "올로스의 신념"
+},
+"UniqueSkillGemHeraldOfAsh": {
+"en": "Herald of Ash",
+"ko": "재의 전령"
+},
+"UniqueSkillGemHeraldOfIce": {
+"en": "Herald of Ice",
+"ko": "얼음의 전령"
+},
+"UniqueSkillGemHeraldOfThunder": {
+"en": "Herald of Thunder",
+"ko": "천둥의 전령"
+},
+"UniqueSkillGemRendingDash": {
+"en": "Rending Dash",
+"ko": "찢는 질주"
+},
+"UniqueSkillGemWitheringPresence": {
+"en": "Withering Presence",
+"ko": "고사시키는 존재"
+},
+"UniqueSkillGemWitheringPresence2": {
+"en": "Withering Presence",
+"ko": "고사시키는 존재"
+}
+}
+}
