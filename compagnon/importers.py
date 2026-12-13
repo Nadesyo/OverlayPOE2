@@ -11,6 +11,7 @@ import datetime as dt
 import json
 import re
 import os
+import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -442,15 +443,19 @@ def translate_build(build: Build, translator, progress: Progress = lambda s: Non
     notes = [n for n in build.notes] + [n for s in build.stages for n in s.notes]
     total = len(notes) + len(build.quests)
     done = 0
-    for n in notes:
-        if not n.fr:
-            n.fr = glossaire.phrase(n.en) or translator.translate(n.en, keep)
+    start = time.time()
+    for n in notes + list(build.quests):
+        # 2 minutes au plus : au-delà (traducteur lent ou bloqué), le reste reste en anglais
+        late = time.time() - start > 120 or translator.offline()
+        if isinstance(n, QuestChoice):
+            if not n.reward_fr and not late:
+                n.reward_fr = translator.translate(n.reward_en, keep)
+        elif not n.fr:
+            n.fr = glossaire.phrase(n.en) or ("" if late else translator.translate(n.en, keep))
         done += 1
-        if done % 5 == 0:
-            progress(f"Traduction des astuces… {done}/{total}")
-    for q in build.quests:
-        if not q.reward_fr:
-            q.reward_fr = translator.translate(q.reward_en, keep)
+        if done % 5 == 0 or done == total:
+            progress(f"Traduction des astuces… {done}/{total}"
+                     + (" (traducteur indisponible : le reste reste en anglais)" if late else ""))
     translator.save()
 
 

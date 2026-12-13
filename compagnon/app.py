@@ -28,6 +28,7 @@ if getattr(sys, "frozen", False):  # version .exe : réglages et builds dans %AP
     USER = Path(_os.environ.get("APPDATA") or Path.home()) / "PoE2-Compagnon"
 else:
     USER = ROOT / "userdata"
+BASE = USER.parent  # chemins des builds notés par rapport à ce dossier (.exe : %APPDATA%, sinon le dossier du programme)
 BUILDS = USER / "builds"
 SETTINGS = USER / "settings.json"
 
@@ -240,13 +241,13 @@ class App(QObject):
     def _load_active_build(self) -> None:
         p = Path(self.s["active_build"]) if self.s.get("active_build") else None
         if p and not p.is_absolute():
-            p = ROOT / p
+            p = BASE / p
         if not (p and p.is_file()):
             files = self._build_files()
             p = files[0] if files else None
         self.build = Build.load(p) if p else None
         if p:
-            self.s["active_build"] = str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p)
+            self.s["active_build"] = str(p.relative_to(BASE)) if p.is_relative_to(BASE) else str(p)
         self.stage_override = None
 
     def show_settings(self) -> None:
@@ -255,7 +256,7 @@ class App(QObject):
         for f in self._build_files():
             try:
                 b = Build.load(f)
-                rel = str(f.relative_to(ROOT))
+                rel = str(f.relative_to(BASE))
                 items.append((rel, f"{b.name}   [{b.source}, {len(b.stages)} étapes]", rel == active))
             except Exception:
                 continue
@@ -264,7 +265,7 @@ class App(QObject):
         k = self.s["keys"]
         self.dialog.keys.setText(f"Touches : {k['toggle']} cacher/afficher · {k['edit']} mode réglage (déplacer, "
                                  f"cliquer) · {k['prev']}/{k['next']} étape précédente/suivante · {k['tab']} onglet d'astuces suivant.<br>"
-                                 f"Modifiables dans userdata/settings.json.")
+                                 f"Modifiables dans {SETTINGS}.")
         self.dialog.show()
         self.dialog.raise_()
         self.dialog.activateWindow()
@@ -273,6 +274,7 @@ class App(QObject):
         def work():
             try:
                 b = importers.import_url(url, self.bridge.progress.emit)
+                b.save(BUILDS)  # enregistré tout de suite : la traduction ne peut plus faire perdre l'import
                 self.bridge.progress.emit(f"{len(b.stages)} étapes trouvées. Traduction des astuces en français…")
                 importers.translate_build(b, self.translator, self.bridge.progress.emit)
                 path = b.save(BUILDS)
@@ -285,7 +287,7 @@ class App(QObject):
         threading.Thread(target=work, daemon=True).start()
 
     def _import_done(self, path: str) -> None:
-        self.activate_build(str(Path(path).relative_to(ROOT)))
+        self.activate_build(str(Path(path).relative_to(BASE)))
         b = self.build
         self.dialog.set_status(f"✔ « {b.name} » importé : {len(b.stages)} étapes, {len(b.quests)} choix de "
                                f"récompenses. Il est actif.", done=True)
@@ -299,7 +301,7 @@ class App(QObject):
         self.show_settings() if self.dialog.isVisible() else None
 
     def delete_build(self, rel: str) -> None:
-        p = ROOT / rel
+        p = BASE / rel
         if p.is_file() and p.parent == BUILDS:
             p.unlink()
         if self.s.get("active_build") == rel:

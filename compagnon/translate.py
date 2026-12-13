@@ -27,6 +27,12 @@ class Translator:
             self.cache: dict[str, str] = json.loads(cache_path.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             self.cache = {}
+        self.fails = 0  # échecs d'affilée
+        self.pause_until = 0.0
+
+    def offline(self) -> bool:
+        """Traducteur indisponible (3 échecs d'affilée) : on arrête d'essayer pendant 5 minutes."""
+        return time.time() < self.pause_until
 
     def save(self) -> None:
         with self.lock:
@@ -41,11 +47,17 @@ class Translator:
         key = text
         if key in self.cache:
             return self.cache[key]
+        if self.offline():
+            return ""
         protected, mapping = _protect(text, keep)
         try:
             out = _google(protected)
+            self.fails = 0
         except Exception:
-            return ""  # pas de réseau : on garde l'anglais
+            self.fails += 1
+            if self.fails >= 3:
+                self.pause_until = time.time() + 300
+            return ""  # pas de réseau / refusé : on garde l'anglais
         out = _restore(out, mapping)
         with self.lock:
             self.cache[key] = out
@@ -54,15 +66,15 @@ class Translator:
 
 def _google(text: str) -> str:
     req = urllib.request.Request(_URL + urllib.parse.quote(text), headers={"User-Agent": _UA})
-    for attempt in range(3):
+    for attempt in range(2):
         try:
-            with urllib.request.urlopen(req, timeout=15) as r:
+            with urllib.request.urlopen(req, timeout=8) as r:
                 data = json.loads(r.read().decode("utf-8"))
             return "".join(part[0] for part in data[0] if part and part[0])
         except Exception:
-            if attempt == 2:
+            if attempt == 1:
                 raise
-            time.sleep(1.5 * (attempt + 1))
+            time.sleep(1.5)
     return text
 
 
