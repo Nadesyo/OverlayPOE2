@@ -499,8 +499,8 @@ class Overlay(QWidget):
             if st == "done":
                 add(f"<span style='color:{MUTED}'>✓ <s>{esc(quest)}</s> — {esc(rew)}</span>", 9, key)
             elif st == "missed":
-                add(f"<span style='color:{WARN}'>⚠ {esc(quest)} ({esc(area)}) — {esc(rew)}"
-                    f" : pas vu, oublié ? <i>(clic si fait)</i></span>", 9, key)
+                add(f"<span style='color:{WARN}'>? {esc(quest)} ({esc(area)}) — {esc(rew)}"
+                    f" : pas détecté — <i>clic si fait</i></span>", 9, key)
             elif st == "unknown":
                 continue  # regroupés sur une ligne plus bas
             elif st == "here":

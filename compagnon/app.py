@@ -995,7 +995,7 @@ class App(QObject):
         if act:
             missed = [q for st, q in self.act_checklist(act) if st == "missed"]
             if missed:
-                out.append("⚠ Bonus raté : " + " · ".join(f"{q['quest'].split(' (')[0]} ({q['area']})" for q in missed[:2]))
+                out.append("? Bonus pas détecté (clic sur la ligne si fait) : " + " · ".join(f"{q['quest'].split(' (')[0]} ({q['area']})" for q in missed[:2]))
         trial = self.trial_hint(act)
         if trial:
             out.append("⚔ " + trial[0])
